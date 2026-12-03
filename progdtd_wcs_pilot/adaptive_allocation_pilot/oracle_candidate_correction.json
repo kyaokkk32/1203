@@ -1,0 +1,6 @@
+{
+  "reason": "GT-generated oracle_gt candidates must never enter sender ranking or deployment selection",
+  "action": "explicitly filter oracle candidates, refit validation-only models, rerun all selection and external scoring",
+  "earlier_adaptive_ranking_numbers": "invalid and superseded",
+  "previous_four_study_reports": "unchanged; their GT diagnostics were separate"
+}

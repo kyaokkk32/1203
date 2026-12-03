@@ -18,6 +18,7 @@ def candidate_pool(split,i):
     for family,d in sources:
         for n,r in enumerate(load(ROOT/d/(i+'.json'))['states']):
             if r.get('side')!=256:continue
+            if 'oracle' in str(r.get('method','')).lower():continue
             assert r['n_gt']==r['tp']+r['fn']
             out.append({**r,'candidate':f'{family}:{n}','family':family})
     return out

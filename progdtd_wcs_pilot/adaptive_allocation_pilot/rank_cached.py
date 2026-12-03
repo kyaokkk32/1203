@@ -21,6 +21,7 @@ def run():
     for row,pool in datasets['val']:
         fold=int(hashlib.sha256(str(row['location']).encode()).hexdigest()[:8],16)%5
         for r in pool:
+            assert 'oracle' not in str(r.get('method','')).lower()
             X.append(features(r));y.append(r['tp']);folds.append(fold)
     X=np.array(X);y=np.array(y);folds=np.array(folds)
     scores={};models={}
