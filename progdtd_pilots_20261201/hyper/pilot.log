@@ -1,0 +1,26 @@
+[HAMI-core Msg(56644:135271720645056:libvgpu.c:856)]: Initializing.....
+[HAMI-core Msg(56644:135271720645056:libvgpu.c:878)]: Initialized
+/mnt/proj/progdtd/.venv/lib/python3.10/site-packages/torch/nn/modules/conv.py:459: UserWarning: Applied workaround for CuDNN issue, install nvrtc.so (Triggered internally at ../aten/src/ATen/native/cudnn/Conv_v8.cpp:80.)
+  return F.conv2d(input, weight, bias, self.stride,
+tune 1 0.1977
+tune 41 0.1133
+tune 81 0.4914
+tune 121 0.2036
+tune 161 0.2186
+tune 201 0.2177
+[HAMI-core Msg(56644:135271720645056:multiprocess_memory_limit.c:455)]: Calling exit handler 56644
+[HAMI-core Msg(57246:136428909879744:libvgpu.c:856)]: Initializing.....
+[HAMI-core Msg(57246:136428909879744:libvgpu.c:878)]: Initialized
+/mnt/proj/progdtd/.venv/lib/python3.10/site-packages/torch/nn/modules/conv.py:459: UserWarning: Applied workaround for CuDNN issue, install nvrtc.so (Triggered internally at ../aten/src/ATen/native/cudnn/Conv_v8.cpp:80.)
+  return F.conv2d(input, weight, bias, self.stride,
+Traceback (most recent call last):
+  File "/mnt/proj/progdtd_pilots_20261201/hyper/hyper_pilot.py", line 242, in <module>
+    elif args.action=='eval': evaluate(args.tuned,args.splits)
+  File "/mnt/proj/progdtd/.venv/lib/python3.10/site-packages/torch/utils/_contextlib.py", line 115, in decorate_context
+    return func(*args, **kwargs)
+  File "/mnt/proj/progdtd_pilots_20261201/hyper/hyper_pilot.py", line 224, in evaluate
+    for row in codec.sweep(im,x,y,HOME/(variant+'_example.bin')):
+  File "/mnt/proj/progdtd_pilots_20261201/hyper/hyper_pilot.py", line 209, in sweep
+    assert torch.equal(independently,refs[ky]), 'independent decode differs'
+AssertionError: independent decode differs
+[HAMI-core Msg(57246:136428909879744:multiprocess_memory_limit.c:455)]: Calling exit handler 57246

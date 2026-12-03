@@ -1,0 +1,19 @@
+{
+  "python": "3.10.22 (main, Oct  9 2026, 15:21:30) [Clang 22.1.3 ]",
+  "packages": {
+    "torch": "2.0.1+cu118",
+    "torchvision": "0.15.2+cu118",
+    "compressai": "1.2.4",
+    "ultralytics": "8.4.225",
+    "Pillow": "9.4.0",
+    "numpy": "1.23.5",
+    "scipy": "1.15.3",
+    "scikit-image": "0.19.3",
+    "matplotlib": "3.6.3"
+  },
+  "paths": {
+    "experiment_root": "/mnt/proj/progdtd_wcs_pilot",
+    "progdtd": "/mnt/proj/progdtd"
+  },
+  "note": "Historical runtime versions, including local compatibility fixes captured by experiment source. FFmpeg binary intentionally omitted."
+}

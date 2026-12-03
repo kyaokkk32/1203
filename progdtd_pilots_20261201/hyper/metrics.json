@@ -1,0 +1,4510 @@
+{
+ "frozen": {
+  "fixed_kz_by_ky": {
+   "8": 11,
+   "16": 32,
+   "24": 32,
+   "32": 32,
+   "48": 32,
+   "64": 32,
+   "96": 32,
+   "144": 32,
+   "192": 32
+  },
+  "vtest": {
+   "units": 48,
+   "curves": {
+    "1": {
+     "n": 48,
+     "common_support": 0,
+     "policies": {
+      "equal": {
+       "coverage": 0,
+       "mean_psnr": null,
+       "d_vs_equal_db_src_ci": [
+        null,
+        null,
+        null
+       ],
+       "d_vs_fixed_db_src_ci": [
+        null,
+        null,
+        null
+       ]
+      },
+      "fixed": {
+       "coverage": 0,
+       "mean_psnr": null,
+       "d_vs_equal_db_src_ci": [
+        null,
+        null,
+        null
+       ],
+       "d_vs_fixed_db_src_ci": [
+        null,
+        null,
+        null
+       ]
+      },
+      "texture": {
+       "coverage": 0,
+       "mean_psnr": null,
+       "d_vs_equal_db_src_ci": [
+        null,
+        null,
+        null
+       ],
+       "d_vs_fixed_db_src_ci": [
+        null,
+        null,
+        null
+       ]
+      },
+      "trial_encode": {
+       "coverage": 0,
+       "mean_psnr": null,
+       "d_vs_equal_db_src_ci": [
+        null,
+        null,
+        null
+       ],
+       "d_vs_fixed_db_src_ci": [
+        null,
+        null,
+        null
+       ]
+      },
+      "oracle": {
+       "coverage": 0,
+       "mean_psnr": null,
+       "d_vs_equal_db_src_ci": [
+        null,
+        null,
+        null
+       ],
+       "d_vs_fixed_db_src_ci": [
+        null,
+        null,
+        null
+       ]
+      }
+     }
+    },
+    "2": {
+     "n": 48,
+     "common_support": 3,
+     "policies": {
+      "equal": {
+       "coverage": 3,
+       "mean_psnr": 30.953125341143547,
+       "d_vs_equal_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "fixed": {
+       "coverage": 7,
+       "mean_psnr": 30.953125341143547,
+       "d_vs_equal_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "texture": {
+       "coverage": 8,
+       "mean_psnr": 30.953125341143547,
+       "d_vs_equal_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "trial_encode": {
+       "coverage": 8,
+       "mean_psnr": 30.953125341143547,
+       "d_vs_equal_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "oracle": {
+       "coverage": 8,
+       "mean_psnr": 30.953125341143547,
+       "d_vs_equal_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      }
+     }
+    },
+    "3": {
+     "n": 48,
+     "common_support": 47,
+     "policies": {
+      "equal": {
+       "coverage": 47,
+       "mean_psnr": 28.822539465615755,
+       "d_vs_equal_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "d_vs_fixed_db_src_ci": [
+        -0.11819623503916923,
+        -0.2661195710635396,
+        0.0
+       ]
+      },
+      "fixed": {
+       "coverage": 48,
+       "mean_psnr": 28.940735700654923,
+       "d_vs_equal_db_src_ci": [
+        0.11819623503916923,
+        0.0,
+        0.2661195710635396
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "texture": {
+       "coverage": 48,
+       "mean_psnr": 28.940735700654923,
+       "d_vs_equal_db_src_ci": [
+        0.11819623503916923,
+        0.0,
+        0.2661195710635396
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "trial_encode": {
+       "coverage": 48,
+       "mean_psnr": 28.940735700654923,
+       "d_vs_equal_db_src_ci": [
+        0.11819623503916923,
+        0.0,
+        0.2661195710635396
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "oracle": {
+       "coverage": 48,
+       "mean_psnr": 28.940735700654923,
+       "d_vs_equal_db_src_ci": [
+        0.11819623503916923,
+        0.0,
+        0.2661195710635396
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      }
+     }
+    },
+    "4": {
+     "n": 48,
+     "common_support": 48,
+     "policies": {
+      "equal": {
+       "coverage": 48,
+       "mean_psnr": 30.574130611206737,
+       "d_vs_equal_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "d_vs_fixed_db_src_ci": [
+        -0.0568133372760787,
+        -0.1704400118282361,
+        0.0
+       ]
+      },
+      "fixed": {
+       "coverage": 48,
+       "mean_psnr": 30.63094394848282,
+       "d_vs_equal_db_src_ci": [
+        0.0568133372760787,
+        0.0,
+        0.1704400118282361
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "texture": {
+       "coverage": 48,
+       "mean_psnr": 30.63094394848282,
+       "d_vs_equal_db_src_ci": [
+        0.0568133372760787,
+        0.0,
+        0.1704400118282361
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "trial_encode": {
+       "coverage": 48,
+       "mean_psnr": 30.63094394848282,
+       "d_vs_equal_db_src_ci": [
+        0.0568133372760787,
+        0.0,
+        0.1704400118282361
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "oracle": {
+       "coverage": 48,
+       "mean_psnr": 30.630943980565835,
+       "d_vs_equal_db_src_ci": [
+        0.056813369359096276,
+        6.7647264086663954e-09,
+        0.17044008166931324
+       ],
+       "d_vs_fixed_db_src_ci": [
+        3.2083017575956774e-08,
+        0.0,
+        7.596722765290657e-08
+       ]
+      }
+     }
+    },
+    "6": {
+     "n": 48,
+     "common_support": 48,
+     "policies": {
+      "equal": {
+       "coverage": 48,
+       "mean_psnr": 32.710862782772864,
+       "d_vs_equal_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "fixed": {
+       "coverage": 48,
+       "mean_psnr": 32.710862782772864,
+       "d_vs_equal_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "texture": {
+       "coverage": 48,
+       "mean_psnr": 32.710862782772864,
+       "d_vs_equal_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "trial_encode": {
+       "coverage": 48,
+       "mean_psnr": 32.710862782772864,
+       "d_vs_equal_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "oracle": {
+       "coverage": 48,
+       "mean_psnr": 32.710862829369056,
+       "d_vs_equal_db_src_ci": [
+        4.659618646485342e-08,
+        8.598019925661523e-09,
+        9.370061763528763e-08
+       ],
+       "d_vs_fixed_db_src_ci": [
+        4.659618646485342e-08,
+        8.598019925661523e-09,
+        9.370061763528763e-08
+       ]
+      }
+     }
+    },
+    "8": {
+     "n": 48,
+     "common_support": 48,
+     "policies": {
+      "equal": {
+       "coverage": 48,
+       "mean_psnr": 33.45822195522128,
+       "d_vs_equal_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "fixed": {
+       "coverage": 48,
+       "mean_psnr": 33.45822195522128,
+       "d_vs_equal_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "texture": {
+       "coverage": 48,
+       "mean_psnr": 33.45822195522128,
+       "d_vs_equal_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "trial_encode": {
+       "coverage": 48,
+       "mean_psnr": 33.45822195522128,
+       "d_vs_equal_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "oracle": {
+       "coverage": 48,
+       "mean_psnr": 33.4582220140207,
+       "d_vs_equal_db_src_ci": [
+        5.879941230209814e-08,
+        1.6643493564820016e-08,
+        1.0732865758737252e-07
+       ],
+       "d_vs_fixed_db_src_ci": [
+        5.879941230209814e-08,
+        1.6643493564820016e-08,
+        1.0732865758737252e-07
+       ]
+      }
+     }
+    },
+    "12": {
+     "n": 48,
+     "common_support": 48,
+     "policies": {
+      "equal": {
+       "coverage": 48,
+       "mean_psnr": 33.72243127539403,
+       "d_vs_equal_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "fixed": {
+       "coverage": 48,
+       "mean_psnr": 33.72243127539403,
+       "d_vs_equal_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "texture": {
+       "coverage": 48,
+       "mean_psnr": 33.72243127539403,
+       "d_vs_equal_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "trial_encode": {
+       "coverage": 48,
+       "mean_psnr": 33.72243127539403,
+       "d_vs_equal_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "oracle": {
+       "coverage": 48,
+       "mean_psnr": 33.722431334193445,
+       "d_vs_equal_db_src_ci": [
+        5.879941230209814e-08,
+        1.6643493564820016e-08,
+        1.0732865758737252e-07
+       ],
+       "d_vs_fixed_db_src_ci": [
+        5.879941230209814e-08,
+        1.6643493564820016e-08,
+        1.0732865758737252e-07
+       ]
+      }
+     }
+    },
+    "16": {
+     "n": 48,
+     "common_support": 48,
+     "policies": {
+      "equal": {
+       "coverage": 48,
+       "mean_psnr": 33.758041455612776,
+       "d_vs_equal_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "fixed": {
+       "coverage": 48,
+       "mean_psnr": 33.758041455612776,
+       "d_vs_equal_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "texture": {
+       "coverage": 48,
+       "mean_psnr": 33.758041455612776,
+       "d_vs_equal_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "trial_encode": {
+       "coverage": 48,
+       "mean_psnr": 33.758041455612776,
+       "d_vs_equal_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "oracle": {
+       "coverage": 48,
+       "mean_psnr": 33.75804151441219,
+       "d_vs_equal_db_src_ci": [
+        5.879941230209814e-08,
+        1.6643493564820016e-08,
+        1.0732865758737252e-07
+       ],
+       "d_vs_fixed_db_src_ci": [
+        5.879941230209814e-08,
+        1.6643493564820016e-08,
+        1.0732865758737252e-07
+       ]
+      }
+     }
+    }
+   },
+   "same_reconstruction_savings": {
+    "8": {
+     "equal": {
+      "pct_vs_equal": 0.0,
+      "pct_vs_fixed": -3.5745575608901348,
+      "mean_bytes": 985.1666666666666
+     },
+     "fixed": {
+      "pct_vs_equal": 3.451192691591942,
+      "pct_vs_fixed": 0.0,
+      "mean_bytes": 951.1666666666666
+     },
+     "texture": {
+      "pct_vs_equal": 3.7557096937912315,
+      "pct_vs_fixed": 0.31540213772559555,
+      "mean_bytes": 948.1666666666666
+     },
+     "trial_encode": {
+      "pct_vs_equal": 4.144814752157,
+      "pct_vs_fixed": 0.7184159803749757,
+      "mean_bytes": 944.3333333333334
+     }
+    },
+    "16": {
+     "equal": {
+      "pct_vs_equal": 0.0,
+      "pct_vs_fixed": -1.5216030056355745,
+      "mean_bytes": 1351.0833333333333
+     },
+     "fixed": {
+      "pct_vs_equal": 1.4987972614568523,
+      "pct_vs_fixed": 0.0,
+      "mean_bytes": 1330.8333333333333
+     },
+     "texture": {
+      "pct_vs_equal": 1.4802935915623316,
+      "pct_vs_fixed": -0.018785222291795023,
+      "mean_bytes": 1331.0833333333333
+     },
+     "trial_encode": {
+      "pct_vs_equal": 1.5913156109295001,
+      "pct_vs_fixed": 0.09392611145898622,
+      "mean_bytes": 1329.5833333333333
+     }
+    },
+    "32": {
+     "equal": {
+      "pct_vs_equal": 0.0,
+      "pct_vs_fixed": -0.699924840285604,
+      "mean_bytes": 1786.4166666666667
+     },
+     "fixed": {
+      "pct_vs_equal": 0.6950599430890492,
+      "pct_vs_fixed": 0.0,
+      "mean_bytes": 1774.0
+     },
+     "texture": {
+      "pct_vs_equal": 0.6950599430890492,
+      "pct_vs_fixed": 0.0,
+      "mean_bytes": 1774.0
+     },
+     "trial_encode": {
+      "pct_vs_equal": 0.7090544385874864,
+      "pct_vs_fixed": 0.014092446448699114,
+      "mean_bytes": 1773.75
+     }
+    },
+    "64": {
+     "equal": {
+      "pct_vs_equal": 0.0,
+      "pct_vs_fixed": 0.0,
+      "mean_bytes": 2169.5
+     },
+     "fixed": {
+      "pct_vs_equal": 0.0,
+      "pct_vs_fixed": 0.0,
+      "mean_bytes": 2169.5
+     },
+     "texture": {
+      "pct_vs_equal": 0.0,
+      "pct_vs_fixed": 0.0,
+      "mean_bytes": 2169.5
+     },
+     "trial_encode": {
+      "pct_vs_equal": 0.007682261657837586,
+      "pct_vs_fixed": 0.007682261657837586,
+      "mean_bytes": 2169.3333333333335
+     }
+    },
+    "96": {
+     "equal": {
+      "pct_vs_equal": 0.0,
+      "pct_vs_fixed": 0.0,
+      "mean_bytes": 2318.4166666666665
+     },
+     "fixed": {
+      "pct_vs_equal": 0.0,
+      "pct_vs_fixed": 0.0,
+      "mean_bytes": 2318.4166666666665
+     },
+     "texture": {
+      "pct_vs_equal": 0.0,
+      "pct_vs_fixed": 0.0,
+      "mean_bytes": 2318.4166666666665
+     },
+     "trial_encode": {
+      "pct_vs_equal": 0.010783221307641977,
+      "pct_vs_fixed": 0.010783221307641977,
+      "mean_bytes": 2318.1666666666665
+     }
+    },
+    "192": {
+     "equal": {
+      "pct_vs_equal": 0.0,
+      "pct_vs_fixed": -0.007187780772688335,
+      "mean_bytes": 2318.9166666666665
+     },
+     "fixed": {
+      "pct_vs_equal": 0.007187264167896057,
+      "pct_vs_fixed": 0.0,
+      "mean_bytes": 2318.75
+     },
+     "texture": {
+      "pct_vs_equal": 0.007187264167896057,
+      "pct_vs_fixed": 0.0,
+      "mean_bytes": 2318.75
+     },
+     "trial_encode": {
+      "pct_vs_equal": 0.01796816041973459,
+      "pct_vs_fixed": 0.010781671159032502,
+      "mean_bytes": 2318.5
+     }
+    }
+   }
+  },
+  "kodak": {
+   "units": 24,
+   "curves": {
+    "1": {
+     "n": 24,
+     "common_support": 0,
+     "policies": {
+      "equal": {
+       "coverage": 0,
+       "mean_psnr": null,
+       "d_vs_equal_db_src_ci": [
+        null,
+        null,
+        null
+       ],
+       "d_vs_fixed_db_src_ci": [
+        null,
+        null,
+        null
+       ]
+      },
+      "fixed": {
+       "coverage": 0,
+       "mean_psnr": null,
+       "d_vs_equal_db_src_ci": [
+        null,
+        null,
+        null
+       ],
+       "d_vs_fixed_db_src_ci": [
+        null,
+        null,
+        null
+       ]
+      },
+      "texture": {
+       "coverage": 0,
+       "mean_psnr": null,
+       "d_vs_equal_db_src_ci": [
+        null,
+        null,
+        null
+       ],
+       "d_vs_fixed_db_src_ci": [
+        null,
+        null,
+        null
+       ]
+      },
+      "trial_encode": {
+       "coverage": 0,
+       "mean_psnr": null,
+       "d_vs_equal_db_src_ci": [
+        null,
+        null,
+        null
+       ],
+       "d_vs_fixed_db_src_ci": [
+        null,
+        null,
+        null
+       ]
+      },
+      "oracle": {
+       "coverage": 0,
+       "mean_psnr": null,
+       "d_vs_equal_db_src_ci": [
+        null,
+        null,
+        null
+       ],
+       "d_vs_fixed_db_src_ci": [
+        null,
+        null,
+        null
+       ]
+      }
+     }
+    },
+    "2": {
+     "n": 24,
+     "common_support": 2,
+     "policies": {
+      "equal": {
+       "coverage": 2,
+       "mean_psnr": 30.55525232814968,
+       "d_vs_equal_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "fixed": {
+       "coverage": 2,
+       "mean_psnr": 30.55525232814968,
+       "d_vs_equal_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "texture": {
+       "coverage": 2,
+       "mean_psnr": 30.55525232814968,
+       "d_vs_equal_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "trial_encode": {
+       "coverage": 2,
+       "mean_psnr": 30.55525232814968,
+       "d_vs_equal_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "oracle": {
+       "coverage": 2,
+       "mean_psnr": 30.55525232814968,
+       "d_vs_equal_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      }
+     }
+    },
+    "3": {
+     "n": 24,
+     "common_support": 23,
+     "policies": {
+      "equal": {
+       "coverage": 24,
+       "mean_psnr": 24.36827996234415,
+       "d_vs_equal_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "fixed": {
+       "coverage": 23,
+       "mean_psnr": 24.36827996234415,
+       "d_vs_equal_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "texture": {
+       "coverage": 23,
+       "mean_psnr": 24.36827996234415,
+       "d_vs_equal_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "trial_encode": {
+       "coverage": 24,
+       "mean_psnr": 24.36827996234415,
+       "d_vs_equal_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "oracle": {
+       "coverage": 24,
+       "mean_psnr": 24.36827996234415,
+       "d_vs_equal_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      }
+     }
+    },
+    "4": {
+     "n": 24,
+     "common_support": 24,
+     "policies": {
+      "equal": {
+       "coverage": 24,
+       "mean_psnr": 25.317559719818064,
+       "d_vs_equal_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "fixed": {
+       "coverage": 24,
+       "mean_psnr": 25.317559719818064,
+       "d_vs_equal_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "texture": {
+       "coverage": 24,
+       "mean_psnr": 25.317559719818064,
+       "d_vs_equal_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "trial_encode": {
+       "coverage": 24,
+       "mean_psnr": 25.317559719818064,
+       "d_vs_equal_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "oracle": {
+       "coverage": 24,
+       "mean_psnr": 25.317559719818064,
+       "d_vs_equal_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      }
+     }
+    },
+    "6": {
+     "n": 24,
+     "common_support": 24,
+     "policies": {
+      "equal": {
+       "coverage": 24,
+       "mean_psnr": 27.368260753643682,
+       "d_vs_equal_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "d_vs_fixed_db_src_ci": [
+        -0.03055954200281648,
+        -0.09167862600844945,
+        0.0
+       ]
+      },
+      "fixed": {
+       "coverage": 24,
+       "mean_psnr": 27.398820295646498,
+       "d_vs_equal_db_src_ci": [
+        0.03055954200281648,
+        0.0,
+        0.09167862600844945
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "texture": {
+       "coverage": 24,
+       "mean_psnr": 27.398820295646498,
+       "d_vs_equal_db_src_ci": [
+        0.03055954200281648,
+        0.0,
+        0.09167862600844945
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "trial_encode": {
+       "coverage": 24,
+       "mean_psnr": 27.398820295646498,
+       "d_vs_equal_db_src_ci": [
+        0.03055954200281648,
+        0.0,
+        0.09167862600844945
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "oracle": {
+       "coverage": 24,
+       "mean_psnr": 27.398820295646498,
+       "d_vs_equal_db_src_ci": [
+        0.03055954200281648,
+        0.0,
+        0.09167862600844945
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      }
+     }
+    },
+    "8": {
+     "n": 24,
+     "common_support": 24,
+     "policies": {
+      "equal": {
+       "coverage": 24,
+       "mean_psnr": 28.420435365272258,
+       "d_vs_equal_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "fixed": {
+       "coverage": 24,
+       "mean_psnr": 28.420435365272258,
+       "d_vs_equal_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "texture": {
+       "coverage": 24,
+       "mean_psnr": 28.420435365272258,
+       "d_vs_equal_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "trial_encode": {
+       "coverage": 24,
+       "mean_psnr": 28.420435365272258,
+       "d_vs_equal_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "oracle": {
+       "coverage": 24,
+       "mean_psnr": 28.42043537750848,
+       "d_vs_equal_db_src_ci": [
+        1.2236220925387897e-08,
+        0.0,
+        3.670866277616369e-08
+       ],
+       "d_vs_fixed_db_src_ci": [
+        1.2236220925387897e-08,
+        0.0,
+        3.670866277616369e-08
+       ]
+      }
+     }
+    },
+    "12": {
+     "n": 24,
+     "common_support": 24,
+     "policies": {
+      "equal": {
+       "coverage": 24,
+       "mean_psnr": 29.473473500099857,
+       "d_vs_equal_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "fixed": {
+       "coverage": 24,
+       "mean_psnr": 29.473473500099857,
+       "d_vs_equal_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "texture": {
+       "coverage": 24,
+       "mean_psnr": 29.473473500099857,
+       "d_vs_equal_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "trial_encode": {
+       "coverage": 24,
+       "mean_psnr": 29.473473500099857,
+       "d_vs_equal_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "oracle": {
+       "coverage": 24,
+       "mean_psnr": 29.473473530156244,
+       "d_vs_equal_db_src_ci": [
+        3.0056391301750786e-08,
+        0.0,
+        7.237571157947527e-08
+       ],
+       "d_vs_fixed_db_src_ci": [
+        3.0056391301750786e-08,
+        0.0,
+        7.237571157947527e-08
+       ]
+      }
+     }
+    },
+    "16": {
+     "n": 24,
+     "common_support": 24,
+     "policies": {
+      "equal": {
+       "coverage": 24,
+       "mean_psnr": 29.895804798949154,
+       "d_vs_equal_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "fixed": {
+       "coverage": 24,
+       "mean_psnr": 29.895804798949154,
+       "d_vs_equal_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "texture": {
+       "coverage": 24,
+       "mean_psnr": 29.895804798949154,
+       "d_vs_equal_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "trial_encode": {
+       "coverage": 24,
+       "mean_psnr": 29.895804798949154,
+       "d_vs_equal_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "oracle": {
+       "coverage": 24,
+       "mean_psnr": 29.895804829005545,
+       "d_vs_equal_db_src_ci": [
+        3.0056391301750786e-08,
+        0.0,
+        7.237571157947527e-08
+       ],
+       "d_vs_fixed_db_src_ci": [
+        3.0056391301750786e-08,
+        0.0,
+        7.237571157947527e-08
+       ]
+      }
+     }
+    }
+   },
+   "same_reconstruction_savings": {
+    "8": {
+     "equal": {
+      "pct_vs_equal": 0.0,
+      "pct_vs_fixed": -3.037974683544298,
+      "mean_bytes": 1017.5
+     },
+     "fixed": {
+      "pct_vs_equal": 2.9484029484029506,
+      "pct_vs_fixed": 0.0,
+      "mean_bytes": 987.5
+     },
+     "texture": {
+      "pct_vs_equal": 2.9320229320229374,
+      "pct_vs_fixed": -0.0168776371308077,
+      "mean_bytes": 987.6666666666666
+     },
+     "trial_encode": {
+      "pct_vs_equal": 3.3906633906633954,
+      "pct_vs_fixed": 0.45569620253164134,
+      "mean_bytes": 983.0
+     }
+    },
+    "16": {
+     "equal": {
+      "pct_vs_equal": 0.0,
+      "pct_vs_fixed": -0.7799442896935904,
+      "mean_bytes": 1507.5
+     },
+     "fixed": {
+      "pct_vs_equal": 0.7739082365948002,
+      "pct_vs_fixed": 0.0,
+      "mean_bytes": 1495.8333333333333
+     },
+     "texture": {
+      "pct_vs_equal": 0.7628524046434548,
+      "pct_vs_fixed": -0.011142061281343985,
+      "mean_bytes": 1496.0
+     },
+     "trial_encode": {
+      "pct_vs_equal": 1.083471531232727,
+      "pct_vs_fixed": 0.31197771587744283,
+      "mean_bytes": 1491.1666666666667
+     }
+    },
+    "32": {
+     "equal": {
+      "pct_vs_equal": 0.0,
+      "pct_vs_fixed": -0.5063668180802727,
+      "mean_bytes": 2249.5
+     },
+     "fixed": {
+      "pct_vs_equal": 0.5038156627398704,
+      "pct_vs_fixed": 0.0,
+      "mean_bytes": 2238.1666666666665
+     },
+     "texture": {
+      "pct_vs_equal": 0.5038156627398704,
+      "pct_vs_fixed": 0.0,
+      "mean_bytes": 2238.1666666666665
+     },
+     "trial_encode": {
+      "pct_vs_equal": 0.5112247166036865,
+      "pct_vs_fixed": 0.007446570854119372,
+      "mean_bytes": 2238.0
+     }
+    },
+    "64": {
+     "equal": {
+      "pct_vs_equal": 0.0,
+      "pct_vs_fixed": 0.0,
+      "mean_bytes": 3174.3333333333335
+     },
+     "fixed": {
+      "pct_vs_equal": 0.0,
+      "pct_vs_fixed": 0.0,
+      "mean_bytes": 3174.3333333333335
+     },
+     "texture": {
+      "pct_vs_equal": 0.0,
+      "pct_vs_fixed": 0.0,
+      "mean_bytes": 3174.3333333333335
+     },
+     "trial_encode": {
+      "pct_vs_equal": 0.0,
+      "pct_vs_fixed": 0.0,
+      "mean_bytes": 3174.3333333333335
+     }
+    },
+    "96": {
+     "equal": {
+      "pct_vs_equal": 0.0,
+      "pct_vs_fixed": 0.0,
+      "mean_bytes": 3709.3333333333335
+     },
+     "fixed": {
+      "pct_vs_equal": 0.0,
+      "pct_vs_fixed": 0.0,
+      "mean_bytes": 3709.3333333333335
+     },
+     "texture": {
+      "pct_vs_equal": 0.0,
+      "pct_vs_fixed": 0.0,
+      "mean_bytes": 3709.3333333333335
+     },
+     "trial_encode": {
+      "pct_vs_equal": 0.0,
+      "pct_vs_fixed": 0.0,
+      "mean_bytes": 3709.3333333333335
+     }
+    },
+    "192": {
+     "equal": {
+      "pct_vs_equal": 0.0,
+      "pct_vs_fixed": -0.004490950734270527,
+      "mean_bytes": 3711.3333333333335
+     },
+     "fixed": {
+      "pct_vs_equal": 0.004490749056940135,
+      "pct_vs_fixed": 0.0,
+      "mean_bytes": 3711.1666666666665
+     },
+     "texture": {
+      "pct_vs_equal": 0.004490749056940135,
+      "pct_vs_fixed": 0.0,
+      "mean_bytes": 3711.1666666666665
+     },
+     "trial_encode": {
+      "pct_vs_equal": 0.004490749056940135,
+      "pct_vs_fixed": 0.0,
+      "mean_bytes": 3711.1666666666665
+     }
+    }
+   }
+  },
+  "roi": {
+   "units": 26,
+   "curves": {
+    "1": {
+     "n": 26,
+     "common_support": 2,
+     "policies": {
+      "equal": {
+       "coverage": 2,
+       "mean_psnr": 27.42531451639265,
+       "d_vs_equal_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "d_vs_fixed_db_src_ci": [
+        -0.6636276049907579,
+        -1.3272552099815158,
+        0.0
+       ]
+      },
+      "fixed": {
+       "coverage": 3,
+       "mean_psnr": 28.088942121383408,
+       "d_vs_equal_db_src_ci": [
+        0.6636276049907579,
+        0.0,
+        1.3272552099815158
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "texture": {
+       "coverage": 3,
+       "mean_psnr": 28.088942121383408,
+       "d_vs_equal_db_src_ci": [
+        0.6636276049907579,
+        0.0,
+        1.3272552099815158
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "trial_encode": {
+       "coverage": 4,
+       "mean_psnr": 28.088942121383408,
+       "d_vs_equal_db_src_ci": [
+        0.6636276049907579,
+        0.0,
+        1.3272552099815158
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "oracle": {
+       "coverage": 4,
+       "mean_psnr": 28.088942121383408,
+       "d_vs_equal_db_src_ci": [
+        0.6636276049907579,
+        0.0,
+        1.3272552099815158
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      }
+     }
+    },
+    "2": {
+     "n": 26,
+     "common_support": 11,
+     "policies": {
+      "equal": {
+       "coverage": 11,
+       "mean_psnr": 26.93609937025709,
+       "d_vs_equal_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "fixed": {
+       "coverage": 11,
+       "mean_psnr": 26.93609937025709,
+       "d_vs_equal_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "texture": {
+       "coverage": 11,
+       "mean_psnr": 26.93609937025709,
+       "d_vs_equal_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "trial_encode": {
+       "coverage": 11,
+       "mean_psnr": 26.93609937025709,
+       "d_vs_equal_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "oracle": {
+       "coverage": 11,
+       "mean_psnr": 26.93609937025709,
+       "d_vs_equal_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      }
+     }
+    },
+    "3": {
+     "n": 26,
+     "common_support": 14,
+     "policies": {
+      "equal": {
+       "coverage": 14,
+       "mean_psnr": 27.980153042706153,
+       "d_vs_equal_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "fixed": {
+       "coverage": 14,
+       "mean_psnr": 27.980153042706153,
+       "d_vs_equal_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "texture": {
+       "coverage": 14,
+       "mean_psnr": 27.980153042706153,
+       "d_vs_equal_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "trial_encode": {
+       "coverage": 14,
+       "mean_psnr": 27.980153042706153,
+       "d_vs_equal_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "oracle": {
+       "coverage": 14,
+       "mean_psnr": 27.98015307493137,
+       "d_vs_equal_db_src_ci": [
+        1.2890085900250726e-08,
+        0.0,
+        3.867025770075217e-08
+       ],
+       "d_vs_fixed_db_src_ci": [
+        1.2890085900250726e-08,
+        0.0,
+        3.867025770075217e-08
+       ]
+      }
+     }
+    },
+    "4": {
+     "n": 26,
+     "common_support": 14,
+     "policies": {
+      "equal": {
+       "coverage": 14,
+       "mean_psnr": 29.480033522358585,
+       "d_vs_equal_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "d_vs_fixed_db_src_ci": [
+        -0.21839782962018311,
+        -0.6551934888605493,
+        0.0
+       ]
+      },
+      "fixed": {
+       "coverage": 14,
+       "mean_psnr": 29.58923243716868,
+       "d_vs_equal_db_src_ci": [
+        0.21839782962018311,
+        0.0,
+        0.6551934888605493
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "texture": {
+       "coverage": 14,
+       "mean_psnr": 29.58923243716868,
+       "d_vs_equal_db_src_ci": [
+        0.21839782962018311,
+        0.0,
+        0.6551934888605493
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "trial_encode": {
+       "coverage": 14,
+       "mean_psnr": 29.58923243716868,
+       "d_vs_equal_db_src_ci": [
+        0.21839782962018311,
+        0.0,
+        0.6551934888605493
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "oracle": {
+       "coverage": 14,
+       "mean_psnr": 29.58923246939389,
+       "d_vs_equal_db_src_ci": [
+        0.218397842510269,
+        0.0,
+        0.6551935017506353
+       ],
+       "d_vs_fixed_db_src_ci": [
+        1.2890085900250726e-08,
+        0.0,
+        3.867025770075217e-08
+       ]
+      }
+     }
+    },
+    "6": {
+     "n": 26,
+     "common_support": 18,
+     "policies": {
+      "equal": {
+       "coverage": 18,
+       "mean_psnr": 29.308038383000174,
+       "d_vs_equal_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "fixed": {
+       "coverage": 18,
+       "mean_psnr": 29.308038383000174,
+       "d_vs_equal_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "texture": {
+       "coverage": 18,
+       "mean_psnr": 29.308038383000174,
+       "d_vs_equal_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "trial_encode": {
+       "coverage": 18,
+       "mean_psnr": 29.308038383000174,
+       "d_vs_equal_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "oracle": {
+       "coverage": 18,
+       "mean_psnr": 29.308038440381306,
+       "d_vs_equal_db_src_ci": [
+        3.810843175244827e-08,
+        0.0,
+        1.053022351271693e-07
+       ],
+       "d_vs_fixed_db_src_ci": [
+        3.810843175244827e-08,
+        0.0,
+        1.053022351271693e-07
+       ]
+      }
+     }
+    },
+    "8": {
+     "n": 26,
+     "common_support": 21,
+     "policies": {
+      "equal": {
+       "coverage": 21,
+       "mean_psnr": 28.79429602378653,
+       "d_vs_equal_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "fixed": {
+       "coverage": 21,
+       "mean_psnr": 28.79429602378653,
+       "d_vs_equal_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "texture": {
+       "coverage": 21,
+       "mean_psnr": 28.79429602378653,
+       "d_vs_equal_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "trial_encode": {
+       "coverage": 21,
+       "mean_psnr": 28.79429602378653,
+       "d_vs_equal_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "oracle": {
+       "coverage": 21,
+       "mean_psnr": 28.794296072970354,
+       "d_vs_equal_db_src_ci": [
+        2.9314178271114055e-08,
+        0.0,
+        7.406090384384136e-08
+       ],
+       "d_vs_fixed_db_src_ci": [
+        2.9314178271114055e-08,
+        0.0,
+        7.406090384384136e-08
+       ]
+      }
+     }
+    },
+    "12": {
+     "n": 26,
+     "common_support": 24,
+     "policies": {
+      "equal": {
+       "coverage": 24,
+       "mean_psnr": 29.32415745179408,
+       "d_vs_equal_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "fixed": {
+       "coverage": 24,
+       "mean_psnr": 29.32415745179408,
+       "d_vs_equal_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "texture": {
+       "coverage": 24,
+       "mean_psnr": 29.32415745179408,
+       "d_vs_equal_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "trial_encode": {
+       "coverage": 25,
+       "mean_psnr": 29.32415745179408,
+       "d_vs_equal_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "oracle": {
+       "coverage": 25,
+       "mean_psnr": 29.32415751504895,
+       "d_vs_equal_db_src_ci": [
+        5.414629309363761e-08,
+        0.0,
+        1.3259291815614914e-07
+       ],
+       "d_vs_fixed_db_src_ci": [
+        5.414629309363761e-08,
+        0.0,
+        1.3259291815614914e-07
+       ]
+      }
+     }
+    },
+    "16": {
+     "n": 26,
+     "common_support": 26,
+     "policies": {
+      "equal": {
+       "coverage": 26,
+       "mean_psnr": 29.629607097208364,
+       "d_vs_equal_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "fixed": {
+       "coverage": 26,
+       "mean_psnr": 29.629607097208364,
+       "d_vs_equal_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "texture": {
+       "coverage": 26,
+       "mean_psnr": 29.629607097208364,
+       "d_vs_equal_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "trial_encode": {
+       "coverage": 26,
+       "mean_psnr": 29.629607097208364,
+       "d_vs_equal_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "oracle": {
+       "coverage": 26,
+       "mean_psnr": 29.629607174008513,
+       "d_vs_equal_db_src_ci": [
+        7.472376522975486e-08,
+        1.0025622366861676e-08,
+        1.5558957189298892e-07
+       ],
+       "d_vs_fixed_db_src_ci": [
+        7.472376522975486e-08,
+        1.0025622366861676e-08,
+        1.5558957189298892e-07
+       ]
+      }
+     }
+    }
+   },
+   "same_reconstruction_savings": {
+    "8": {
+     "equal": {
+      "pct_vs_equal": 0.0,
+      "pct_vs_fixed": -4.732080723729992,
+      "mean_bytes": 1852.3076923076924
+     },
+     "fixed": {
+      "pct_vs_equal": 4.518272425249171,
+      "pct_vs_fixed": 0.0,
+      "mean_bytes": 1768.6153846153845
+     },
+     "texture": {
+      "pct_vs_equal": 4.443521594684386,
+      "pct_vs_fixed": -0.07828810020877874,
+      "mean_bytes": 1770.0
+     },
+     "trial_encode": {
+      "pct_vs_equal": 4.833887043189367,
+      "pct_vs_fixed": 0.33054975643702633,
+      "mean_bytes": 1762.7692307692307
+     }
+    },
+    "16": {
+     "equal": {
+      "pct_vs_equal": 0.0,
+      "pct_vs_fixed": -1.2685624962424091,
+      "mean_bytes": 2591.3846153846152
+     },
+     "fixed": {
+      "pct_vs_equal": 1.2526715744478722,
+      "pct_vs_fixed": 0.0,
+      "mean_bytes": 2558.923076923077
+     },
+     "texture": {
+      "pct_vs_equal": 1.1873664212776025,
+      "pct_vs_fixed": -0.06613358985150253,
+      "mean_bytes": 2560.6153846153848
+     },
+     "trial_encode": {
+      "pct_vs_equal": 1.282355734979812,
+      "pct_vs_fixed": 0.030060722659774886,
+      "mean_bytes": 2558.153846153846
+     }
+    },
+    "32": {
+     "equal": {
+      "pct_vs_equal": 0.0,
+      "pct_vs_fixed": -0.5589452574988218,
+      "mean_bytes": 3625.846153846154
+     },
+     "fixed": {
+      "pct_vs_equal": 0.5558384249830239,
+      "pct_vs_fixed": 0.0,
+      "mean_bytes": 3605.6923076923076
+     },
+     "texture": {
+      "pct_vs_equal": 0.5558384249830239,
+      "pct_vs_fixed": 0.0,
+      "mean_bytes": 3605.6923076923076
+     },
+     "trial_encode": {
+      "pct_vs_equal": 0.5600814663951126,
+      "pct_vs_fixed": 0.004266757690829515,
+      "mean_bytes": 3605.5384615384614
+     }
+    },
+    "64": {
+     "equal": {
+      "pct_vs_equal": 0.0,
+      "pct_vs_fixed": 0.0,
+      "mean_bytes": 4809.2307692307695
+     },
+     "fixed": {
+      "pct_vs_equal": 0.0,
+      "pct_vs_fixed": 0.0,
+      "mean_bytes": 4809.2307692307695
+     },
+     "texture": {
+      "pct_vs_equal": 0.0,
+      "pct_vs_fixed": 0.0,
+      "mean_bytes": 4809.2307692307695
+     },
+     "trial_encode": {
+      "pct_vs_equal": 0.0,
+      "pct_vs_fixed": 0.0,
+      "mean_bytes": 4809.2307692307695
+     }
+    },
+    "96": {
+     "equal": {
+      "pct_vs_equal": 0.0,
+      "pct_vs_fixed": 0.0,
+      "mean_bytes": 5403.692307692308
+     },
+     "fixed": {
+      "pct_vs_equal": 0.0,
+      "pct_vs_fixed": 0.0,
+      "mean_bytes": 5403.692307692308
+     },
+     "texture": {
+      "pct_vs_equal": 0.0,
+      "pct_vs_fixed": 0.0,
+      "mean_bytes": 5403.692307692308
+     },
+     "trial_encode": {
+      "pct_vs_equal": 0.0,
+      "pct_vs_fixed": 0.0,
+      "mean_bytes": 5403.692307692308
+     }
+    },
+    "192": {
+     "equal": {
+      "pct_vs_equal": 0.0,
+      "pct_vs_fixed": 0.0,
+      "mean_bytes": 5405.2307692307695
+     },
+     "fixed": {
+      "pct_vs_equal": 0.0,
+      "pct_vs_fixed": 0.0,
+      "mean_bytes": 5405.2307692307695
+     },
+     "texture": {
+      "pct_vs_equal": 0.0,
+      "pct_vs_fixed": 0.0,
+      "mean_bytes": 5405.2307692307695
+     },
+     "trial_encode": {
+      "pct_vs_equal": 0.0,
+      "pct_vs_fixed": 0.0,
+      "mean_bytes": 5405.2307692307695
+     }
+    }
+   }
+  }
+ },
+ "tuned": {
+  "fixed_kz_by_ky": {
+   "8": 11,
+   "16": 32,
+   "24": 32,
+   "32": 32,
+   "48": 32,
+   "64": 32,
+   "96": 32,
+   "144": 32,
+   "192": 32
+  },
+  "vtest": {
+   "units": 48,
+   "curves": {
+    "1": {
+     "n": 48,
+     "common_support": 0,
+     "policies": {
+      "equal": {
+       "coverage": 0,
+       "mean_psnr": null,
+       "d_vs_equal_db_src_ci": [
+        null,
+        null,
+        null
+       ],
+       "d_vs_fixed_db_src_ci": [
+        null,
+        null,
+        null
+       ]
+      },
+      "fixed": {
+       "coverage": 0,
+       "mean_psnr": null,
+       "d_vs_equal_db_src_ci": [
+        null,
+        null,
+        null
+       ],
+       "d_vs_fixed_db_src_ci": [
+        null,
+        null,
+        null
+       ]
+      },
+      "texture": {
+       "coverage": 0,
+       "mean_psnr": null,
+       "d_vs_equal_db_src_ci": [
+        null,
+        null,
+        null
+       ],
+       "d_vs_fixed_db_src_ci": [
+        null,
+        null,
+        null
+       ]
+      },
+      "trial_encode": {
+       "coverage": 0,
+       "mean_psnr": null,
+       "d_vs_equal_db_src_ci": [
+        null,
+        null,
+        null
+       ],
+       "d_vs_fixed_db_src_ci": [
+        null,
+        null,
+        null
+       ]
+      },
+      "oracle": {
+       "coverage": 0,
+       "mean_psnr": null,
+       "d_vs_equal_db_src_ci": [
+        null,
+        null,
+        null
+       ],
+       "d_vs_fixed_db_src_ci": [
+        null,
+        null,
+        null
+       ]
+      }
+     }
+    },
+    "2": {
+     "n": 48,
+     "common_support": 3,
+     "policies": {
+      "equal": {
+       "coverage": 3,
+       "mean_psnr": 30.953125341143547,
+       "d_vs_equal_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "fixed": {
+       "coverage": 7,
+       "mean_psnr": 30.953125341143547,
+       "d_vs_equal_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "texture": {
+       "coverage": 8,
+       "mean_psnr": 30.953125341143547,
+       "d_vs_equal_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "trial_encode": {
+       "coverage": 8,
+       "mean_psnr": 30.953125341143547,
+       "d_vs_equal_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "oracle": {
+       "coverage": 8,
+       "mean_psnr": 30.953125341143547,
+       "d_vs_equal_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      }
+     }
+    },
+    "3": {
+     "n": 48,
+     "common_support": 47,
+     "policies": {
+      "equal": {
+       "coverage": 47,
+       "mean_psnr": 28.895084992571025,
+       "d_vs_equal_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "d_vs_fixed_db_src_ci": [
+        -0.045650704925222836,
+        -0.13695211477566852,
+        0.0
+       ]
+      },
+      "fixed": {
+       "coverage": 48,
+       "mean_psnr": 28.940735697496248,
+       "d_vs_equal_db_src_ci": [
+        0.045650704925222836,
+        0.0,
+        0.13695211477566852
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "texture": {
+       "coverage": 48,
+       "mean_psnr": 28.940735697496248,
+       "d_vs_equal_db_src_ci": [
+        0.045650704925222836,
+        0.0,
+        0.13695211477566852
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "trial_encode": {
+       "coverage": 48,
+       "mean_psnr": 28.940735697496248,
+       "d_vs_equal_db_src_ci": [
+        0.045650704925222836,
+        0.0,
+        0.13695211477566852
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "oracle": {
+       "coverage": 48,
+       "mean_psnr": 28.940735697496248,
+       "d_vs_equal_db_src_ci": [
+        0.045650704925222836,
+        0.0,
+        0.13695211477566852
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      }
+     }
+    },
+    "4": {
+     "n": 48,
+     "common_support": 48,
+     "policies": {
+      "equal": {
+       "coverage": 48,
+       "mean_psnr": 30.562278425184,
+       "d_vs_equal_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "d_vs_fixed_db_src_ci": [
+        -0.0568133372760787,
+        -0.1704400118282361,
+        0.0
+       ]
+      },
+      "fixed": {
+       "coverage": 48,
+       "mean_psnr": 30.619091762460073,
+       "d_vs_equal_db_src_ci": [
+        0.0568133372760787,
+        0.0,
+        0.1704400118282361
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "texture": {
+       "coverage": 48,
+       "mean_psnr": 30.619091762460073,
+       "d_vs_equal_db_src_ci": [
+        0.0568133372760787,
+        0.0,
+        0.1704400118282361
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "trial_encode": {
+       "coverage": 48,
+       "mean_psnr": 30.619091762460073,
+       "d_vs_equal_db_src_ci": [
+        0.0568133372760787,
+        0.0,
+        0.1704400118282361
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "oracle": {
+       "coverage": 48,
+       "mean_psnr": 30.619091792559328,
+       "d_vs_equal_db_src_ci": [
+        0.05681336737533186,
+        6.7647264086663954e-09,
+        0.1704400879204027
+       ],
+       "d_vs_fixed_db_src_ci": [
+        3.0099253163958416e-08,
+        0.0,
+        6.97169641017403e-08
+       ]
+      }
+     }
+    },
+    "6": {
+     "n": 48,
+     "common_support": 48,
+     "policies": {
+      "equal": {
+       "coverage": 48,
+       "mean_psnr": 32.71086280433584,
+       "d_vs_equal_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "fixed": {
+       "coverage": 48,
+       "mean_psnr": 32.71086280433584,
+       "d_vs_equal_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "texture": {
+       "coverage": 48,
+       "mean_psnr": 32.71086280433584,
+       "d_vs_equal_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "trial_encode": {
+       "coverage": 48,
+       "mean_psnr": 32.71086280433584,
+       "d_vs_equal_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "oracle": {
+       "coverage": 48,
+       "mean_psnr": 32.71086284306546,
+       "d_vs_equal_db_src_ci": [
+        3.8729632390044344e-08,
+        6.7647264086663954e-09,
+        8.267115904810505e-08
+       ],
+       "d_vs_fixed_db_src_ci": [
+        3.8729632390044344e-08,
+        6.7647264086663954e-09,
+        8.267115904810505e-08
+       ]
+      }
+     }
+    },
+    "8": {
+     "n": 48,
+     "common_support": 48,
+     "policies": {
+      "equal": {
+       "coverage": 48,
+       "mean_psnr": 33.45822199531281,
+       "d_vs_equal_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "fixed": {
+       "coverage": 48,
+       "mean_psnr": 33.45822199531281,
+       "d_vs_equal_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "texture": {
+       "coverage": 48,
+       "mean_psnr": 33.45822199531281,
+       "d_vs_equal_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "trial_encode": {
+       "coverage": 48,
+       "mean_psnr": 33.45822199531281,
+       "d_vs_equal_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "oracle": {
+       "coverage": 48,
+       "mean_psnr": 33.45822203404244,
+       "d_vs_equal_db_src_ci": [
+        3.8729632390044344e-08,
+        6.7647264086663954e-09,
+        8.267115904810505e-08
+       ],
+       "d_vs_fixed_db_src_ci": [
+        3.8729632390044344e-08,
+        6.7647264086663954e-09,
+        8.267115904810505e-08
+       ]
+      }
+     }
+    },
+    "12": {
+     "n": 48,
+     "common_support": 48,
+     "policies": {
+      "equal": {
+       "coverage": 48,
+       "mean_psnr": 33.72243131693168,
+       "d_vs_equal_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "fixed": {
+       "coverage": 48,
+       "mean_psnr": 33.72243131693168,
+       "d_vs_equal_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "texture": {
+       "coverage": 48,
+       "mean_psnr": 33.72243131693168,
+       "d_vs_equal_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "trial_encode": {
+       "coverage": 48,
+       "mean_psnr": 33.72243131693168,
+       "d_vs_equal_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "oracle": {
+       "coverage": 48,
+       "mean_psnr": 33.72243136787584,
+       "d_vs_equal_db_src_ci": [
+        5.0944156892995807e-08,
+        1.538848737325793e-08,
+        9.673407448766249e-08
+       ],
+       "d_vs_fixed_db_src_ci": [
+        5.0944156892995807e-08,
+        1.538848737325793e-08,
+        9.673407448766249e-08
+       ]
+      }
+     }
+    },
+    "16": {
+     "n": 48,
+     "common_support": 48,
+     "policies": {
+      "equal": {
+       "coverage": 48,
+       "mean_psnr": 33.75804149715043,
+       "d_vs_equal_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "fixed": {
+       "coverage": 48,
+       "mean_psnr": 33.75804149715043,
+       "d_vs_equal_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "texture": {
+       "coverage": 48,
+       "mean_psnr": 33.75804149715043,
+       "d_vs_equal_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "trial_encode": {
+       "coverage": 48,
+       "mean_psnr": 33.75804149715043,
+       "d_vs_equal_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "oracle": {
+       "coverage": 48,
+       "mean_psnr": 33.75804154809459,
+       "d_vs_equal_db_src_ci": [
+        5.0944156892995807e-08,
+        1.538848737325793e-08,
+        9.673407448766249e-08
+       ],
+       "d_vs_fixed_db_src_ci": [
+        5.0944156892995807e-08,
+        1.538848737325793e-08,
+        9.673407448766249e-08
+       ]
+      }
+     }
+    }
+   },
+   "same_reconstruction_savings": {
+    "8": {
+     "equal": {
+      "pct_vs_equal": 0.0,
+      "pct_vs_fixed": -3.5610911323568084,
+      "mean_bytes": 983.9166666666666
+     },
+     "fixed": {
+      "pct_vs_equal": 3.4386380960447216,
+      "pct_vs_fixed": 0.0,
+      "mean_bytes": 950.0833333333334
+     },
+     "texture": {
+      "pct_vs_equal": 3.7435419666299707,
+      "pct_vs_fixed": 0.3157617752828745,
+      "mean_bytes": 947.0833333333334
+     },
+     "trial_encode": {
+      "pct_vs_equal": 4.099263148979415,
+      "pct_vs_fixed": 0.68415051311288,
+      "mean_bytes": 943.5833333333334
+     }
+    },
+    "16": {
+     "equal": {
+      "pct_vs_equal": 0.0,
+      "pct_vs_fixed": -1.5674963947582832,
+      "mean_bytes": 1349.9166666666667
+     },
+     "fixed": {
+      "pct_vs_equal": 1.543305142292739,
+      "pct_vs_fixed": 0.0,
+      "mean_bytes": 1329.0833333333333
+     },
+     "texture": {
+      "pct_vs_equal": 1.543305142292739,
+      "pct_vs_fixed": 0.0,
+      "mean_bytes": 1329.0833333333333
+     },
+     "trial_encode": {
+      "pct_vs_equal": 1.6544231125378062,
+      "pct_vs_fixed": 0.1128597404225995,
+      "mean_bytes": 1327.5833333333333
+     }
+    },
+    "32": {
+     "equal": {
+      "pct_vs_equal": 0.0,
+      "pct_vs_fixed": -0.7192891730525064,
+      "mean_bytes": 1785.3333333333333
+     },
+     "fixed": {
+      "pct_vs_equal": 0.7141523525018623,
+      "pct_vs_fixed": 0.0,
+      "mean_bytes": 1772.5833333333333
+     },
+     "texture": {
+      "pct_vs_equal": 0.7141523525018623,
+      "pct_vs_fixed": 0.0,
+      "mean_bytes": 1772.5833333333333
+     },
+     "trial_encode": {
+      "pct_vs_equal": 0.7281553398058249,
+      "pct_vs_fixed": 0.014103709275536946,
+      "mean_bytes": 1772.3333333333333
+     }
+    },
+    "64": {
+     "equal": {
+      "pct_vs_equal": 0.0,
+      "pct_vs_fixed": 0.0,
+      "mean_bytes": 2170.3333333333335
+     },
+     "fixed": {
+      "pct_vs_equal": 0.0,
+      "pct_vs_fixed": 0.0,
+      "mean_bytes": 2170.3333333333335
+     },
+     "texture": {
+      "pct_vs_equal": 0.0,
+      "pct_vs_fixed": 0.0,
+      "mean_bytes": 2170.3333333333335
+     },
+     "trial_encode": {
+      "pct_vs_equal": 0.007679311933650457,
+      "pct_vs_fixed": 0.007679311933650457,
+      "mean_bytes": 2170.1666666666665
+     }
+    },
+    "96": {
+     "equal": {
+      "pct_vs_equal": 0.0,
+      "pct_vs_fixed": 0.0,
+      "mean_bytes": 2318.75
+     },
+     "fixed": {
+      "pct_vs_equal": 0.0,
+      "pct_vs_fixed": 0.0,
+      "mean_bytes": 2318.75
+     },
+     "texture": {
+      "pct_vs_equal": 0.0,
+      "pct_vs_fixed": 0.0,
+      "mean_bytes": 2318.75
+     },
+     "trial_encode": {
+      "pct_vs_equal": 0.007187780772688335,
+      "pct_vs_fixed": 0.007187780772688335,
+      "mean_bytes": 2318.5833333333335
+     }
+    },
+    "192": {
+     "equal": {
+      "pct_vs_equal": 0.0,
+      "pct_vs_fixed": -0.0035935029466749313,
+      "mean_bytes": 2319.0833333333335
+     },
+     "fixed": {
+      "pct_vs_equal": 0.0035933738186777475,
+      "pct_vs_fixed": 0.0,
+      "mean_bytes": 2319.0
+     },
+     "texture": {
+      "pct_vs_equal": 0.0035933738186777475,
+      "pct_vs_fixed": 0.0,
+      "mean_bytes": 2319.0
+     },
+     "trial_encode": {
+      "pct_vs_equal": 0.010780121456033243,
+      "pct_vs_fixed": 0.007187005893349863,
+      "mean_bytes": 2318.8333333333335
+     }
+    }
+   }
+  },
+  "kodak": {
+   "units": 24,
+   "curves": {
+    "1": {
+     "n": 24,
+     "common_support": 0,
+     "policies": {
+      "equal": {
+       "coverage": 0,
+       "mean_psnr": null,
+       "d_vs_equal_db_src_ci": [
+        null,
+        null,
+        null
+       ],
+       "d_vs_fixed_db_src_ci": [
+        null,
+        null,
+        null
+       ]
+      },
+      "fixed": {
+       "coverage": 0,
+       "mean_psnr": null,
+       "d_vs_equal_db_src_ci": [
+        null,
+        null,
+        null
+       ],
+       "d_vs_fixed_db_src_ci": [
+        null,
+        null,
+        null
+       ]
+      },
+      "texture": {
+       "coverage": 0,
+       "mean_psnr": null,
+       "d_vs_equal_db_src_ci": [
+        null,
+        null,
+        null
+       ],
+       "d_vs_fixed_db_src_ci": [
+        null,
+        null,
+        null
+       ]
+      },
+      "trial_encode": {
+       "coverage": 0,
+       "mean_psnr": null,
+       "d_vs_equal_db_src_ci": [
+        null,
+        null,
+        null
+       ],
+       "d_vs_fixed_db_src_ci": [
+        null,
+        null,
+        null
+       ]
+      },
+      "oracle": {
+       "coverage": 0,
+       "mean_psnr": null,
+       "d_vs_equal_db_src_ci": [
+        null,
+        null,
+        null
+       ],
+       "d_vs_fixed_db_src_ci": [
+        null,
+        null,
+        null
+       ]
+      }
+     }
+    },
+    "2": {
+     "n": 24,
+     "common_support": 0,
+     "policies": {
+      "equal": {
+       "coverage": 0,
+       "mean_psnr": null,
+       "d_vs_equal_db_src_ci": [
+        null,
+        null,
+        null
+       ],
+       "d_vs_fixed_db_src_ci": [
+        null,
+        null,
+        null
+       ]
+      },
+      "fixed": {
+       "coverage": 2,
+       "mean_psnr": null,
+       "d_vs_equal_db_src_ci": [
+        null,
+        null,
+        null
+       ],
+       "d_vs_fixed_db_src_ci": [
+        null,
+        null,
+        null
+       ]
+      },
+      "texture": {
+       "coverage": 2,
+       "mean_psnr": null,
+       "d_vs_equal_db_src_ci": [
+        null,
+        null,
+        null
+       ],
+       "d_vs_fixed_db_src_ci": [
+        null,
+        null,
+        null
+       ]
+      },
+      "trial_encode": {
+       "coverage": 2,
+       "mean_psnr": null,
+       "d_vs_equal_db_src_ci": [
+        null,
+        null,
+        null
+       ],
+       "d_vs_fixed_db_src_ci": [
+        null,
+        null,
+        null
+       ]
+      },
+      "oracle": {
+       "coverage": 2,
+       "mean_psnr": null,
+       "d_vs_equal_db_src_ci": [
+        null,
+        null,
+        null
+       ],
+       "d_vs_fixed_db_src_ci": [
+        null,
+        null,
+        null
+       ]
+      }
+     }
+    },
+    "3": {
+     "n": 24,
+     "common_support": 23,
+     "policies": {
+      "equal": {
+       "coverage": 24,
+       "mean_psnr": 24.368279991691967,
+       "d_vs_equal_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "fixed": {
+       "coverage": 23,
+       "mean_psnr": 24.368279991691967,
+       "d_vs_equal_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "texture": {
+       "coverage": 24,
+       "mean_psnr": 24.368279991691967,
+       "d_vs_equal_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "trial_encode": {
+       "coverage": 24,
+       "mean_psnr": 24.368279991691967,
+       "d_vs_equal_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "oracle": {
+       "coverage": 24,
+       "mean_psnr": 24.368279991691967,
+       "d_vs_equal_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      }
+     }
+    },
+    "4": {
+     "n": 24,
+     "common_support": 24,
+     "policies": {
+      "equal": {
+       "coverage": 24,
+       "mean_psnr": 25.317559716834335,
+       "d_vs_equal_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "fixed": {
+       "coverage": 24,
+       "mean_psnr": 25.317559716834335,
+       "d_vs_equal_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "texture": {
+       "coverage": 24,
+       "mean_psnr": 25.317559716834335,
+       "d_vs_equal_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "trial_encode": {
+       "coverage": 24,
+       "mean_psnr": 25.317559716834335,
+       "d_vs_equal_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "oracle": {
+       "coverage": 24,
+       "mean_psnr": 25.317559716834335,
+       "d_vs_equal_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      }
+     }
+    },
+    "6": {
+     "n": 24,
+     "common_support": 24,
+     "policies": {
+      "equal": {
+       "coverage": 24,
+       "mean_psnr": 27.398820324274666,
+       "d_vs_equal_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "fixed": {
+       "coverage": 24,
+       "mean_psnr": 27.398820324274666,
+       "d_vs_equal_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "texture": {
+       "coverage": 24,
+       "mean_psnr": 27.398820324274666,
+       "d_vs_equal_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "trial_encode": {
+       "coverage": 24,
+       "mean_psnr": 27.398820324274666,
+       "d_vs_equal_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "oracle": {
+       "coverage": 24,
+       "mean_psnr": 27.398820324274666,
+       "d_vs_equal_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      }
+     }
+    },
+    "8": {
+     "n": 24,
+     "common_support": 24,
+     "policies": {
+      "equal": {
+       "coverage": 24,
+       "mean_psnr": 28.420435304067468,
+       "d_vs_equal_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "fixed": {
+       "coverage": 24,
+       "mean_psnr": 28.420435304067468,
+       "d_vs_equal_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "texture": {
+       "coverage": 24,
+       "mean_psnr": 28.420435304067468,
+       "d_vs_equal_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "trial_encode": {
+       "coverage": 24,
+       "mean_psnr": 28.420435304067468,
+       "d_vs_equal_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "oracle": {
+       "coverage": 24,
+       "mean_psnr": 28.420435316303685,
+       "d_vs_equal_db_src_ci": [
+        1.2236220925387897e-08,
+        0.0,
+        3.670866277616369e-08
+       ],
+       "d_vs_fixed_db_src_ci": [
+        1.2236220925387897e-08,
+        0.0,
+        3.670866277616369e-08
+       ]
+      }
+     }
+    },
+    "12": {
+     "n": 24,
+     "common_support": 24,
+     "policies": {
+      "equal": {
+       "coverage": 24,
+       "mean_psnr": 29.473473476963036,
+       "d_vs_equal_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "fixed": {
+       "coverage": 24,
+       "mean_psnr": 29.473473476963036,
+       "d_vs_equal_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "texture": {
+       "coverage": 24,
+       "mean_psnr": 29.473473476963036,
+       "d_vs_equal_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "trial_encode": {
+       "coverage": 24,
+       "mean_psnr": 29.473473476963036,
+       "d_vs_equal_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "oracle": {
+       "coverage": 24,
+       "mean_psnr": 29.47347350150943,
+       "d_vs_equal_db_src_ci": [
+        2.4546396767040807e-08,
+        0.0,
+        6.140296937573453e-08
+       ],
+       "d_vs_fixed_db_src_ci": [
+        2.4546396767040807e-08,
+        0.0,
+        6.140296937573453e-08
+       ]
+      }
+     }
+    },
+    "16": {
+     "n": 24,
+     "common_support": 24,
+     "policies": {
+      "equal": {
+       "coverage": 24,
+       "mean_psnr": 29.89580480778032,
+       "d_vs_equal_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "fixed": {
+       "coverage": 24,
+       "mean_psnr": 29.89580480778032,
+       "d_vs_equal_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "texture": {
+       "coverage": 24,
+       "mean_psnr": 29.89580480778032,
+       "d_vs_equal_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "trial_encode": {
+       "coverage": 24,
+       "mean_psnr": 29.89580480778032,
+       "d_vs_equal_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "oracle": {
+       "coverage": 24,
+       "mean_psnr": 29.89580484523225,
+       "d_vs_equal_db_src_ci": [
+        3.745193251821396e-08,
+        0.0,
+        7.624249468799842e-08
+       ],
+       "d_vs_fixed_db_src_ci": [
+        3.745193251821396e-08,
+        0.0,
+        7.624249468799842e-08
+       ]
+      }
+     }
+    }
+   },
+   "same_reconstruction_savings": {
+    "8": {
+     "equal": {
+      "pct_vs_equal": 0.0,
+      "pct_vs_fixed": -2.822853279242721,
+      "mean_bytes": 1013.8333333333334
+     },
+     "fixed": {
+      "pct_vs_equal": 2.745355909912872,
+      "pct_vs_fixed": 0.0,
+      "mean_bytes": 986.0
+     },
+     "texture": {
+      "pct_vs_equal": 2.5645240835114214,
+      "pct_vs_fixed": -0.18593644354294447,
+      "mean_bytes": 987.8333333333334
+     },
+     "trial_encode": {
+      "pct_vs_equal": 3.1070195627157626,
+      "pct_vs_fixed": 0.37187288708586674,
+      "mean_bytes": 982.3333333333334
+     }
+    },
+    "16": {
+     "equal": {
+      "pct_vs_equal": 0.0,
+      "pct_vs_fixed": -0.8815980359334841,
+      "mean_bytes": 1506.6666666666667
+     },
+     "fixed": {
+      "pct_vs_equal": 0.8738938053097334,
+      "pct_vs_fixed": 0.0,
+      "mean_bytes": 1493.5
+     },
+     "texture": {
+      "pct_vs_equal": 0.8738938053097334,
+      "pct_vs_fixed": 0.0,
+      "mean_bytes": 1493.5
+     },
+     "trial_encode": {
+      "pct_vs_equal": 1.0730088495575218,
+      "pct_vs_fixed": 0.2008704385671245,
+      "mean_bytes": 1490.5
+     }
+    },
+    "32": {
+     "equal": {
+      "pct_vs_equal": 0.0,
+      "pct_vs_fixed": -0.6189872473711722,
+      "mean_bytes": 2248.6666666666665
+     },
+     "fixed": {
+      "pct_vs_equal": 0.615179365549956,
+      "pct_vs_fixed": 0.0,
+      "mean_bytes": 2234.8333333333335
+     },
+     "texture": {
+      "pct_vs_equal": 0.615179365549956,
+      "pct_vs_fixed": 0.0,
+      "mean_bytes": 2234.8333333333335
+     },
+     "trial_encode": {
+      "pct_vs_equal": 0.6374147643047778,
+      "pct_vs_fixed": 0.022373033037514922,
+      "mean_bytes": 2234.3333333333335
+     }
+    },
+    "64": {
+     "equal": {
+      "pct_vs_equal": 0.0,
+      "pct_vs_fixed": 0.0,
+      "mean_bytes": 3171.6666666666665
+     },
+     "fixed": {
+      "pct_vs_equal": 0.0,
+      "pct_vs_fixed": 0.0,
+      "mean_bytes": 3171.6666666666665
+     },
+     "texture": {
+      "pct_vs_equal": 0.0,
+      "pct_vs_fixed": 0.0,
+      "mean_bytes": 3171.6666666666665
+     },
+     "trial_encode": {
+      "pct_vs_equal": 0.0,
+      "pct_vs_fixed": 0.0,
+      "mean_bytes": 3171.6666666666665
+     }
+    },
+    "96": {
+     "equal": {
+      "pct_vs_equal": 0.0,
+      "pct_vs_fixed": 0.0,
+      "mean_bytes": 3704.6666666666665
+     },
+     "fixed": {
+      "pct_vs_equal": 0.0,
+      "pct_vs_fixed": 0.0,
+      "mean_bytes": 3704.6666666666665
+     },
+     "texture": {
+      "pct_vs_equal": 0.0,
+      "pct_vs_fixed": 0.0,
+      "mean_bytes": 3704.6666666666665
+     },
+     "trial_encode": {
+      "pct_vs_equal": 0.0,
+      "pct_vs_fixed": 0.0,
+      "mean_bytes": 3704.6666666666665
+     }
+    },
+    "192": {
+     "equal": {
+      "pct_vs_equal": 0.0,
+      "pct_vs_fixed": 0.0,
+      "mean_bytes": 3706.6666666666665
+     },
+     "fixed": {
+      "pct_vs_equal": 0.0,
+      "pct_vs_fixed": 0.0,
+      "mean_bytes": 3706.6666666666665
+     },
+     "texture": {
+      "pct_vs_equal": 0.0,
+      "pct_vs_fixed": 0.0,
+      "mean_bytes": 3706.6666666666665
+     },
+     "trial_encode": {
+      "pct_vs_equal": 0.0,
+      "pct_vs_fixed": 0.0,
+      "mean_bytes": 3706.6666666666665
+     }
+    }
+   }
+  },
+  "roi": {
+   "units": 26,
+   "curves": {
+    "1": {
+     "n": 26,
+     "common_support": 2,
+     "policies": {
+      "equal": {
+       "coverage": 2,
+       "mean_psnr": 27.42531467803623,
+       "d_vs_equal_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "fixed": {
+       "coverage": 3,
+       "mean_psnr": 27.42531467803623,
+       "d_vs_equal_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "texture": {
+       "coverage": 3,
+       "mean_psnr": 27.42531467803623,
+       "d_vs_equal_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "trial_encode": {
+       "coverage": 4,
+       "mean_psnr": 27.42531467803623,
+       "d_vs_equal_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "oracle": {
+       "coverage": 4,
+       "mean_psnr": 27.42531467803623,
+       "d_vs_equal_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      }
+     }
+    },
+    "2": {
+     "n": 26,
+     "common_support": 11,
+     "policies": {
+      "equal": {
+       "coverage": 11,
+       "mean_psnr": 26.936099344487957,
+       "d_vs_equal_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "fixed": {
+       "coverage": 12,
+       "mean_psnr": 26.936099344487957,
+       "d_vs_equal_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "texture": {
+       "coverage": 11,
+       "mean_psnr": 26.936099344487957,
+       "d_vs_equal_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "trial_encode": {
+       "coverage": 12,
+       "mean_psnr": 26.936099344487957,
+       "d_vs_equal_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "oracle": {
+       "coverage": 12,
+       "mean_psnr": 26.93609937861099,
+       "d_vs_equal_db_src_ci": [
+        1.563972181391667e-08,
+        0.0,
+        4.691916544175001e-08
+       ],
+       "d_vs_fixed_db_src_ci": [
+        1.563972181391667e-08,
+        0.0,
+        4.691916544175001e-08
+       ]
+      }
+     }
+    },
+    "3": {
+     "n": 26,
+     "common_support": 14,
+     "policies": {
+      "equal": {
+       "coverage": 14,
+       "mean_psnr": 27.98015293830641,
+       "d_vs_equal_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "fixed": {
+       "coverage": 14,
+       "mean_psnr": 27.98015293830641,
+       "d_vs_equal_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "texture": {
+       "coverage": 14,
+       "mean_psnr": 27.98015293830641,
+       "d_vs_equal_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "trial_encode": {
+       "coverage": 14,
+       "mean_psnr": 27.98015293830641,
+       "d_vs_equal_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "oracle": {
+       "coverage": 14,
+       "mean_psnr": 27.980153024389523,
+       "d_vs_equal_db_src_ci": [
+        3.443324548665519e-08,
+        0.0,
+        1.0329973645996557e-07
+       ],
+       "d_vs_fixed_db_src_ci": [
+        3.443324548665519e-08,
+        0.0,
+        1.0329973645996557e-07
+       ]
+      }
+     }
+    },
+    "4": {
+     "n": 26,
+     "common_support": 14,
+     "policies": {
+      "equal": {
+       "coverage": 14,
+       "mean_psnr": 29.589232355876028,
+       "d_vs_equal_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "fixed": {
+       "coverage": 14,
+       "mean_psnr": 29.589232355876028,
+       "d_vs_equal_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "texture": {
+       "coverage": 14,
+       "mean_psnr": 29.589232355876028,
+       "d_vs_equal_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "trial_encode": {
+       "coverage": 14,
+       "mean_psnr": 29.589232355876028,
+       "d_vs_equal_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "oracle": {
+       "coverage": 14,
+       "mean_psnr": 29.589232466448806,
+       "d_vs_equal_db_src_ci": [
+        4.4229111141800916e-08,
+        0.0,
+        1.3268733342540276e-07
+       ],
+       "d_vs_fixed_db_src_ci": [
+        4.4229111141800916e-08,
+        0.0,
+        1.3268733342540276e-07
+       ]
+      }
+     }
+    },
+    "6": {
+     "n": 26,
+     "common_support": 18,
+     "policies": {
+      "equal": {
+       "coverage": 18,
+       "mean_psnr": 29.308038339387913,
+       "d_vs_equal_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "fixed": {
+       "coverage": 18,
+       "mean_psnr": 29.308038339387913,
+       "d_vs_equal_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "texture": {
+       "coverage": 18,
+       "mean_psnr": 29.308038339387913,
+       "d_vs_equal_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "trial_encode": {
+       "coverage": 18,
+       "mean_psnr": 29.308038339387913,
+       "d_vs_equal_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "oracle": {
+       "coverage": 18,
+       "mean_psnr": 29.308038457706044,
+       "d_vs_equal_db_src_ci": [
+        6.00457494215334e-08,
+        0.0,
+        1.4917687046533956e-07
+       ],
+       "d_vs_fixed_db_src_ci": [
+        6.00457494215334e-08,
+        0.0,
+        1.4917687046533956e-07
+       ]
+      }
+     }
+    },
+    "8": {
+     "n": 26,
+     "common_support": 21,
+     "policies": {
+      "equal": {
+       "coverage": 21,
+       "mean_psnr": 28.79429598654837,
+       "d_vs_equal_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "fixed": {
+       "coverage": 21,
+       "mean_psnr": 28.79429598654837,
+       "d_vs_equal_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "texture": {
+       "coverage": 21,
+       "mean_psnr": 28.79429598654837,
+       "d_vs_equal_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "trial_encode": {
+       "coverage": 21,
+       "mean_psnr": 28.79429598654837,
+       "d_vs_equal_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "oracle": {
+       "coverage": 21,
+       "mean_psnr": 28.79429611717756,
+       "d_vs_equal_db_src_ci": [
+        5.562729441521696e-08,
+        0.0,
+        1.330157265154132e-07
+       ],
+       "d_vs_fixed_db_src_ci": [
+        5.562729441521696e-08,
+        0.0,
+        1.330157265154132e-07
+       ]
+      }
+     }
+    },
+    "12": {
+     "n": 26,
+     "common_support": 24,
+     "policies": {
+      "equal": {
+       "coverage": 24,
+       "mean_psnr": 29.324157320505734,
+       "d_vs_equal_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "fixed": {
+       "coverage": 24,
+       "mean_psnr": 29.324157320505734,
+       "d_vs_equal_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "texture": {
+       "coverage": 24,
+       "mean_psnr": 29.324157320505734,
+       "d_vs_equal_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "trial_encode": {
+       "coverage": 25,
+       "mean_psnr": 29.324157320505734,
+       "d_vs_equal_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "oracle": {
+       "coverage": 25,
+       "mean_psnr": 29.32415745502529,
+       "d_vs_equal_db_src_ci": [
+        7.552569996072122e-08,
+        0.0,
+        1.5989186210596527e-07
+       ],
+       "d_vs_fixed_db_src_ci": [
+        7.552569996072122e-08,
+        0.0,
+        1.5989186210596527e-07
+       ]
+      }
+     }
+    },
+    "16": {
+     "n": 26,
+     "common_support": 26,
+     "policies": {
+      "equal": {
+       "coverage": 26,
+       "mean_psnr": 29.62960702761916,
+       "d_vs_equal_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "fixed": {
+       "coverage": 26,
+       "mean_psnr": 29.62960702761916,
+       "d_vs_equal_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "texture": {
+       "coverage": 26,
+       "mean_psnr": 29.62960702761916,
+       "d_vs_equal_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "trial_encode": {
+       "coverage": 26,
+       "mean_psnr": 29.62960702761916,
+       "d_vs_equal_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "d_vs_fixed_db_src_ci": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "oracle": {
+       "coverage": 26,
+       "mean_psnr": 29.629607173918316,
+       "d_vs_equal_db_src_ci": [
+        8.311475521654503e-08,
+        1.6158539790151533e-08,
+        1.5810689934565086e-07
+       ],
+       "d_vs_fixed_db_src_ci": [
+        8.311475521654503e-08,
+        1.6158539790151533e-08,
+        1.5810689934565086e-07
+       ]
+      }
+     }
+    }
+   },
+   "same_reconstruction_savings": {
+    "8": {
+     "equal": {
+      "pct_vs_equal": 0.0,
+      "pct_vs_fixed": -4.604003481288066,
+      "mean_bytes": 1849.076923076923
+     },
+     "fixed": {
+      "pct_vs_equal": 4.401364506198524,
+      "pct_vs_fixed": 0.0,
+      "mean_bytes": 1767.6923076923076
+     },
+     "texture": {
+      "pct_vs_equal": 4.21000083201597,
+      "pct_vs_fixed": -0.20017406440382413,
+      "mean_bytes": 1771.2307692307693
+     },
+     "trial_encode": {
+      "pct_vs_equal": 4.7757716948165445,
+      "pct_vs_fixed": 0.3916449086161844,
+      "mean_bytes": 1760.7692307692307
+     }
+    },
+    "16": {
+     "equal": {
+      "pct_vs_equal": 0.0,
+      "pct_vs_fixed": -1.342079922965822,
+      "mean_bytes": 2590.6153846153848
+     },
+     "fixed": {
+      "pct_vs_equal": 1.324306669042108,
+      "pct_vs_fixed": 0.0,
+      "mean_bytes": 2556.3076923076924
+     },
+     "texture": {
+      "pct_vs_equal": 1.324306669042108,
+      "pct_vs_fixed": 0.0,
+      "mean_bytes": 2556.3076923076924
+     },
+     "trial_encode": {
+      "pct_vs_equal": 1.3599382386127457,
+      "pct_vs_fixed": 0.03610977371208968,
+      "mean_bytes": 2555.3846153846152
+     }
+    },
+    "32": {
+     "equal": {
+      "pct_vs_equal": 0.0,
+      "pct_vs_fixed": -0.5851200136670398,
+      "mean_bytes": 3623.230769230769
+     },
+     "fixed": {
+      "pct_vs_equal": 0.581716275317401,
+      "pct_vs_fixed": 0.0,
+      "mean_bytes": 3602.153846153846
+     },
+     "texture": {
+      "pct_vs_equal": 0.581716275317401,
+      "pct_vs_fixed": 0.0,
+      "mean_bytes": 3602.153846153846
+     },
+     "trial_encode": {
+      "pct_vs_equal": 0.581716275317401,
+      "pct_vs_fixed": 0.0,
+      "mean_bytes": 3602.153846153846
+     }
+    },
+    "64": {
+     "equal": {
+      "pct_vs_equal": 0.0,
+      "pct_vs_fixed": 0.0,
+      "mean_bytes": 4806.307692307692
+     },
+     "fixed": {
+      "pct_vs_equal": 0.0,
+      "pct_vs_fixed": 0.0,
+      "mean_bytes": 4806.307692307692
+     },
+     "texture": {
+      "pct_vs_equal": 0.0,
+      "pct_vs_fixed": 0.0,
+      "mean_bytes": 4806.307692307692
+     },
+     "trial_encode": {
+      "pct_vs_equal": 0.0,
+      "pct_vs_fixed": 0.0,
+      "mean_bytes": 4806.307692307692
+     }
+    },
+    "96": {
+     "equal": {
+      "pct_vs_equal": 0.0,
+      "pct_vs_fixed": 0.0,
+      "mean_bytes": 5396.923076923077
+     },
+     "fixed": {
+      "pct_vs_equal": 0.0,
+      "pct_vs_fixed": 0.0,
+      "mean_bytes": 5396.923076923077
+     },
+     "texture": {
+      "pct_vs_equal": 0.0,
+      "pct_vs_fixed": 0.0,
+      "mean_bytes": 5396.923076923077
+     },
+     "trial_encode": {
+      "pct_vs_equal": 0.0,
+      "pct_vs_fixed": 0.0,
+      "mean_bytes": 5396.923076923077
+     }
+    },
+    "192": {
+     "equal": {
+      "pct_vs_equal": 0.0,
+      "pct_vs_fixed": 0.0,
+      "mean_bytes": 5398.615384615385
+     },
+     "fixed": {
+      "pct_vs_equal": 0.0,
+      "pct_vs_fixed": 0.0,
+      "mean_bytes": 5398.615384615385
+     },
+     "texture": {
+      "pct_vs_equal": 0.0,
+      "pct_vs_fixed": 0.0,
+      "mean_bytes": 5398.615384615385
+     },
+     "trial_encode": {
+      "pct_vs_equal": 0.0,
+      "pct_vs_fixed": 0.0,
+      "mean_bytes": 5398.615384615385
+     }
+    }
+   }
+  }
+ }
+}

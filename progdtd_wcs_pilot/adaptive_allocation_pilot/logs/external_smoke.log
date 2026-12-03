@@ -1,0 +1,3 @@
+[HAMI-core Msg(1523594:134746926232000:libvgpu.c:856)]: Initializing.....
+[HAMI-core Warn(1523594:134746926232000:multiprocess_memory_limit.c:548)]: Kick dead proc 1518372
+[HAMI-core Msg(1523594:134746926232000:libvgpu.c:878)]: Initialized

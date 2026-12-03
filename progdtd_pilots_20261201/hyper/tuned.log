@@ -1,0 +1,173 @@
+[HAMI-core Msg(196038:128926348313024:libvgpu.c:856)]: Initializing.....
+[HAMI-core Msg(196038:128926348313024:libvgpu.c:878)]: Initialized
+/mnt/proj/progdtd/.venv/lib/python3.10/site-packages/torch/nn/modules/conv.py:459: UserWarning: Applied workaround for CuDNN issue, install nvrtc.so (Triggered internally at ../aten/src/ATen/native/cudnn/Conv_v8.cpp:80.)
+  return F.conv2d(input, weight, bias, self.stride,
+roundtrip_max_error 1.7881393432617188e-07
+roundtrip_max_error 1.7881393432617188e-07
+roundtrip_max_error 1.7881393432617188e-07
+roundtrip_max_error 2.384185791015625e-07
+roundtrip_max_error 2.086162567138672e-07
+roundtrip_max_error 2.384185791015625e-07
+roundtrip_max_error 1.7881393432617188e-07
+roundtrip_max_error 2.980232238769531e-07
+tuned val 8
+roundtrip_max_error 2.086162567138672e-07
+roundtrip_max_error 2.384185791015625e-07
+roundtrip_max_error 1.1920928955078125e-07
+roundtrip_max_error 1.1920928955078125e-07
+roundtrip_max_error 1.4901161193847656e-07
+roundtrip_max_error 2.384185791015625e-07
+roundtrip_max_error 2.384185791015625e-07
+roundtrip_max_error 1.7881393432617188e-07
+tuned val 16
+roundtrip_max_error 2.980232238769531e-07
+roundtrip_max_error 1.7881393432617188e-07
+roundtrip_max_error 3.5762786865234375e-07
+roundtrip_max_error 2.384185791015625e-07
+roundtrip_max_error 2.980232238769531e-07
+roundtrip_max_error 2.384185791015625e-07
+roundtrip_max_error 2.384185791015625e-07
+roundtrip_max_error 2.682209014892578e-07
+tuned val 24
+roundtrip_max_error 1.341104507446289e-07
+roundtrip_max_error 1.7881393432617188e-07
+roundtrip_max_error 1.7881393432617188e-07
+roundtrip_max_error 2.980232238769531e-07
+roundtrip_max_error 1.7881393432617188e-07
+roundtrip_max_error 1.341104507446289e-07
+roundtrip_max_error 1.1920928955078125e-07
+roundtrip_max_error 1.7881393432617188e-07
+tuned val 32
+roundtrip_max_error 1.7881393432617188e-07
+roundtrip_max_error 1.7881393432617188e-07
+roundtrip_max_error 1.7881393432617188e-07
+roundtrip_max_error 2.384185791015625e-07
+roundtrip_max_error 2.384185791015625e-07
+roundtrip_max_error 1.7881393432617188e-07
+roundtrip_max_error 1.7881393432617188e-07
+roundtrip_max_error 2.384185791015625e-07
+tuned val 40
+roundtrip_max_error 1.7881393432617188e-07
+roundtrip_max_error 1.4901161193847656e-07
+roundtrip_max_error 1.7881393432617188e-07
+roundtrip_max_error 2.384185791015625e-07
+roundtrip_max_error 1.1920928955078125e-07
+roundtrip_max_error 2.086162567138672e-07
+roundtrip_max_error 1.1920928955078125e-07
+roundtrip_max_error 1.7881393432617188e-07
+tuned val 48
+done /mnt/proj/progdtd_pilots_20261201/hyper/tuned_val.csv 48
+roundtrip_max_error 2.682209014892578e-07
+roundtrip_max_error 1.7881393432617188e-07
+roundtrip_max_error 1.1920928955078125e-07
+roundtrip_max_error 2.384185791015625e-07
+roundtrip_max_error 1.7881393432617188e-07
+roundtrip_max_error 1.7881393432617188e-07
+roundtrip_max_error 2.086162567138672e-07
+roundtrip_max_error 2.384185791015625e-07
+tuned vtest 8
+roundtrip_max_error 2.384185791015625e-07
+roundtrip_max_error 1.1920928955078125e-07
+roundtrip_max_error 1.1920928955078125e-07
+roundtrip_max_error 2.086162567138672e-07
+roundtrip_max_error 1.7881393432617188e-07
+roundtrip_max_error 2.384185791015625e-07
+roundtrip_max_error 1.7881393432617188e-07
+roundtrip_max_error 1.7881393432617188e-07
+tuned vtest 16
+roundtrip_max_error 1.7881393432617188e-07
+roundtrip_max_error 2.384185791015625e-07
+roundtrip_max_error 2.384185791015625e-07
+roundtrip_max_error 1.7881393432617188e-07
+roundtrip_max_error 1.6391277313232422e-07
+roundtrip_max_error 2.980232238769531e-07
+roundtrip_max_error 1.7881393432617188e-07
+roundtrip_max_error 1.7881393432617188e-07
+tuned vtest 24
+roundtrip_max_error 2.384185791015625e-07
+roundtrip_max_error 1.1920928955078125e-07
+roundtrip_max_error 2.086162567138672e-07
+roundtrip_max_error 2.980232238769531e-07
+roundtrip_max_error 1.4901161193847656e-07
+roundtrip_max_error 1.7881393432617188e-07
+roundtrip_max_error 1.7881393432617188e-07
+roundtrip_max_error 1.1920928955078125e-07
+tuned vtest 32
+roundtrip_max_error 1.7881393432617188e-07
+roundtrip_max_error 2.086162567138672e-07
+roundtrip_max_error 2.980232238769531e-07
+roundtrip_max_error 1.4901161193847656e-07
+roundtrip_max_error 2.980232238769531e-07
+roundtrip_max_error 1.7881393432617188e-07
+roundtrip_max_error 2.980232238769531e-07
+roundtrip_max_error 2.384185791015625e-07
+tuned vtest 40
+roundtrip_max_error 3.5762786865234375e-07
+roundtrip_max_error 1.7881393432617188e-07
+roundtrip_max_error 2.384185791015625e-07
+roundtrip_max_error 1.7881393432617188e-07
+roundtrip_max_error 2.384185791015625e-07
+roundtrip_max_error 2.384185791015625e-07
+roundtrip_max_error 1.1920928955078125e-07
+roundtrip_max_error 1.341104507446289e-07
+tuned vtest 48
+done /mnt/proj/progdtd_pilots_20261201/hyper/tuned_vtest.csv 48
+roundtrip_max_error 2.384185791015625e-07
+roundtrip_max_error 2.384185791015625e-07
+roundtrip_max_error 1.7881393432617188e-07
+roundtrip_max_error 1.1920928955078125e-07
+roundtrip_max_error 3.5762786865234375e-07
+roundtrip_max_error 1.7881393432617188e-07
+roundtrip_max_error 2.384185791015625e-07
+roundtrip_max_error 2.384185791015625e-07
+tuned kodak 8
+roundtrip_max_error 1.7881393432617188e-07
+roundtrip_max_error 1.1920928955078125e-07
+roundtrip_max_error 2.682209014892578e-07
+roundtrip_max_error 2.086162567138672e-07
+roundtrip_max_error 1.7881393432617188e-07
+roundtrip_max_error 2.086162567138672e-07
+roundtrip_max_error 2.384185791015625e-07
+roundtrip_max_error 1.7881393432617188e-07
+tuned kodak 16
+roundtrip_max_error 1.1920928955078125e-07
+roundtrip_max_error 2.384185791015625e-07
+roundtrip_max_error 1.7881393432617188e-07
+roundtrip_max_error 2.384185791015625e-07
+roundtrip_max_error 2.384185791015625e-07
+roundtrip_max_error 2.086162567138672e-07
+roundtrip_max_error 2.384185791015625e-07
+roundtrip_max_error 1.7881393432617188e-07
+tuned kodak 24
+done /mnt/proj/progdtd_pilots_20261201/hyper/tuned_kodak.csv 24
+roundtrip_max_error 1.7881393432617188e-07
+roundtrip_max_error 1.7881393432617188e-07
+roundtrip_max_error 2.384185791015625e-07
+roundtrip_max_error 2.384185791015625e-07
+roundtrip_max_error 2.384185791015625e-07
+roundtrip_max_error 1.1920928955078125e-07
+roundtrip_max_error 1.7881393432617188e-07
+roundtrip_max_error 1.1920928955078125e-07
+tuned roi 8
+roundtrip_max_error 2.384185791015625e-07
+roundtrip_max_error 2.384185791015625e-07
+roundtrip_max_error 2.384185791015625e-07
+roundtrip_max_error 1.7881393432617188e-07
+roundtrip_max_error 2.384185791015625e-07
+roundtrip_max_error 2.384185791015625e-07
+roundtrip_max_error 2.682209014892578e-07
+roundtrip_max_error 1.7881393432617188e-07
+tuned roi 16
+roundtrip_max_error 1.7881393432617188e-07
+roundtrip_max_error 2.980232238769531e-07
+roundtrip_max_error 3.5762786865234375e-07
+roundtrip_max_error 2.980232238769531e-07
+roundtrip_max_error 1.7881393432617188e-07
+roundtrip_max_error 2.980232238769531e-07
+roundtrip_max_error 2.980232238769531e-07
+roundtrip_max_error 3.5762786865234375e-07
+tuned roi 24
+roundtrip_max_error 3.2782554626464844e-07
+roundtrip_max_error 2.384185791015625e-07
+done /mnt/proj/progdtd_pilots_20261201/hyper/tuned_roi.csv 26
+[HAMI-core Msg(196038:128926348313024:multiprocess_memory_limit.c:455)]: Calling exit handler 196038

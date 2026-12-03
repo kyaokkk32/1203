@@ -1,0 +1,18 @@
+[HAMI-core Msg(57043:136620101693888:libvgpu.c:856)]: Initializing.....
+/mnt/proj/progdtd/.venv/lib/python3.10/site-packages/torch/_utils.py:776: UserWarning: TypedStorage is deprecated. It will be removed in the future and UntypedStorage will be the only storage class. This should only matter to you if you are using storages directly.  To access UntypedStorage directly, use tensor.untyped_storage() instead of tensor.storage()
+  return self.fget.__get__(instance, owner)()
+[HAMI-core Msg(57043:136620101693888:libvgpu.c:878)]: Initialized
+/mnt/proj/progdtd/.venv/lib/python3.10/site-packages/torch/nn/modules/conv.py:459: UserWarning: Applied workaround for CuDNN issue, install nvrtc.so (Triggered internally at ../aten/src/ATen/native/cudnn/Conv_v8.cpp:80.)
+  return F.conv2d(input, weight, bias, self.stride,
+Scanned 12, animal candidates 0
+Scanned 132, animal candidates 4
+Scanned 252, animal candidates 4
+Scanned 372, animal candidates 6
+Scanned 492, animal candidates 7
+Scanned 612, animal candidates 11
+Scanned 732, animal candidates 14
+Scanned 852, animal candidates 16
+Scanned 972, animal candidates 24
+Scanned 1092, animal candidates 32
+Final: 1200 frames, 34 candidates
+[HAMI-core Msg(57043:136620101693888:multiprocess_memory_limit.c:455)]: Calling exit handler 57043

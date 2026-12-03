@@ -5,6 +5,7 @@ sys.path.insert(0,str(ROOT/'hybrid_spatial_channel_pilot'))
 from hybrid_io import cohort,old_prog,average_precision
 from expanded_pool import pool
 from rank_cached import features
+from hybrid_report import cached_legacy
 import matplotlib
 matplotlib.use('Agg')
 import matplotlib.pyplot as plt
@@ -37,6 +38,7 @@ def main():
         for row in rows:
             i=str(row['image_id']);candidates=pool(split,i);anchors=old_prog(split,i)
             cache=load(HERE/'cache'/split/(i+'.json'))
+            legacy=cached_legacy(row,split)
             for trace in cache['audit']:
                 final=trace['trace'][-1]
                 util.append(dict(split=split,image_id=i,group=trace['group'],policy=trace['policy'],**final))
@@ -51,6 +53,9 @@ def main():
                     for policy in ['global','spatial','hybrid']:
                         subset=[r for r in feasible if r['candidate'].startswith('new:') and r['policy']==policy and r['group']==load(HERE/'frozen_progressive.json')['by_policy'][policy]]
                         if subset:choices['cumulative_'+policy]=max(subset,key=lambda r:r.get('psnr') or -1)
+                    for old in legacy:
+                        if old['method']!='strong_prog' and old['cap']==cap and old['match']==('packets' if match=='packet' else match) and old['bytes']<=limit:
+                            choices[old['method']]=old
                     for method,r in choices.items():
                         assert r['bytes']<=limit and r['tp']+r['fn']==len(row['boxes'])
                         selected.append({**r,'split':split,'image_id':i,'camera':row['location'],'selector':method,'cap':cap,'match':match,'budget_B':limit})
@@ -98,7 +103,7 @@ def main():
         for match in ['packet','matched']:
             for x,y,name in [('cap','recall','packet_recall'),('payload_B','recall','rate_recall'),('payload_B','psnr','rate_psnr')]:
                 plt.figure(figsize=(7,4))
-                for m in ['strong_global','cumulative_global','linear_sender','sender_psnr','diagnostic_recall']:
+                for m in ['strong_global','cumulative_global','linear_sender','sender_psnr','hevc','webp','diagnostic_recall']:
                     a=sorted([r for r in summary if r['split']==split and r['match']==match and r['method']==m],key=lambda r:r['cap'])
                     if a:plt.plot([r[x] for r in a],[r[y] for r in a],marker='o',label=m)
                 plt.xlabel(x);plt.ylabel(y);plt.legend(fontsize=8);plt.tight_layout();plt.savefig(HERE/'figures'/f'{split}_{match}_{name}.png');plt.close()

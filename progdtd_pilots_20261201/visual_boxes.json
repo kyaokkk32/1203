@@ -1,0 +1,302 @@
+{
+  "coordinate_system": "normalized xyxy",
+  "provenance": "Approximate boxes visually marked by the assistant on original, model-independent Kodak contact sheets. The annotations cover selected objects only. A null COCO ID denotes an object outside the evaluation vocabulary. Use for localization spot checks and reconstruction on these foreground regions. Do not infer dataset AP, false positives, wildlife performance or population prevalence from these partial labels.",
+  "images": {
+    "kodim01.png": [
+      {
+        "label": "upper_left_window",
+        "coco_id": null,
+        "xyxy": [
+          0.04167,
+          0.05469,
+          0.21094,
+          0.30078
+        ]
+      },
+      {
+        "label": "ground_floor_door",
+        "coco_id": null,
+        "xyxy": [
+          0.26563,
+          0.50391,
+          0.4349,
+          0.92188
+        ]
+      }
+    ],
+    "kodim02.png": [
+      {
+        "label": "round_white_latch",
+        "coco_id": null,
+        "xyxy": [
+          0.28385,
+          0.375,
+          0.40365,
+          0.54688
+        ]
+      }
+    ],
+    "kodim03.png": [
+      {
+        "label": "yellow_cap",
+        "coco_id": null,
+        "xyxy": [
+          0.09375,
+          0.14453,
+          0.39323,
+          0.59766
+        ]
+      },
+      {
+        "label": "orange_cap",
+        "coco_id": null,
+        "xyxy": [
+          0.40365,
+          0.33594,
+          0.60417,
+          0.69141
+        ]
+      },
+      {
+        "label": "green_cap",
+        "coco_id": null,
+        "xyxy": [
+          0.59375,
+          0.4375,
+          0.74219,
+          0.74609
+        ]
+      },
+      {
+        "label": "pink_cap",
+        "coco_id": null,
+        "xyxy": [
+          0.71094,
+          0.52734,
+          0.85156,
+          0.78516
+        ]
+      },
+      {
+        "label": "blue_cap",
+        "coco_id": null,
+        "xyxy": [
+          0.80469,
+          0.61328,
+          0.92708,
+          0.84766
+        ]
+      }
+    ],
+    "kodim04.png": [
+      {
+        "label": "person",
+        "coco_id": 1,
+        "xyxy": [
+          0,
+          0.02083,
+          0.99609,
+          0.9974
+        ]
+      }
+    ],
+    "kodim06.png": [
+      {
+        "label": "boat",
+        "coco_id": 9,
+        "xyxy": [
+          0.15625,
+          0.10938,
+          0.72656,
+          0.76172
+        ]
+      }
+    ],
+    "kodim07.png": [
+      {
+        "label": "pink_flower",
+        "coco_id": null,
+        "xyxy": [
+          0.4349,
+          0.27734,
+          0.63542,
+          0.66797
+        ]
+      },
+      {
+        "label": "red_flower",
+        "coco_id": null,
+        "xyxy": [
+          0.67448,
+          0.66016,
+          0.86719,
+          0.95313
+        ]
+      }
+    ],
+    "kodim09.png": [
+      {
+        "label": "boat",
+        "coco_id": 9,
+        "xyxy": [
+          0.42188,
+          0.14063,
+          0.87109,
+          0.88281
+        ]
+      }
+    ],
+    "kodim10.png": [
+      {
+        "label": "boat",
+        "coco_id": 9,
+        "xyxy": [
+          0,
+          0,
+          0.82813,
+          0.89063
+        ]
+      }
+    ],
+    "kodim11.png": [
+      {
+        "label": "boat",
+        "coco_id": 9,
+        "xyxy": [
+          0.41146,
+          0,
+          0.83333,
+          0.77344
+        ]
+      }
+    ],
+    "kodim12.png": [
+      {
+        "label": "person",
+        "coco_id": 1,
+        "xyxy": [
+          0.28385,
+          0.19922,
+          0.40885,
+          0.77344
+        ]
+      },
+      {
+        "label": "person",
+        "coco_id": 1,
+        "xyxy": [
+          0.375,
+          0.125,
+          0.49479,
+          0.70703
+        ]
+      }
+    ],
+    "kodim14.png": [
+      {
+        "label": "boat",
+        "coco_id": 9,
+        "xyxy": [
+          0.01042,
+          0.40234,
+          0.86458,
+          0.86328
+        ]
+      }
+    ],
+    "kodim15.png": [
+      {
+        "label": "person",
+        "coco_id": 1,
+        "xyxy": [
+          0.09896,
+          0,
+          0.97917,
+          0.99609
+        ]
+      }
+    ],
+    "kodim18.png": [
+      {
+        "label": "person",
+        "coco_id": 1,
+        "xyxy": [
+          0.17578,
+          0.20833,
+          0.88672,
+          0.96354
+        ]
+      }
+    ],
+    "kodim19.png": [
+      {
+        "label": "lighthouse",
+        "coco_id": null,
+        "xyxy": [
+          0.47266,
+          0.14323,
+          0.76953,
+          0.57813
+        ]
+      }
+    ],
+    "kodim20.png": [
+      {
+        "label": "airplane",
+        "coco_id": 5,
+        "xyxy": [
+          0.08073,
+          0.125,
+          0.9974,
+          0.96875
+        ]
+      }
+    ],
+    "kodim21.png": [
+      {
+        "label": "lighthouse",
+        "coco_id": null,
+        "xyxy": [
+          0.40885,
+          0.125,
+          0.5026,
+          0.60938
+        ]
+      }
+    ],
+    "kodim22.png": [
+      {
+        "label": "barn",
+        "coco_id": null,
+        "xyxy": [
+          0.15625,
+          0.08594,
+          0.63802,
+          0.61719
+        ]
+      }
+    ],
+    "kodim23.png": [
+      {
+        "label": "bird",
+        "coco_id": 16,
+        "xyxy": [
+          0.09115,
+          0.33984,
+          0.51042,
+          0.99609
+        ]
+      },
+      {
+        "label": "bird",
+        "coco_id": 16,
+        "xyxy": [
+          0.51823,
+          0.20703,
+          0.9974,
+          0.99609
+        ]
+      }
+    ]
+  }
+}
