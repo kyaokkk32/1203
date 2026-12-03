@@ -1,5 +1,6 @@
 """Camera-held-out validation of a sender-only linear candidate scorer."""
 from audit import *
+import numpy as np
 
 def features(r):
     # Discard TP/FP labels in outcomes. Only detector confidence scores enter features.

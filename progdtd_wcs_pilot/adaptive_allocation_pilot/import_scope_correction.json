@@ -1,0 +1,6 @@
+{
+  "reason": "source execution reimported audit.candidate_pool after patch; corrected scope binding before fitting",
+  "fit_data": "WCS 200 val only",
+  "external_results_used_for_selection": false,
+  "action": "archive earlier config and external partial cache; freeze corrected selector and rerun external"
+}

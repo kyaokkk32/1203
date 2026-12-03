@@ -31,8 +31,8 @@ def run():
         import rank_cached
         rank_cached.candidate_pool=pool
         # Separate named artifacts for the expanded roster, preserving earlier historical work.
-        source=Path(rank_cached.__file__).read_text().replace("'frozen_ranker.json'","'frozen_expanded_ranker.json'").replace("'ranker_selected.csv'","'expanded_ranker_selected.csv'")
-        scope=dict(rank_cached.__dict__);exec(compile(source,'expanded_ranker','exec'),scope);scope['run']()
+        source=Path(rank_cached.__file__).read_text().replace("'frozen_ranker.json'","'frozen_expanded_ranker.json'").replace("'ranker_selected.csv'","'expanded_ranker_selected.csv'").replace("historical measured 256px states; new compact paths excluded","historical 256px states plus completed new compact cumulative paths")
+        scope=dict(rank_cached.__dict__);exec(compile(source,'expanded_ranker','exec'),scope);scope['candidate_pool']=pool;scope['run']()
     elif phase=='diagnostic':
         audit.candidate_pool=pool
         audit.run()
