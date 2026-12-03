@@ -1,0 +1,21 @@
+[HAMI-core Msg(1228006:130859477119424:libvgpu.c:856)]: Initializing.....
+conventional val assigned 65 pending 65
+[HAMI-core Msg(1228006:130859477119424:libvgpu.c:878)]: Initialized
+/mnt/proj/progdtd/.venv/lib/python3.10/site-packages/torch/nn/modules/conv.py:459: UserWarning: Applied workaround for CuDNN issue, install nvrtc.so (Triggered internally at ../aten/src/ATen/native/cudnn/Conv_v8.cpp:80.)
+  return F.conv2d(input, weight, bias, self.stride,
+conventional val 10 / 65
+conventional val 20 / 65
+conventional val 30 / 65
+conventional val 40 / 65
+conventional val 50 / 65
+conventional val 60 / 65
+conventional val 65 / 65
+legacy val assigned 65 pending 65
+legacy val 10 / 65
+legacy val 20 / 65
+legacy val 30 / 65
+legacy val 40 / 65
+legacy val 50 / 65
+legacy val 60 / 65
+legacy val 65 / 65
+[HAMI-core Msg(1228006:130859477119424:multiprocess_memory_limit.c:455)]: Calling exit handler 1228006

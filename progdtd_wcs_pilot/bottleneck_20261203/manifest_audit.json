@@ -1,0 +1,33 @@
+{
+  "sha256": {
+    "manifest.json": "0c0216bf0ccda79a68e6ac1e0d2a6ec86efadb496465db5402ac3e1074ad4db1",
+    "wcs_splits.json": "c5fda786e263ef536d338d70d9f1dade9e24998770dc97538de9eb008e825c8f",
+    "wcs_20220205_bboxes_with_classes.zip": "59f5e0b7774ea35a2fd250fbdb05d493a7738602aa1450ccfbaa8d7f5147b382"
+  },
+  "val": {
+    "images": 200,
+    "gt_boxes": 311,
+    "cameras": 82,
+    "size_mismatches": 0,
+    "groups": {
+      "empty": 20,
+      "multi": 50,
+      "small": 50,
+      "night": 40,
+      "ordinary": 40
+    }
+  },
+  "test": {
+    "images": 600,
+    "gt_boxes": 933,
+    "cameras": 155,
+    "size_mismatches": 0,
+    "groups": {
+      "empty": 60,
+      "multi": 150,
+      "small": 150,
+      "night": 120,
+      "ordinary": 120
+    }
+  }
+}

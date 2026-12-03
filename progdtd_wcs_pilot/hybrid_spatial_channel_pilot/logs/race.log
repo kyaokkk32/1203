@@ -1,0 +1,26 @@
+[HAMI-core Msg(1417232:130281896083904:libvgpu.c:856)]: Initializing.....
+[HAMI-core Msg(1417232:130281896083904:libvgpu.c:878)]: Initialized
+race read 200 pending 200 specs 3
+/mnt/proj/progdtd/.venv/lib/python3.10/site-packages/torch/nn/modules/conv.py:459: UserWarning: Applied workaround for CuDNN issue, install nvrtc.so (Triggered internally at ../aten/src/ATen/native/cudnn/Conv_v8.cpp:80.)
+  return F.conv2d(input, weight, bias, self.stride,
+race 10 / 200
+race 20 / 200
+race 30 / 200
+race 40 / 200
+race 50 / 200
+race 60 / 200
+race 70 / 200
+race 80 / 200
+race 90 / 200
+race 100 / 200
+race 110 / 200
+race 120 / 200
+race 130 / 200
+race 140 / 200
+race 150 / 200
+race 160 / 200
+race 170 / 200
+race 180 / 200
+race 190 / 200
+race 200 / 200
+[HAMI-core Msg(1417232:130281896083904:multiprocess_memory_limit.c:455)]: Calling exit handler 1417232

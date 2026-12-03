@@ -1,0 +1,11 @@
+[HAMI-core Msg(1414917:127880225432000:libvgpu.c:856)]: Initializing.....
+Creating new Ultralytics Settings v0.0.8 file ✅ 
+View Ultralytics Settings with 'yolo settings' or at '/mnt/proj/progdtd_wcs_pilot/hybrid_spatial_channel_pilot/.ultralytics/Ultralytics/settings.json'
+Update Settings with 'yolo settings key=value', i.e. 'yolo settings runs_dir=path/to/dir'. For help see https://docs.ultralytics.com/usage/settings
+[HAMI-core Msg(1414917:127880225432000:libvgpu.c:878)]: Initialized
+smoke read 20 pending 20 specs 1
+/mnt/proj/progdtd/.venv/lib/python3.10/site-packages/torch/nn/modules/conv.py:459: UserWarning: Applied workaround for CuDNN issue, install nvrtc.so (Triggered internally at ../aten/src/ATen/native/cudnn/Conv_v8.cpp:80.)
+  return F.conv2d(input, weight, bias, self.stride,
+smoke 10 / 20
+smoke 20 / 20
+[HAMI-core Msg(1414917:127880225432000:multiprocess_memory_limit.c:455)]: Calling exit handler 1414917

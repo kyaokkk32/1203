@@ -1,0 +1,22 @@
+{
+  "misses": [
+    "animals/0305/0520.jpg",
+    "animals/0214/0025.jpg",
+    "animals/0106/0614.jpg",
+    "animals/0000/0477.jpg",
+    "animals/0125/0408.jpg",
+    "animals/0225/1538.jpg",
+    "animals/0063/0581.jpg",
+    "animals/0172/0631.jpg",
+    "animals/0026/1096.jpg",
+    "animals/0265/0359.jpg",
+    "animals/0125/1876.jpg",
+    "animals/0336/1025.jpg"
+  ],
+  "empty_false_positives": [
+    "animals/0106/0187.jpg",
+    "animals/0483/0903.jpg",
+    "animals/0483/0667.jpg",
+    "animals/0431/1883.jpg"
+  ]
+}

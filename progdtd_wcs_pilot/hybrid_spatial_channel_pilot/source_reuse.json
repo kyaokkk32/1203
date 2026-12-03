@@ -1,0 +1,10 @@
+{
+  "source": "/mnt/proj/progdtd_wcs_pilot/spatial_channel_pilot_20261203",
+  "reused_verified": {
+    "source_audit.json": "51d71c1120fa525bdcf6920b869c83e7367a019cf68b6f4cefe706ee998d2180",
+    "weight_audit.json": "a7f4a2203c770d56e94f7ca0393f5a7951c0fe336e7c46ebaa57c741be37ba41",
+    "frozen.json": "005ad3dad4ea4e3fb599ca5ce373d11f38e3fbd4a2740a110a144073c9c59721",
+    "rans_equivalence.json": "b7e5e1c65932851265b48aeb4d23d99c84fd6c0f67076457256ba9e5e5ce9869",
+    "config.json": "a708cc4040664b234f405ac5b59120fdec4fa5c70b97b9d573909afde8551050"
+  }
+}

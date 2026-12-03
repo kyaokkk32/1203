@@ -1,0 +1,25 @@
+[HAMI-core Msg(422712:133295871078848:libvgpu.c:856)]: Initializing.....
+[HAMI-core Msg(422712:133295871078848:libvgpu.c:878)]: Initialized
+/mnt/proj/progdtd/.venv/lib/python3.10/site-packages/torch/nn/modules/conv.py:459: UserWarning: Applied workaround for CuDNN issue, install nvrtc.so (Triggered internally at ../aten/src/ATen/native/cudnn/Conv_v8.cpp:80.)
+  return F.conv2d(input, weight, bias, self.stride,
+1 animals/0328/0671.jpg [1350, 2298, 3098, 3626, 3674, 3674]
+2 animals/0305/0520.jpg [1842, 3306, 5078, 7574, 8442, 8442]
+3 animals/0143/1214.jpg [2062, 3946, 6350, 10026, 11342, 11342]
+4 animals/0514/1752.jpg [1546, 2322, 3058, 3694, 3862, 3862]
+5 animals/0177/0270.jpg [1562, 2606, 3790, 5330, 5770, 5770]
+6 animals/0181/1037.jpg [1526, 2226, 2982, 3774, 3946, 3946]
+7 animals/0296/1848.jpg [2042, 3990, 6450, 10386, 12002, 12002]
+8 animals/0300/1148.jpg [1322, 1362, 1454, 1498, 1510, 1510]
+9 animals/0177/0283.jpg [2078, 3514, 5262, 7778, 8706, 8714]
+10 animals/0473/1361.jpg [2094, 4118, 6702, 10722, 12306, 12306]
+11 animals/0167/1830.jpg [2042, 3946, 6426, 10250, 11738, 11738]
+12 animals/0028/0995.jpg [1686, 2906, 4102, 5362, 5610, 5610]
+13 animals/0512/0137.jpg [2150, 3950, 6342, 10118, 11586, 11586]
+14 animals/0514/1865.jpg [2110, 4054, 6566, 10542, 12122, 12126]
+15 animals/0142/0975.jpg [2090, 4110, 6710, 10794, 12418, 12418]
+16 animals/0034/0188.jpg [1186, 1222, 1386, 1602, 1690, 1690]
+17 animals/0525/1776.jpg [1578, 2934, 4538, 6834, 7666, 7666]
+18 animals/0457/1064.jpg [1886, 3502, 5394, 7774, 8450, 8450]
+19 animals/0180/0008.jpg [2022, 3846, 6226, 9854, 11198, 11198]
+20 animals/0481/1360.jpg [1706, 2782, 3654, 4450, 4638, 4638]
+[HAMI-core Msg(422712:133295871078848:multiprocess_memory_limit.c:455)]: Calling exit handler 422712

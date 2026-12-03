@@ -1,0 +1,51 @@
+[HAMI-core Msg(1103219:123288361918912:libvgpu.c:856)]: Initializing.....
+[HAMI-core Msg(1103219:123288361918912:libvgpu.c:878)]: Initialized
+/mnt/proj/progdtd/.venv/lib/python3.10/site-packages/torch/nn/modules/conv.py:459: UserWarning: Applied workaround for CuDNN issue, install nvrtc.so (Triggered internally at ../aten/src/ATen/native/cudnn/Conv_v8.cpp:80.)
+  return F.conv2d(input, weight, bias, self.stride,
+prog_256_192y_128z.400b-packets.bin max rounding difference 1 (256, 192)
+prog_256_8y_6z.400b-packets.bin max rounding difference 1 (256, 192)
+prog_384_192y_128z.400b-packets.bin max rounding difference 0 (384, 288)
+prog_384_8y_6z.400b-packets.bin max rounding difference 0 (384, 288)
+prog_512_192y_128z.400b-packets.bin max rounding difference 0 (512, 384)
+prog_512_8y_6z.400b-packets.bin max rounding difference 0 (512, 384)
+prog_640_192y_128z.400b-packets.bin max rounding difference 0 (640, 480)
+prog_640_8y_6z.400b-packets.bin max rounding difference 0 (640, 480)
+smoke_256_base.400b-packets.bin max rounding difference 1 (256, 192)
+smoke_256_explore.400b-packets.bin max rounding difference 1 (640, 480)
+smoke_256_mixed_0.25.400b-packets.bin max rounding difference 0 (640, 480)
+smoke_256_mixed_0.5.400b-packets.bin max rounding difference 0 (640, 480)
+smoke_256_mixed_0.75.400b-packets.bin max rounding difference 0 (640, 480)
+smoke_256_oracle_gt_greedy.400b-packets.bin max rounding difference 0 (256, 192)
+smoke_256_roi.400b-packets.bin max rounding difference 1 (256, 192)
+smoke_256_uniform.400b-packets.bin max rounding difference 1 (256, 192)
+[HAMI-core Msg(1103219:123288361918912:multiprocess_memory_limit.c:455)]: Calling exit handler 1103219
+[HAMI-core Msg(1122419:124116998123968:libvgpu.c:856)]: Initializing.....
+[HAMI-core Msg(1122419:124116998123968:libvgpu.c:878)]: Initialized
+/mnt/proj/progdtd/.venv/lib/python3.10/site-packages/torch/nn/modules/conv.py:459: UserWarning: Applied workaround for CuDNN issue, install nvrtc.so (Triggered internally at ../aten/src/ATen/native/cudnn/Conv_v8.cpp:80.)
+  return F.conv2d(input, weight, bias, self.stride,
+val_256_base.400b-packets.bin max rounding difference 0 (256, 192)
+val_256_explore.400b-packets.bin max rounding difference 0 (640, 480)
+val_256_jpeg.400b-packets.bin max rounding difference 0 (256, 192)
+val_256_jpeg_roi.400b-packets.bin max rounding difference 0 (256, 192)
+val_256_mixed_0.25.400b-packets.bin max rounding difference 0 (640, 480)
+val_256_mixed_0.5.400b-packets.bin max rounding difference 1 (640, 480)
+val_256_mixed_0.75.400b-packets.bin max rounding difference 1 (640, 480)
+val_256_oracle_gt_greedy.400b-packets.bin max rounding difference 1 (256, 192)
+val_256_roi.400b-packets.bin max rounding difference 0 (256, 192)
+val_256_uniform.400b-packets.bin max rounding difference 1 (256, 192)
+val_256_webp.400b-packets.bin max rounding difference 0 (256, 192)
+[HAMI-core Msg(1122419:124116998123968:multiprocess_memory_limit.c:455)]: Calling exit handler 1122419
+[HAMI-core Msg(1142990:135148268794304:libvgpu.c:856)]: Initializing.....
+[HAMI-core Msg(1142990:135148268794304:libvgpu.c:878)]: Initialized
+/mnt/proj/progdtd/.venv/lib/python3.10/site-packages/torch/nn/modules/conv.py:459: UserWarning: Applied workaround for CuDNN issue, install nvrtc.so (Triggered internally at ../aten/src/ATen/native/cudnn/Conv_v8.cpp:80.)
+  return F.conv2d(input, weight, bias, self.stride,
+test_256_base.400b-packets.bin max rounding difference 1 (256, 192)
+test_256_explore.400b-packets.bin max rounding difference 1 (256, 192)
+test_256_jpeg.400b-packets.bin max rounding difference 0 (256, 192)
+test_256_jpeg_roi.400b-packets.bin max rounding difference 1 (640, 480)
+test_256_mixed_0.75.400b-packets.bin max rounding difference 1 (256, 192)
+test_256_oracle_gt_greedy.400b-packets.bin max rounding difference 1 (256, 192)
+test_256_roi.400b-packets.bin max rounding difference 1 (256, 192)
+test_256_uniform.400b-packets.bin max rounding difference 0 (256, 192)
+test_256_webp.400b-packets.bin max rounding difference 0 (256, 192)
+[HAMI-core Msg(1142990:135148268794304:multiprocess_memory_limit.c:455)]: Calling exit handler 1142990

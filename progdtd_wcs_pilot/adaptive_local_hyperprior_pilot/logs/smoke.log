@@ -1,0 +1,33 @@
+[HAMI-core Msg(1437798:136848715821504:libvgpu.c:856)]: Initializing.....
+Traceback (most recent call last):
+  File "/mnt/proj/progdtd_wcs_pilot/adaptive_local_hyperprior_pilot/local_experiment.py", line 13, in <module>
+    from hybrid_io import (cohort,Scene,fit,roi_masks,regional_quality,detections,detector,setup,atomic,
+ModuleNotFoundError: No module named 'hybrid_io'
+[HAMI-core Msg(1437798:136848715821504:multiprocess_memory_limit.c:455)]: Calling exit handler 1437798
+[HAMI-core Msg(1438138:131291027362240:libvgpu.c:856)]: Initializing.....
+Creating new Ultralytics Settings v0.0.8 file ✅ 
+View Ultralytics Settings with 'yolo settings' or at '/mnt/proj/progdtd_wcs_pilot/adaptive_local_hyperprior_pilot/.ultralytics/Ultralytics/settings.json'
+Update Settings with 'yolo settings key=value', i.e. 'yolo settings runs_dir=path/to/dir'. For help see https://docs.ultralytics.com/usage/settings
+[HAMI-core Msg(1438138:131291027362240:libvgpu.c:878)]: Initialized
+smoke pending 20
+/mnt/proj/progdtd/.venv/lib/python3.10/site-packages/torch/nn/modules/conv.py:459: UserWarning: Applied workaround for CuDNN issue, install nvrtc.so (Triggered internally at ../aten/src/ATen/native/cudnn/Conv_v8.cpp:80.)
+  return F.conv2d(input, weight, bias, self.stride,
+Traceback (most recent call last):
+  File "/mnt/proj/progdtd_wcs_pilot/adaptive_local_hyperprior_pilot/local_experiment.py", line 359, in <module>
+    main()
+  File "/mnt/proj/progdtd/.venv/lib/python3.10/site-packages/torch/utils/_contextlib.py", line 115, in decorate_context
+    return func(*args, **kwargs)
+  File "/mnt/proj/progdtd_wcs_pilot/adaptive_local_hyperprior_pilot/local_experiment.py", line 353, in main
+    value=fixed_state(s,r,split,codes[0],phase,r['image_id']==example)
+  File "/mnt/proj/progdtd_wcs_pilot/adaptive_local_hyperprior_pilot/local_experiment.py", line 138, in fixed_state
+    active=torch.arange(y.shape[1])[None,:,None,None]<torch.tensor(left.depth[None,None],dtype=torch.int32)
+TypeError: can't convert np.ndarray of type numpy.uint16. The only supported types are: float64, float32, float16, complex64, complex128, int64, int32, int16, int8, uint8, and bool.
+[HAMI-core Msg(1438138:131291027362240:multiprocess_memory_limit.c:455)]: Calling exit handler 1438138
+[HAMI-core Msg(1438656:140426141323712:libvgpu.c:856)]: Initializing.....
+[HAMI-core Msg(1438656:140426141323712:libvgpu.c:878)]: Initialized
+smoke pending 20
+/mnt/proj/progdtd/.venv/lib/python3.10/site-packages/torch/nn/modules/conv.py:459: UserWarning: Applied workaround for CuDNN issue, install nvrtc.so (Triggered internally at ../aten/src/ATen/native/cudnn/Conv_v8.cpp:80.)
+  return F.conv2d(input, weight, bias, self.stride,
+10 / 20
+20 / 20
+[HAMI-core Msg(1438656:140426141323712:multiprocess_memory_limit.c:455)]: Calling exit handler 1438656

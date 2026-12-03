@@ -1,0 +1,7 @@
+{'extra_packets': 0, 'validation_ratio': 0, 'validation_recall': 0.012861736334405145, 'test_recall': 0.01929260450160772, 'test_mean_bytes': 800.5666666666667}
+{'extra_packets': 1, 'validation_ratio': 0, 'validation_recall': 0.01607717041800643, 'test_recall': 0.027867095391211148, 'test_mean_bytes': 957.95}
+{'extra_packets': 2, 'validation_ratio': 0, 'validation_recall': 0.04180064308681672, 'test_recall': 0.04823151125401929, 'test_mean_bytes': 1343.2766666666666}
+{'extra_packets': 3, 'validation_ratio': 0, 'validation_recall': 0.0932475884244373, 'test_recall': 0.08145766345123258, 'test_mean_bytes': 1791.7466666666667}
+{'extra_packets': 4, 'validation_ratio': 0, 'validation_recall': 0.11254019292604502, 'test_recall': 0.09431939978563773, 'test_mean_bytes': 2152.77}
+{'extra_packets': 6, 'validation_ratio': 0, 'validation_recall': 0.15434083601286175, 'test_recall': 0.12433011789924973, 'test_mean_bytes': 2742.2166666666667}
+{'extra_packets': 8, 'validation_ratio': 0, 'validation_recall': 0.18006430868167203, 'test_recall': 0.15005359056806003, 'test_mean_bytes': 3361.1033333333335}

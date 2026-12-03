@@ -1,0 +1,42 @@
+[HAMI-core Msg(1421022:125256932368832:libvgpu.c:856)]: Initializing.....
+[HAMI-core Msg(1421022:125256932368832:libvgpu.c:878)]: Initialized
+/mnt/proj/progdtd/.venv/lib/python3.10/site-packages/torch/nn/modules/conv.py:459: UserWarning: Applied workaround for CuDNN issue, install nvrtc.so (Triggered internally at ../aten/src/ATen/native/cudnn/Conv_v8.cpp:80.)
+  return F.conv2d(input, weight, bias, self.stride,
+         941278 function calls (843136 primitive calls) in 7.272 seconds
+
+   Ordered by: cumulative time
+   List reduced from 1064 to 28 due to restriction <28>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+        1    0.003    0.003    7.272    7.272 experiment_h.py:145(run_sample)
+       84    0.001    0.000    3.445    0.041 hybrid_planner.py:189(choose)
+       70    0.036    0.001    3.311    0.047 hybrid_planner.py:239(greedy)
+    13311    0.037    0.000    3.091    0.000 hybrid_planner.py:171(action)
+     2014    0.011    0.000    3.045    0.002 hybrid_planner.py:49(record)
+      960    0.019    0.000    2.948    0.003 spcodec.py:154(y_record)
+    13064    0.013    0.000    2.924    0.000 hybrid_planner.py:146(encode_action)
+      988    0.009    0.000    2.916    0.003 spcodec.py:39(encode)
+      988    2.882    0.003    2.882    0.003 entropy_models.py:76(encode_with_indexes)
+        1    0.000    0.000    1.789    1.789 experiment_h.py:141(predictions_group)
+        1    0.001    0.001    1.789    1.789 experiment.py:69(detections)
+        6    0.000    0.000    1.713    0.285 model.py:494(predict)
+        6    0.000    0.000    1.298    0.216 predictor.py:253(__call__)
+       54    0.000    0.000    1.298    0.024 _contextlib.py:24(generator_context)
+       54    0.000    0.000    1.297    0.024 {method 'send' of 'generator' objects}
+       54    0.001    0.000    1.297    0.024 predictor.py:351(stream_inference)
+       48    0.001    0.000    1.134    0.024 hybrid_planner.py:82(image)
+       48    0.000    0.000    1.119    0.023 hybrid_io.py:100(image)
+ 5315/131    0.015    0.000    0.930    0.007 module.py:1494(_call_impl)
+       48    0.011    0.000    0.857    0.018 hybrid_io.py:84(state)
+      640    0.008    0.000    0.856    0.001 hybrid_io.py:61(decode)
+       48    0.000    0.000    0.836    0.017 hybrid_io.py:86(<listcomp>)
+  390/278    0.004    0.000    0.757    0.003 container.py:215(forward)
+      306    0.003    0.000    0.726    0.002 spcodec.py:44(decode)
+      306    0.701    0.002    0.701    0.002 entropy_models.py:79(decode_with_indexes)
+       36    0.000    0.000    0.563    0.016 ops.py:71(time)
+       36    0.000    0.000    0.563    0.016 __init__.py:678(synchronize)
+       18    0.000    0.000    0.562    0.031 ops.py:62(__exit__)
+
+
+84
+[HAMI-core Msg(1421022:125256932368832:multiprocess_memory_limit.c:455)]: Calling exit handler 1421022

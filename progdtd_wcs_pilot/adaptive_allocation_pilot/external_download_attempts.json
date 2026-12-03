@@ -1,0 +1,17 @@
+[
+  {
+    "url": "https://api.figshare.com/v2/articles/28202888",
+    "status": "downloaded",
+    "bytes": 7421
+  },
+  {
+    "url": "https://lila.science/wp-content/uploads/2020/03/lila_sas_urls.txt",
+    "status": "downloaded",
+    "bytes": 3781
+  },
+  {
+    "url": "https://raw.githubusercontent.com/agentmorris/MegaDetector/main/megadetector.md",
+    "status": "downloaded",
+    "bytes": 54967
+  }
+]

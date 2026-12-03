@@ -1,0 +1,10 @@
+{
+  "wcs_sha256": {
+    "manifest.json": "0c0216bf0ccda79a68e6ac1e0d2a6ec86efadb496465db5402ac3e1074ad4db1",
+    "wcs_splits.json": "c5fda786e263ef536d338d70d9f1dade9e24998770dc97538de9eb008e825c8f",
+    "wcs_20220205_bboxes_with_classes.zip": "59f5e0b7774ea35a2fd250fbdb05d493a7738602aa1450ccfbaa8d7f5147b382"
+  },
+  "detector_sha256": "daa6cd5d2e3fd52754889cd9c702f73c0349a8388318952e6eaf83e0667543e4",
+  "ffmpeg_version": "ffmpeg version n9.0.2-17-g2a571b6068-20260930 Copyright (c) 2000-2026 the FFmpeg developers",
+  "progdtd_commit": "fa168461d636d6b55dec083adc4b9076c0d84785"
+}

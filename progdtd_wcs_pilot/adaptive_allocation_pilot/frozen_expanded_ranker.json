@@ -1,0 +1,24 @@
+{
+  "alpha": 1,
+  "weights": [
+    -0.28071613387961697,
+    -0.49172297093223777,
+    0.592715814333451,
+    0.26534935751348115,
+    1.6374192186826608,
+    -1.2682656713943907,
+    0.12431236724637419,
+    -0.02668959902424891,
+    0.08799296732216262,
+    0.07019087421079981
+  ],
+  "validation_oof_tp": {
+    "1": 199,
+    "10": 199,
+    "100": 199,
+    "1000": 199
+  },
+  "features": "bias, psnr/40,ssim,bytes/9408,sum_conf,max_conf,count_0.2,count_0.5,is_global,is_compact",
+  "training": "validation cameras, fivefold OOF alpha selection; GT used for fitting only",
+  "candidate_set": "historical measured 256px states; new compact paths excluded"
+}

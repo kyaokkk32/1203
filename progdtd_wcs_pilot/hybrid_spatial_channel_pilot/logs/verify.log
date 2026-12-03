@@ -1,0 +1,6 @@
+[HAMI-core Msg(1433225:124349228085696:libvgpu.c:856)]: Initializing.....
+[HAMI-core Msg(1433225:124349228085696:libvgpu.c:878)]: Initialized
+/mnt/proj/progdtd/.venv/lib/python3.10/site-packages/torch/nn/modules/conv.py:956: UserWarning: Applied workaround for CuDNN issue, install nvrtc.so (Triggered internally at ../aten/src/ATen/native/cudnn/Conv_v8.cpp:80.)
+  return F.conv_transpose2d(
+verified 18 packet streams and complete cohort files
+[HAMI-core Msg(1433225:124349228085696:multiprocess_memory_limit.c:455)]: Calling exit handler 1433225

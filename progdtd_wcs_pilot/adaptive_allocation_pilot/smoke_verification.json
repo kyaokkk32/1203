@@ -1,0 +1,12 @@
+{
+  "images": 20,
+  "decoded_budget_states": 3228,
+  "per_state_integer_y_checked_in_parser": true,
+  "shared_context_sent_once": true,
+  "groups": [
+    4,
+    8,
+    16,
+    32
+  ]
+}

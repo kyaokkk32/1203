@@ -1,0 +1,15 @@
+[HAMI-core Msg(1442860:124841353900480:libvgpu.c:856)]: Initializing.....
+[HAMI-core Msg(1442860:124841353900480:utils.c:32)]: unified_lock locked, waiting 1 second...
+[HAMI-core Msg(1442860:124841353900480:utils.c:32)]: unified_lock locked, waiting 1 second...
+[HAMI-core Msg(1442860:124841353900480:libvgpu.c:878)]: Initialized
+system_val pending 66
+/mnt/proj/progdtd/.venv/lib/python3.10/site-packages/torch/nn/modules/conv.py:459: UserWarning: Applied workaround for CuDNN issue, install nvrtc.so (Triggered internally at ../aten/src/ATen/native/cudnn/Conv_v8.cpp:80.)
+  return F.conv2d(input, weight, bias, self.stride,
+10 / 66
+20 / 66
+30 / 66
+40 / 66
+50 / 66
+60 / 66
+66 / 66
+[HAMI-core Msg(1442860:124841353900480:multiprocess_memory_limit.c:455)]: Calling exit handler 1442860

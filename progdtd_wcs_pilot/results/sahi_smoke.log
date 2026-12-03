@@ -1,0 +1,45 @@
+[HAMI-core Msg(394989:125430426763712:libvgpu.c:856)]: Initializing.....
+[HAMI-core Msg(394989:125430426763712:libvgpu.c:878)]: Initialized
+[33;20m2026-12-02 13:32:19,919 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+/mnt/proj/progdtd/.venv/lib/python3.10/site-packages/torch/nn/modules/conv.py:459: UserWarning: Applied workaround for CuDNN issue, install nvrtc.so (Triggered internally at ../aten/src/ATen/native/cudnn/Conv_v8.cpp:80.)
+  return F.conv2d(input, weight, bias, self.stride,
+1 animals/0328/0671.jpg 2 2.053
+[33;20m2026-12-02 13:32:21,982 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+2 animals/0305/0520.jpg 30 0.352
+[33;20m2026-12-02 13:32:22,373 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+3 animals/0143/1214.jpg 1 0.29
+[33;20m2026-12-02 13:32:22,680 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+4 animals/0514/1752.jpg 3 0.279
+[33;20m2026-12-02 13:32:22,976 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+5 animals/0177/0270.jpg 2 0.207
+[33;20m2026-12-02 13:32:23,202 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+6 animals/0181/1037.jpg 2 0.309
+[33;20m2026-12-02 13:32:23,520 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+7 animals/0296/1848.jpg 1 0.159
+[33;20m2026-12-02 13:32:23,703 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+8 animals/0300/1148.jpg 2 0.317
+[33;20m2026-12-02 13:32:24,044 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+9 animals/0177/0283.jpg 0 0.258
+[33;20m2026-12-02 13:32:24,331 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+10 animals/0473/1361.jpg 0 0.289
+[33;20m2026-12-02 13:32:24,647 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+11 animals/0167/1830.jpg 1 0.304
+[33;20m2026-12-02 13:32:24,962 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+12 animals/0028/0995.jpg 0 0.154
+[33;20m2026-12-02 13:32:25,146 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+13 animals/0512/0137.jpg 0 0.298
+[33;20m2026-12-02 13:32:25,473 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+14 animals/0514/1865.jpg 1 0.276
+[33;20m2026-12-02 13:32:25,777 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+15 animals/0142/0975.jpg 0 0.292
+[33;20m2026-12-02 13:32:26,074 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+16 animals/0034/0188.jpg 4 0.175
+[33;20m2026-12-02 13:32:26,277 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+17 animals/0525/1776.jpg 10 0.167
+[33;20m2026-12-02 13:32:26,473 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+18 animals/0457/1064.jpg 0 0.293
+[33;20m2026-12-02 13:32:26,796 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+19 animals/0180/0008.jpg 1 0.226
+[33;20m2026-12-02 13:32:27,039 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+20 animals/0481/1360.jpg 8 0.317
+[HAMI-core Msg(394989:125430426763712:multiprocess_memory_limit.c:455)]: Calling exit handler 394989

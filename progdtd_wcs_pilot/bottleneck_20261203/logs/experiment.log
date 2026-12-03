@@ -1,0 +1,246 @@
+[HAMI-core Msg(1094183:129412567495104:libvgpu.c:856)]: Initializing.....
+Creating new Ultralytics Settings v0.0.8 file ✅ 
+View Ultralytics Settings with 'yolo settings' or at '/mnt/proj/progdtd_wcs_pilot/bottleneck_20261203/.ultralytics/Ultralytics/settings.json'
+Update Settings with 'yolo settings key=value', i.e. 'yolo settings runs_dir=path/to/dir'. For help see https://docs.ultralytics.com/usage/settings
+[HAMI-core Msg(1094183:129412567495104:libvgpu.c:878)]: Initialized
+/mnt/proj/progdtd/.venv/lib/python3.10/site-packages/torch/nn/modules/conv.py:459: UserWarning: Applied workaround for CuDNN issue, install nvrtc.so (Triggered internally at ../aten/src/ATen/native/cudnn/Conv_v8.cpp:80.)
+  return F.conv2d(input, weight, bias, self.stride,
+actual latent dimensions: (192, 128)
+base smoke 20 resume 0
+base smoke 10 / 20
+base smoke 20 / 20
+region smoke 20 resume 0
+region smoke 10 / 20
+region smoke 20 / 20
+[HAMI-core Msg(1094183:129412567495104:multiprocess_memory_limit.c:455)]: Calling exit handler 1094183
+[HAMI-core Msg(1096545:127726396768704:libvgpu.c:856)]: Initializing.....
+[HAMI-core Warn(1096545:127726396768704:multiprocess_memory_limit.c:548)]: Kick dead proc 1094883
+[HAMI-core Msg(1096545:127726396768704:libvgpu.c:878)]: Initialized
+/mnt/proj/progdtd/.venv/lib/python3.10/site-packages/torch/nn/modules/conv.py:459: UserWarning: Applied workaround for CuDNN issue, install nvrtc.so (Triggered internally at ../aten/src/ATen/native/cudnn/Conv_v8.cpp:80.)
+  return F.conv2d(input, weight, bias, self.stride,
+actual latent dimensions: (192, 128)
+base smoke 20 resume 20
+region smoke 20 resume 20
+Traceback (most recent call last):
+  File "/mnt/proj/progdtd_wcs_pilot/bottleneck_20261203/experiment.py", line 474, in <module>
+    main()
+  File "/mnt/proj/progdtd/.venv/lib/python3.10/site-packages/torch/utils/_contextlib.py", line 115, in decorate_context
+    return func(*args, **kwargs)
+  File "/mnt/proj/progdtd_wcs_pilot/bottleneck_20261203/experiment.py", line 457, in main
+    from summarize import select_base, select_region, finalize
+ImportError: cannot import name 'select_base' from 'summarize' (/mnt/proj/progdtd/source/summarize.py)
+[HAMI-core Msg(1096545:127726396768704:multiprocess_memory_limit.c:455)]: Calling exit handler 1096545
+[HAMI-core Msg(1096847:125008618185152:libvgpu.c:856)]: Initializing.....
+[HAMI-core Msg(1096847:125008618185152:libvgpu.c:878)]: Initialized
+/mnt/proj/progdtd/.venv/lib/python3.10/site-packages/torch/nn/modules/conv.py:459: UserWarning: Applied workaround for CuDNN issue, install nvrtc.so (Triggered internally at ../aten/src/ATen/native/cudnn/Conv_v8.cpp:80.)
+  return F.conv2d(input, weight, bias, self.stride,
+actual latent dimensions: (192, 128)
+base smoke 20 resume 20
+region smoke 20 resume 20
+base val 200 resume 0
+base val 10 / 200
+base val 20 / 200
+base val 30 / 200
+base val 40 / 200
+base val 50 / 200
+base val 60 / 200
+base val 70 / 200
+base val 80 / 200
+base val 90 / 200
+[HAMI-core Msg(1101366:133134117970368:libvgpu.c:856)]: Initializing.....
+[HAMI-core Warn(1101366:133134117970368:multiprocess_memory_limit.c:548)]: Kick dead proc 1096847
+[HAMI-core Msg(1101366:133134117970368:libvgpu.c:878)]: Initialized
+/mnt/proj/progdtd/.venv/lib/python3.10/site-packages/torch/nn/modules/conv.py:459: UserWarning: Applied workaround for CuDNN issue, install nvrtc.so (Triggered internally at ../aten/src/ATen/native/cudnn/Conv_v8.cpp:80.)
+  return F.conv2d(input, weight, bias, self.stride,
+actual latent dimensions: (192, 128)
+base smoke 20 resume 0
+base smoke 10 / 20
+base smoke 20 / 20
+region smoke 20 resume 0
+region smoke 10 / 20
+region smoke 20 / 20
+[HAMI-core Msg(1101366:133134117970368:multiprocess_memory_limit.c:455)]: Calling exit handler 1101366
+[HAMI-core Msg(1103590:139397346144704:libvgpu.c:856)]: Initializing.....
+[HAMI-core Msg(1103590:139397346144704:libvgpu.c:878)]: Initialized
+/mnt/proj/progdtd/.venv/lib/python3.10/site-packages/torch/nn/modules/conv.py:459: UserWarning: Applied workaround for CuDNN issue, install nvrtc.so (Triggered internally at ../aten/src/ATen/native/cudnn/Conv_v8.cpp:80.)
+  return F.conv2d(input, weight, bias, self.stride,
+actual latent dimensions: (192, 128)
+base smoke 20 resume 20
+region smoke 20 resume 20
+Traceback (most recent call last):
+  File "/mnt/proj/progdtd_wcs_pilot/bottleneck_20261203/experiment.py", line 476, in <module>
+    main()
+  File "/mnt/proj/progdtd/.venv/lib/python3.10/site-packages/torch/utils/_contextlib.py", line 115, in decorate_context
+    return func(*args, **kwargs)
+  File "/mnt/proj/progdtd_wcs_pilot/bottleneck_20261203/experiment.py", line 459, in main
+    from bottleneck_summary import select_base, select_region, finalize
+  File "/mnt/proj/progdtd_wcs_pilot/bottleneck_20261203/bottleneck_summary.py", line 324
+    pick = rd[near['side'],focus,*near['fractions']]
+                                 ^
+SyntaxError: invalid syntax
+[HAMI-core Msg(1103590:139397346144704:multiprocess_memory_limit.c:455)]: Calling exit handler 1103590
+[HAMI-core Msg(1103943:125603849007552:libvgpu.c:856)]: Initializing.....
+[HAMI-core Msg(1103943:125603849007552:libvgpu.c:878)]: Initialized
+/mnt/proj/progdtd/.venv/lib/python3.10/site-packages/torch/nn/modules/conv.py:459: UserWarning: Applied workaround for CuDNN issue, install nvrtc.so (Triggered internally at ../aten/src/ATen/native/cudnn/Conv_v8.cpp:80.)
+  return F.conv2d(input, weight, bias, self.stride,
+actual latent dimensions: (192, 128)
+base smoke 20 resume 20
+region smoke 20 resume 20
+base val 200 resume 0
+[HAMI-core Msg(1104464:126464112280000:libvgpu.c:856)]: Initializing.....
+[HAMI-core Warn(1104464:126464112280000:multiprocess_memory_limit.c:548)]: Kick dead proc 1103943
+[HAMI-core Msg(1104464:126464112280000:libvgpu.c:878)]: Initialized
+/mnt/proj/progdtd/.venv/lib/python3.10/site-packages/torch/nn/modules/conv.py:459: UserWarning: Applied workaround for CuDNN issue, install nvrtc.so (Triggered internally at ../aten/src/ATen/native/cudnn/Conv_v8.cpp:80.)
+  return F.conv2d(input, weight, bias, self.stride,
+actual latent dimensions: (192, 128)
+base smoke 20 resume 20
+region smoke 20 resume 20
+base val 200 resume 5
+base val 10 / 195
+base val 20 / 195
+base val 30 / 195
+base val 40 / 195
+base val 50 / 195
+base val 60 / 195
+base val 70 / 195
+base val 80 / 195
+base val 90 / 195
+base val 100 / 195
+base val 110 / 195
+base val 120 / 195
+base val 130 / 195
+base val 140 / 195
+base val 150 / 195
+base val 160 / 195
+base val 170 / 195
+base val 180 / 195
+base val 190 / 195
+base val 195 / 195
+region val 200 resume 0
+region val 10 / 200
+region val 20 / 200
+region val 30 / 200
+region val 40 / 200
+region val 50 / 200
+region val 60 / 200
+region val 70 / 200
+region val 80 / 200
+region val 90 / 200
+region val 100 / 200
+region val 110 / 200
+region val 120 / 200
+region val 130 / 200
+region val 140 / 200
+region val 150 / 200
+region val 160 / 200
+region val 170 / 200
+region val 180 / 200
+region val 190 / 200
+region val 200 / 200
+base test 600 resume 0
+base test 10 / 600
+base test 20 / 600
+base test 30 / 600
+base test 40 / 600
+base test 50 / 600
+base test 60 / 600
+base test 70 / 600
+base test 80 / 600
+base test 90 / 600
+base test 100 / 600
+base test 110 / 600
+base test 120 / 600
+base test 130 / 600
+base test 140 / 600
+base test 150 / 600
+base test 160 / 600
+base test 170 / 600
+base test 180 / 600
+base test 190 / 600
+base test 200 / 600
+base test 210 / 600
+base test 220 / 600
+base test 230 / 600
+base test 240 / 600
+base test 250 / 600
+base test 260 / 600
+base test 270 / 600
+base test 280 / 600
+base test 290 / 600
+base test 300 / 600
+base test 310 / 600
+base test 320 / 600
+base test 330 / 600
+base test 340 / 600
+base test 350 / 600
+base test 360 / 600
+base test 370 / 600
+base test 380 / 600
+base test 390 / 600
+base test 400 / 600
+base test 410 / 600
+base test 420 / 600
+base test 430 / 600
+base test 440 / 600
+base test 450 / 600
+base test 460 / 600
+base test 470 / 600
+base test 480 / 600
+base test 490 / 600
+base test 500 / 600
+base test 510 / 600
+base test 520 / 600
+base test 530 / 600
+base test 540 / 600
+base test 550 / 600
+base test 560 / 600
+base test 570 / 600
+base test 580 / 600
+base test 590 / 600
+base test 600 / 600
+region test 600 resume 420
+region test 10 / 180
+region test 20 / 180
+region test 30 / 180
+[HAMI-core Msg(1144788:134506048491968:libvgpu.c:856)]: Initializing.....
+[HAMI-core Warn(1144788:134506048491968:multiprocess_memory_limit.c:548)]: Kick dead proc 1104464
+[HAMI-core Msg(1144788:134506048491968:libvgpu.c:878)]: Initialized
+/mnt/proj/progdtd/.venv/lib/python3.10/site-packages/torch/nn/modules/conv.py:459: UserWarning: Applied workaround for CuDNN issue, install nvrtc.so (Triggered internally at ../aten/src/ATen/native/cudnn/Conv_v8.cpp:80.)
+  return F.conv2d(input, weight, bias, self.stride,
+actual latent dimensions: (192, 128)
+base smoke 20 resume 20
+region smoke 20 resume 20
+base val 200 resume 200
+region val 200 resume 200
+base test 600 resume 600
+region test 600 resume 450
+region test 10 / 150
+region test 20 / 150
+region test 30 / 150
+region test 40 / 150
+region test 50 / 150
+region test 60 / 150
+region test 70 / 150
+region test 80 / 150
+region test 90 / 150
+region test 100 / 150
+region test 110 / 150
+region test 120 / 150
+region test 130 / 150
+region test 140 / 150
+region test 150 / 150
+Traceback (most recent call last):
+  File "/mnt/proj/progdtd_wcs_pilot/bottleneck_20261203/experiment.py", line 480, in <module>
+    main()
+  File "/mnt/proj/progdtd/.venv/lib/python3.10/site-packages/torch/utils/_contextlib.py", line 115, in decorate_context
+    return func(*args, **kwargs)
+  File "/mnt/proj/progdtd_wcs_pilot/bottleneck_20261203/experiment.py", line 476, in main
+    finalize(selection)
+  File "/mnt/proj/progdtd_wcs_pilot/bottleneck_20261203/bottleneck_summary.py", line 272, in finalize
+    ci.extend(boot(rows,ref,C['seed'],reference='original',**tags))
+TypeError: boot() got multiple values for argument 'reference'
+[HAMI-core Msg(1144788:134506048491968:multiprocess_memory_limit.c:455)]: Calling exit handler 1144788
+[HAMI-core Msg(1149066:123363366216128:libvgpu.c:856)]: Initializing.....
+[HAMI-core Msg(1149066:123363366216128:multiprocess_memory_limit.c:455)]: Calling exit handler 1149066
+[HAMI-core Msg(1150027:138304910807488:libvgpu.c:856)]: Initializing.....
+[HAMI-core Msg(1150027:138304910807488:multiprocess_memory_limit.c:455)]: Calling exit handler 1150027

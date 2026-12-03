@@ -1,0 +1,32 @@
+[
+  {
+    "model": 0,
+    "identical_cdf_indexes": true,
+    "identical_yz_bytes": true
+  },
+  {
+    "model": 1,
+    "identical_cdf_indexes": true,
+    "identical_yz_bytes": true
+  },
+  {
+    "model": 2,
+    "identical_cdf_indexes": true,
+    "identical_yz_bytes": true
+  },
+  {
+    "model": 3,
+    "identical_cdf_indexes": true,
+    "identical_yz_bytes": true
+  },
+  {
+    "model": 4,
+    "identical_cdf_indexes": true,
+    "identical_yz_bytes": true
+  },
+  {
+    "model": 5,
+    "identical_cdf_indexes": true,
+    "identical_yz_bytes": true
+  }
+]

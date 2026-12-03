@@ -1,0 +1,100 @@
+{
+  "sides": [
+    256,
+    384,
+    512,
+    640
+  ],
+  "fractions_y_z": [
+    [
+      0.02,
+      0.02
+    ],
+    [
+      0.04,
+      0.04
+    ],
+    [
+      0.1,
+      0.04
+    ],
+    [
+      0.1,
+      0.1
+    ],
+    [
+      0.2,
+      0.1
+    ],
+    [
+      0.4,
+      0.4
+    ],
+    [
+      1,
+      1
+    ]
+  ],
+  "budgets_packets": [
+    4,
+    8,
+    12,
+    14,
+    16,
+    24
+  ],
+  "packet_bytes": 400,
+  "packet_header_bytes": 8,
+  "receiver_detector": "MDV6-yolov9-c.pt",
+  "receiver_size": 640,
+  "reference_detector_size": 1280,
+  "confidence": 0.2,
+  "ap_export_confidence": 0.05,
+  "iou": 0.5,
+  "bootstrap_replicates": 2500,
+  "seed": 20261203,
+  "small_max_area_fraction": 0.01,
+  "region_fractions": [
+    0.2,
+    0.1
+  ],
+  "roi_confidence": 0.1,
+  "mixed_roi_shares": [
+    0.25,
+    0.5,
+    0.75
+  ],
+  "base_gate_min_served": 0.9,
+  "base_gate_min_recall": 0.03,
+  "validation_images": 200,
+  "test_images": 600,
+  "smoke_images": 20,
+  "codec_model": "/mnt/proj/progdtd/models/Lambda=0.01 - range=[0.0-1.0]",
+  "codec_model_slot": 2,
+  "codec_y_channels": 192,
+  "codec_z_channels": 128,
+  "frame_header_bytes": 9,
+  "record_header_bytes": 26,
+  "entropy_index_device": "cpu_per_record_hyper_synthesis",
+  "region_grid": [
+    4,
+    4
+  ],
+  "roi_box_expansion": 1.3,
+  "traditional_quality_ladder": [
+    95,
+    85,
+    75,
+    65,
+    55,
+    45,
+    35,
+    25,
+    18,
+    12,
+    8,
+    4,
+    1
+  ],
+  "budget_recommendation_val_recall_margin": 0.02
+}

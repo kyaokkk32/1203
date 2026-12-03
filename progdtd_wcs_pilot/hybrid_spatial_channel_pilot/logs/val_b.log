@@ -1,0 +1,13 @@
+[HAMI-core Msg(1421628:131685224628672:libvgpu.c:856)]: Initializing.....
+[HAMI-core Warn(1421628:131685224628672:multiprocess_memory_limit.c:548)]: Kick dead proc 1419499
+[HAMI-core Msg(1421628:131685224628672:libvgpu.c:878)]: Initialized
+val read 53 pending 53 specs 2
+/mnt/proj/progdtd/.venv/lib/python3.10/site-packages/torch/nn/modules/conv.py:459: UserWarning: Applied workaround for CuDNN issue, install nvrtc.so (Triggered internally at ../aten/src/ATen/native/cudnn/Conv_v8.cpp:80.)
+  return F.conv2d(input, weight, bias, self.stride,
+val 10 / 53
+val 20 / 53
+val 30 / 53
+val 40 / 53
+val 50 / 53
+val 53 / 53
+[HAMI-core Msg(1421628:131685224628672:multiprocess_memory_limit.c:455)]: Calling exit handler 1421628

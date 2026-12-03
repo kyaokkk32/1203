@@ -1,0 +1,46 @@
+[HAMI-core Msg(1189846:129632600158656:libvgpu.c:856)]: Initializing.....
+[HAMI-core Msg(1189846:129632600158656:libvgpu.c:878)]: Initialized
+prog val assigned 200 pending 200
+/mnt/proj/progdtd/.venv/lib/python3.10/site-packages/torch/nn/modules/conv.py:459: UserWarning: Applied workaround for CuDNN issue, install nvrtc.so (Triggered internally at ../aten/src/ATen/native/cudnn/Conv_v8.cpp:80.)
+  return F.conv2d(input, weight, bias, self.stride,
+prog val 10 / 200
+prog val 20 / 200
+prog val 30 / 200
+[HAMI-core Msg(1191805:139989548945856:libvgpu.c:856)]: Initializing.....
+[HAMI-core Warn(1191805:139989548945856:multiprocess_memory_limit.c:548)]: Kick dead proc 1189846
+[HAMI-core Msg(1191805:139989548945856:libvgpu.c:878)]: Initialized
+prog val assigned 200 pending 163
+/mnt/proj/progdtd/.venv/lib/python3.10/site-packages/torch/nn/modules/conv.py:459: UserWarning: Applied workaround for CuDNN issue, install nvrtc.so (Triggered internally at ../aten/src/ATen/native/cudnn/Conv_v8.cpp:80.)
+  return F.conv2d(input, weight, bias, self.stride,
+prog val 10 / 163
+prog val 20 / 163
+prog val 30 / 163
+prog val 40 / 163
+prog val 50 / 163
+prog val 60 / 163
+prog val 70 / 163
+prog val 80 / 163
+prog val 90 / 163
+prog val 100 / 163
+prog val 110 / 163
+prog val 120 / 163
+Exception ignored in: <function _MultiProcessingDataLoaderIter.__del__ at 0x7f5137f672e0>
+Traceback (most recent call last):
+  File "/mnt/proj/progdtd/.venv/lib/python3.10/site-packages/torch/utils/data/dataloader.py", line 1478, in __del__
+    self._shutdown_workers()
+  File "/mnt/proj/progdtd/.venv/lib/python3.10/site-packages/torch/utils/data/dataloader.py", line 1409, in _shutdown_workers
+    if not self._shutdown:
+AttributeError: '_MultiProcessingDataLoaderIter' object has no attribute '_shutdown'
+Exception ignored in: <function _MultiProcessingDataLoaderIter.__del__ at 0x7f5137f672e0>
+Traceback (most recent call last):
+  File "/mnt/proj/progdtd/.venv/lib/python3.10/site-packages/torch/utils/data/dataloader.py", line 1478, in __del__
+    self._shutdown_workers()
+  File "/mnt/proj/progdtd/.venv/lib/python3.10/site-packages/torch/utils/data/dataloader.py", line 1409, in _shutdown_workers
+    if not self._shutdown:
+AttributeError: '_MultiProcessingDataLoaderIter' object has no attribute '_shutdown'
+prog val 130 / 163
+prog val 140 / 163
+prog val 150 / 163
+prog val 160 / 163
+prog val 163 / 163
+[HAMI-core Msg(1191805:139989548945856:multiprocess_memory_limit.c:455)]: Calling exit handler 1191805

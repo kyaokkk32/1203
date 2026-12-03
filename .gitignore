@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+.ultralytics/
+progdtd_wcs_pilot/images/
+progdtd_wcs_pilot/metadata/
+progdtd_wcs_pilot/models/
+**/external_cct/
+**/external_probe/
+**/tools/
+*.pt
+*.pth
+*.ckpt

@@ -1,0 +1,56 @@
+[HAMI-core Msg(1129356:123841836507584:libvgpu.c:856)]: Initializing.....
+[HAMI-core Msg(1129356:123841836507584:libvgpu.c:878)]: Initialized
+/mnt/proj/progdtd/.venv/lib/python3.10/site-packages/torch/nn/modules/conv.py:459: UserWarning: Applied workaround for CuDNN issue, install nvrtc.so (Triggered internally at ../aten/src/ATen/native/cudnn/Conv_v8.cpp:80.)
+  return F.conv2d(input, weight, bias, self.stride,
+actual latent dimensions: (192, 128)
+region test 600 resume 300
+region test 10 / 300
+region test 20 / 300
+region test 30 / 300
+region test 40 / 300
+region test 50 / 300
+region test 60 / 300
+region test 70 / 300
+region test 80 / 300
+region test 90 / 300
+region test 100 / 300
+region test 110 / 300
+region test 120 / 300
+region test 130 / 300
+region test 140 / 300
+region test 150 / 300
+region test 160 / 300
+region test 170 / 300
+region test 180 / 300
+region test 190 / 300
+region test 200 / 300
+region test 210 / 300
+region test 220 / 300
+region test 230 / 300
+region test 240 / 300
+region test 250 / 300
+region test 260 / 300
+region test 270 / 300
+region test 280 / 300
+region test 290 / 300
+region test 300 / 300
+[HAMI-core Msg(1129356:123841836507584:multiprocess_memory_limit.c:455)]: Calling exit handler 1129356
+[HAMI-core Msg(1137835:128046274691520:libvgpu.c:856)]: Initializing.....
+[HAMI-core Msg(1137835:128046274691520:libvgpu.c:878)]: Initialized
+/mnt/proj/progdtd/.venv/lib/python3.10/site-packages/torch/nn/modules/conv.py:459: UserWarning: Applied workaround for CuDNN issue, install nvrtc.so (Triggered internally at ../aten/src/ATen/native/cudnn/Conv_v8.cpp:80.)
+  return F.conv2d(input, weight, bias, self.stride,
+actual latent dimensions: (192, 128)
+region test 600 resume 300
+region test 10 / 120
+region test 20 / 120
+region test 30 / 120
+region test 40 / 120
+region test 50 / 120
+region test 60 / 120
+region test 70 / 120
+region test 80 / 120
+region test 90 / 120
+region test 100 / 120
+region test 110 / 120
+region test 120 / 120
+[HAMI-core Msg(1137835:128046274691520:multiprocess_memory_limit.c:455)]: Calling exit handler 1137835

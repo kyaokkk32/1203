@@ -1,0 +1,21 @@
+{
+ "side": 256,
+ "grids": [2,4],
+ "groups": [4,8,16,32],
+ "bases": [[4,3],[8,6],[20,6],[39,13]],
+ "caps": [2,4,6,8,12,16,24],
+ "focus": [2,4,6,8],
+ "scout_caps": [4,8],
+ "packet_B": 400,
+ "packet_header_B": 8,
+ "model_slots": [0,1,2,3,4,5],
+ "local_z_channels": 8,
+ "roi_confidence": 0.1,
+ "detection_confidence": 0.2,
+ "seed": 20261203,
+ "bootstrap_replicates": 2500,
+ "gate_min_pooled_recall_gain": 0.02,
+ "gate_max_per_budget_recall_loss": 0.01,
+ "gate_max_mean_actual_byte_increase": 0.01,
+ "screening_finalists": 3
+}

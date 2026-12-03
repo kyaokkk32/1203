@@ -1,0 +1,16 @@
+{
+ "caps":[2,4,6,8,12,16,24],
+ "focus":[2,4,6,8],
+ "z_extra":[4,8,16,32],
+ "z_halo":[0,1],
+ "packet_B":400,
+ "application_header_B":8,
+ "grid":4,
+ "seed":20261203,
+ "bootstrap_replicates":2500,
+ "gate_min_saving":0.05,
+ "gate_max_pooled_recall_loss_pp":1.0,
+ "gate_max_pooled_psnr_loss_db":0.5,
+ "candidate_slack_fraction":0.23,
+ "matched_test_images":600
+}

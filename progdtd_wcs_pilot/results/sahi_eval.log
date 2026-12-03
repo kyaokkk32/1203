@@ -1,0 +1,1 @@
+[{"split": "test", "stage": "sahi", "threshold": 0.2, "images": 600, "gt": 933, "tp": 630, "fp": 1260, "fn": 303, "precision": 0.3333333333333333, "recall": 0.6752411575562701, "ap50": 0.341951921459659, "mean_roi_fraction_sum_clipped": 0.17813582679991233, "mean_roi_fraction_union": 0.13476768359241403, "median_seconds": 0.2939904988743365}]

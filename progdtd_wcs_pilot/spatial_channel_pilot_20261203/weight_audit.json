@@ -1,0 +1,8 @@
+{
+  "Lambda=0.01 - range=[0.0-1.0]": "270e5ea86826d3aa9443c70a8dabdd0c9d99166167c7d74f979cb083c0658bf5",
+  "Lambda=0.01 - range=[0.3-1.0]": "1ce424ba1ceadc7487f5c37568ef2ae19708c065f1c3f5051429dc85b4008f9a",
+  "Lambda=0.1 - range=[0.0-1.0]": "f2aeed888467d8a8a86b295a8bf0d8937d47f6daafc32de4f17e4da58f6eaf73",
+  "Lambda=0.1 - range=[0.3-1.0]": "39c0bc621b15d5cae50eccf7a4f1fa8eebb7de8ae2bc227a70069f6a6668a611",
+  "Lambda=1.0 - range=[0.0-1.0]": "a47358e872889d9e5d418ddfd45dc148169a70d5f88afbd08464a7998ace3b07",
+  "Lambda=1.0 - range=[0.3-1.0]": "512efe2d71ca980de275eb8c95bee7620e2b10317654c298fce0a920cc79e06f"
+}

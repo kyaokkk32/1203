@@ -1,0 +1,32 @@
+[HAMI-core Msg(1099695:123839544336832:libvgpu.c:856)]: Initializing.....
+[HAMI-core Msg(1099695:123839544336832:libvgpu.c:878)]: Initialized
+/mnt/proj/progdtd/.venv/lib/python3.10/site-packages/torch/nn/modules/conv.py:459: UserWarning: Applied workaround for CuDNN issue, install nvrtc.so (Triggered internally at ../aten/src/ATen/native/cudnn/Conv_v8.cpp:80.)
+  return F.conv2d(input, weight, bias, self.stride,
+prog_256_192y_128z.400b-packets.bin exact decoded pixels (256, 192)
+Traceback (most recent call last):
+  File "/mnt/proj/progdtd_wcs_pilot/bottleneck_20261203/decode_example.py", line 72, in <module>
+    main()
+  File "/mnt/proj/progdtd_wcs_pilot/bottleneck_20261203/decode_example.py", line 67, in main
+    assert np.array_equal(np.asarray(reconstructed),np.asarray(Image.open(expected))), str(path)
+AssertionError: examples/prog_256_8y_6z.400b-packets.bin
+[HAMI-core Msg(1099695:123839544336832:multiprocess_memory_limit.c:455)]: Calling exit handler 1099695
+[HAMI-core Msg(1099945:123435507175872:libvgpu.c:856)]: Initializing.....
+[HAMI-core Msg(1099945:123435507175872:libvgpu.c:878)]: Initialized
+/mnt/proj/progdtd/.venv/lib/python3.10/site-packages/torch/nn/modules/conv.py:459: UserWarning: Applied workaround for CuDNN issue, install nvrtc.so (Triggered internally at ../aten/src/ATen/native/cudnn/Conv_v8.cpp:80.)
+  return F.conv2d(input, weight, bias, self.stride,
+prog_256_192y_128z.400b-packets.bin max rounding difference 0 (256, 192)
+prog_256_8y_6z.400b-packets.bin max rounding difference 1 (256, 192)
+prog_384_192y_128z.400b-packets.bin max rounding difference 0 (384, 288)
+prog_384_8y_6z.400b-packets.bin max rounding difference 1 (384, 288)
+prog_512_192y_128z.400b-packets.bin max rounding difference 0 (512, 384)
+prog_512_8y_6z.400b-packets.bin max rounding difference 1 (512, 384)
+prog_640_192y_128z.400b-packets.bin max rounding difference 1 (640, 480)
+prog_640_8y_6z.400b-packets.bin max rounding difference 1 (640, 480)
+smoke_256_base.400b-packets.bin max rounding difference 1 (256, 192)
+Traceback (most recent call last):
+  File "/mnt/proj/progdtd_wcs_pilot/bottleneck_20261203/decode_example.py", line 73, in <module>
+    main()
+  File "/mnt/proj/progdtd_wcs_pilot/bottleneck_20261203/decode_example.py", line 68, in main
+    assert delta.max()<=1, (str(path),int(delta.max()))
+AssertionError: ('examples/smoke_256_explore.400b-packets.bin', 53)
+[HAMI-core Msg(1099945:123435507175872:multiprocess_memory_limit.c:455)]: Calling exit handler 1099945

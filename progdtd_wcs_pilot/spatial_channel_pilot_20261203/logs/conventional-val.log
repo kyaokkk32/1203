@@ -1,0 +1,12 @@
+[HAMI-core Msg(1196088:140008698089920:libvgpu.c:856)]: Initializing.....
+conventional val assigned 200 pending 200
+[HAMI-core Msg(1196088:140008698089920:libvgpu.c:878)]: Initialized
+/mnt/proj/progdtd/.venv/lib/python3.10/site-packages/torch/nn/modules/conv.py:459: UserWarning: Applied workaround for CuDNN issue, install nvrtc.so (Triggered internally at ../aten/src/ATen/native/cudnn/Conv_v8.cpp:80.)
+  return F.conv2d(input, weight, bias, self.stride,
+conventional val 10 / 200
+conventional val 20 / 200
+conventional val 30 / 200
+conventional val 40 / 200
+conventional val 50 / 200
+conventional val 60 / 200
+conventional val 70 / 200

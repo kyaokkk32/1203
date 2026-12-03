@@ -1,0 +1,13 @@
+split,gt_count,images
+val,0,20
+val,1,130
+val,2,25
+val,3,7
+val,4,6
+val,5+,12
+test,0,60
+test,1,390
+test,2,77
+test,3,20
+test,4,13
+test,5+,40

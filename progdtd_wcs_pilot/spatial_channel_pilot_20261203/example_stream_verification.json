@@ -1,0 +1,200 @@
+[
+  {
+    "name": "kodak_full_m0.packets",
+    "packets": 13,
+    "effective_B": 4858,
+    "max_raster_difference": null
+  },
+  {
+    "name": "kodak_full_m1.packets",
+    "packets": 13,
+    "effective_B": 4862,
+    "max_raster_difference": null
+  },
+  {
+    "name": "kodak_full_m2.packets",
+    "packets": 34,
+    "effective_B": 12998,
+    "max_raster_difference": null
+  },
+  {
+    "name": "kodak_full_m3.packets",
+    "packets": 35,
+    "effective_B": 13446,
+    "max_raster_difference": null
+  },
+  {
+    "name": "kodak_full_m4.packets",
+    "packets": 63,
+    "effective_B": 24514,
+    "max_raster_difference": null
+  },
+  {
+    "name": "kodak_full_m5.packets",
+    "packets": 64,
+    "effective_B": 24998,
+    "max_raster_difference": null
+  },
+  {
+    "name": "smoke_grid4_group16_0z.packets",
+    "packets": 2,
+    "effective_B": 640,
+    "max_raster_difference": 0
+  },
+  {
+    "name": "smoke_grid4_group16_8z.packets",
+    "packets": 2,
+    "effective_B": 632,
+    "max_raster_difference": 1
+  },
+  {
+    "name": "smoke_hevc_c48.packets",
+    "packets": 2,
+    "effective_B": 498,
+    "max_raster_difference": null
+  },
+  {
+    "name": "smoke_hevc_q48.packets",
+    "packets": 2,
+    "effective_B": 498,
+    "max_raster_difference": null
+  },
+  {
+    "name": "smoke_jpeg_14.packets",
+    "packets": 9,
+    "effective_B": 3442,
+    "max_raster_difference": null
+  },
+  {
+    "name": "smoke_webp_18.packets",
+    "packets": 10,
+    "effective_B": 3653,
+    "max_raster_difference": null
+  },
+  {
+    "name": "test_hevc_q_4p.packets",
+    "packets": 3,
+    "effective_B": 990,
+    "max_raster_difference": 0
+  },
+  {
+    "name": "test_hevc_q_8p.packets",
+    "packets": 7,
+    "effective_B": 2675,
+    "max_raster_difference": 0
+  },
+  {
+    "name": "test_jpeg_8p.packets",
+    "packets": 6,
+    "effective_B": 2140,
+    "max_raster_difference": 0
+  },
+  {
+    "name": "test_oracle_gt_4p.packets",
+    "packets": 4,
+    "effective_B": 1380,
+    "max_raster_difference": 0
+  },
+  {
+    "name": "test_oracle_gt_8p.packets",
+    "packets": 4,
+    "effective_B": 1380,
+    "max_raster_difference": 1
+  },
+  {
+    "name": "test_progdtd_m0_8y6z.packets",
+    "packets": 3,
+    "effective_B": 858,
+    "max_raster_difference": null
+  },
+  {
+    "name": "test_progdtd_m1_192y128z.packets",
+    "packets": 14,
+    "effective_B": 5242,
+    "max_raster_difference": null
+  },
+  {
+    "name": "test_progdtd_m1_20y6z.packets",
+    "packets": 4,
+    "effective_B": 1338,
+    "max_raster_difference": null
+  },
+  {
+    "name": "test_progdtd_m1_4y3z.packets",
+    "packets": 1,
+    "effective_B": 282,
+    "max_raster_difference": null
+  },
+  {
+    "name": "test_progdtd_m3_77y52z.packets",
+    "packets": 19,
+    "effective_B": 7290,
+    "max_raster_difference": null
+  },
+  {
+    "name": "test_spatial_balanced_4p.packets",
+    "packets": 4,
+    "effective_B": 1568,
+    "max_raster_difference": 0
+  },
+  {
+    "name": "test_spatial_balanced_8p.packets",
+    "packets": 8,
+    "effective_B": 3132,
+    "max_raster_difference": 0
+  },
+  {
+    "name": "test_spatial_joint_4p.packets",
+    "packets": 4,
+    "effective_B": 1539,
+    "max_raster_difference": 1
+  },
+  {
+    "name": "test_spatial_joint_8p.packets",
+    "packets": 8,
+    "effective_B": 3007,
+    "max_raster_difference": 0
+  },
+  {
+    "name": "test_spatial_joint_z_4p.packets",
+    "packets": 4,
+    "effective_B": 1483,
+    "max_raster_difference": 1
+  },
+  {
+    "name": "test_spatial_joint_z_8p.packets",
+    "packets": 8,
+    "effective_B": 3054,
+    "max_raster_difference": 0
+  },
+  {
+    "name": "test_spatial_roi_4p.packets",
+    "packets": 4,
+    "effective_B": 1380,
+    "max_raster_difference": 0
+  },
+  {
+    "name": "test_spatial_roi_8p.packets",
+    "packets": 4,
+    "effective_B": 1380,
+    "max_raster_difference": 0
+  },
+  {
+    "name": "test_uniform_4p.packets",
+    "packets": 2,
+    "effective_B": 482,
+    "max_raster_difference": 0
+  },
+  {
+    "name": "test_uniform_8p.packets",
+    "packets": 6,
+    "effective_B": 2023,
+    "max_raster_difference": 1
+  },
+  {
+    "name": "test_webp_8p.packets",
+    "packets": 7,
+    "effective_B": 2711,
+    "max_raster_difference": 0
+  }
+]

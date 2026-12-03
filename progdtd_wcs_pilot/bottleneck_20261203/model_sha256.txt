@@ -1,0 +1,2 @@
+daa6cd5d2e3fd52754889cd9c702f73c0349a8388318952e6eaf83e0667543e4  ../models/MDV6-yolov9-c.pt
+270e5ea86826d3aa9443c70a8dabdd0c9d99166167c7d74f979cb083c0658bf5  /mnt/proj/progdtd/models/Lambda=0.01 - range=[0.0-1.0]

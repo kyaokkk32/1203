@@ -1,0 +1,36 @@
+{
+  "caps": [
+    2,
+    4,
+    6,
+    8,
+    12,
+    16,
+    24
+  ],
+  "smoke_groups": [
+    4,
+    8,
+    16,
+    32
+  ],
+  "shortlist_groups": [
+    8,
+    32
+  ],
+  "new_path_model": 0,
+  "base": [
+    4,
+    3
+  ],
+  "shared_z_extra": 32,
+  "grid": 4,
+  "side": 256,
+  "packet_B": 400,
+  "header_B": 8,
+  "receiver": "MD V6 Compact 640",
+  "confidence": 0.2,
+  "iou": 0.5,
+  "training": "no formal network training until external replication",
+  "external_candidate": "HBID24K camera ID audit incomplete"
+}

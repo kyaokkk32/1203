@@ -1,0 +1,32 @@
+[HAMI-core Msg(1191523:140623364239808:libvgpu.c:856)]: Initializing.....
+[HAMI-core Msg(1191523:140623364239808:libvgpu.c:878)]: Initialized
+space val assigned 200 pending 200
+/mnt/proj/progdtd/.venv/lib/python3.10/site-packages/torch/nn/modules/conv.py:459: UserWarning: Applied workaround for CuDNN issue, install nvrtc.so (Triggered internally at ../aten/src/ATen/native/cudnn/Conv_v8.cpp:80.)
+  return F.conv2d(input, weight, bias, self.stride,
+space val 10 / 200
+space val 20 / 200
+[HAMI-core Msg(1193646:131844181414336:libvgpu.c:856)]: Initializing.....
+[HAMI-core Warn(1193646:131844181414336:multiprocess_memory_limit.c:548)]: Kick dead proc 1191523
+[HAMI-core Msg(1193646:131844181414336:libvgpu.c:878)]: Initialized
+space val assigned 200 pending 176
+/mnt/proj/progdtd/.venv/lib/python3.10/site-packages/torch/nn/modules/conv.py:459: UserWarning: Applied workaround for CuDNN issue, install nvrtc.so (Triggered internally at ../aten/src/ATen/native/cudnn/Conv_v8.cpp:80.)
+  return F.conv2d(input, weight, bias, self.stride,
+space val 10 / 176
+space val 20 / 176
+space val 30 / 176
+space val 40 / 176
+space val 50 / 176
+space val 60 / 176
+space val 70 / 176
+space val 80 / 176
+space val 90 / 176
+space val 100 / 176
+space val 110 / 176
+space val 120 / 176
+space val 130 / 176
+space val 140 / 176
+space val 150 / 176
+space val 160 / 176
+space val 170 / 176
+space val 176 / 176
+[HAMI-core Msg(1193646:131844181414336:multiprocess_memory_limit.c:455)]: Calling exit handler 1193646

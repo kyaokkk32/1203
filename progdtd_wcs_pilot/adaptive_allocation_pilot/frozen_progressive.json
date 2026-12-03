@@ -1,0 +1,8 @@
+{
+  "by_policy": {
+    "global": 8,
+    "spatial": 32,
+    "hybrid": 32
+  },
+  "selection": "200 val summed TP at matched 2/4/6/8; fixed before test"
+}

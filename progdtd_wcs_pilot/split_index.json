@@ -1,0 +1,7002 @@
+[
+  {
+    "image_id": "667620fe-92d5-11e9-a004-000d3a74c7de",
+    "file_name": "animals/0437/0809.jpg",
+    "location": "3033",
+    "split": "train",
+    "group": "empty"
+  },
+  {
+    "image_id": "fba6d84c-92d4-11e9-8c5d-000d3a74c7de",
+    "file_name": "animals/0145/0065.jpg",
+    "location": "844",
+    "split": "train",
+    "group": "empty"
+  },
+  {
+    "image_id": "d0683f78-92d4-11e9-8908-000d3a74c7de",
+    "file_name": "animals/0025/1632.jpg",
+    "location": "322",
+    "split": "train",
+    "group": "empty"
+  },
+  {
+    "image_id": "ff7f18b6-92d4-11e9-8134-000d3a74c7de",
+    "file_name": "animals/0155/1460.jpg",
+    "location": "858",
+    "split": "train",
+    "group": "empty"
+  },
+  {
+    "image_id": "7cd7e371-92d5-11e9-ac75-000d3a74c7de",
+    "file_name": "animals/0496/0744.jpg",
+    "location": "3905",
+    "split": "train",
+    "group": "empty"
+  },
+  {
+    "image_id": "70331c23-92d5-11e9-8e6d-000d3a74c7de",
+    "file_name": "animals/0461/1936.jpg",
+    "location": "3129",
+    "split": "train",
+    "group": "empty"
+  },
+  {
+    "image_id": "622d755a-92d5-11e9-9127-000d3a74c7de",
+    "file_name": "animals/0425/1025.jpg",
+    "location": "3004",
+    "split": "train",
+    "group": "empty"
+  },
+  {
+    "image_id": "f4215be8-92d4-11e9-85f5-000d3a74c7de",
+    "file_name": "animals/0124/0409.jpg",
+    "location": "818",
+    "split": "train",
+    "group": "empty"
+  },
+  {
+    "image_id": "5e59da90-92d5-11e9-8e2b-000d3a74c7de",
+    "file_name": "animals/0414/1832.jpg",
+    "location": "2954",
+    "split": "train",
+    "group": "empty"
+  },
+  {
+    "image_id": "455db973-92d5-11e9-992c-000d3a74c7de",
+    "file_name": "animals/0345/1984.jpg",
+    "location": "1279",
+    "split": "train",
+    "group": "empty"
+  },
+  {
+    "image_id": "66d66982-92d5-11e9-800c-000d3a74c7de",
+    "file_name": "animals/0438/0936.jpg",
+    "location": "3050",
+    "split": "train",
+    "group": "empty"
+  },
+  {
+    "image_id": "ea482658-92d4-11e9-a2c6-000d3a74c7de",
+    "file_name": "animals/0096/1786.jpg",
+    "location": "740",
+    "split": "train",
+    "group": "empty"
+  },
+  {
+    "image_id": "4a47e8b6-92d5-11e9-9b59-000d3a74c7de",
+    "file_name": "animals/0359/1050.jpg",
+    "location": "2634",
+    "split": "train",
+    "group": "empty"
+  },
+  {
+    "image_id": "06454268-92d5-11e9-824f-000d3a74c7de",
+    "file_name": "animals/0174/0583.jpg",
+    "location": "627",
+    "split": "train",
+    "group": "empty"
+  },
+  {
+    "image_id": "7cbf52be-92d5-11e9-ba1b-000d3a74c7de",
+    "file_name": "animals/0496/0191.jpg",
+    "location": "3905",
+    "split": "train",
+    "group": "empty"
+  },
+  {
+    "image_id": "ee2846df-92d4-11e9-9ee0-000d3a74c7de",
+    "file_name": "animals/0107/1356.jpg",
+    "location": "781",
+    "split": "train",
+    "group": "empty"
+  },
+  {
+    "image_id": "27d56de8-92d5-11e9-bc1e-000d3a74c7de",
+    "file_name": "animals/0264/1695.jpg",
+    "location": "1392",
+    "split": "train",
+    "group": "empty"
+  },
+  {
+    "image_id": "769356a3-92d5-11e9-a11c-000d3a74c7de",
+    "file_name": "animals/0479/0636.jpg",
+    "location": "3814",
+    "split": "train",
+    "group": "empty"
+  },
+  {
+    "image_id": "d5bd71de-92d4-11e9-bf77-000d3a74c7de",
+    "file_name": "animals/0040/0814.jpg",
+    "location": "621",
+    "split": "train",
+    "group": "empty"
+  },
+  {
+    "image_id": "5a14ffdb-92d5-11e9-a8ae-000d3a74c7de",
+    "file_name": "animals/0403/0325.jpg",
+    "location": "2844",
+    "split": "train",
+    "group": "empty"
+  },
+  {
+    "image_id": "ff508e6e-92d4-11e9-b19e-000d3a74c7de",
+    "file_name": "animals/0155/0468.jpg",
+    "location": "858",
+    "split": "train",
+    "group": "multi"
+  },
+  {
+    "image_id": "5e2dc18c-92d5-11e9-9491-000d3a74c7de",
+    "file_name": "animals/0414/0895.jpg",
+    "location": "2952",
+    "split": "train",
+    "group": "multi"
+  },
+  {
+    "image_id": "3bc0a531-92d5-11e9-8500-000d3a74c7de",
+    "file_name": "animals/0319/0903.jpg",
+    "location": "1658",
+    "split": "train",
+    "group": "multi"
+  },
+  {
+    "image_id": "02ccbdd1-92d5-11e9-b511-000d3a74c7de",
+    "file_name": "animals/0164/1662.jpg",
+    "location": "866",
+    "split": "train",
+    "group": "multi"
+  },
+  {
+    "image_id": "3782ab46-92d5-11e9-aaa1-000d3a74c7de",
+    "file_name": "animals/0307/1385.jpg",
+    "location": "1597",
+    "split": "train",
+    "group": "multi"
+  },
+  {
+    "image_id": "1ce27d80-92d5-11e9-a718-000d3a74c7de",
+    "file_name": "animals/0234/1946.jpg",
+    "location": "1348",
+    "split": "train",
+    "group": "multi"
+  },
+  {
+    "image_id": "34c7abf1-92d5-11e9-b5ed-000d3a74c7de",
+    "file_name": "animals/0300/0431.jpg",
+    "location": "1548",
+    "split": "train",
+    "group": "multi"
+  },
+  {
+    "image_id": "11648f68-92d5-11e9-8925-000d3a74c7de",
+    "file_name": "animals/0204/1631.jpg",
+    "location": "1275",
+    "split": "train",
+    "group": "multi"
+  },
+  {
+    "image_id": "c794e136-92d4-11e9-b288-000d3a74c7de",
+    "file_name": "animals/0001/1270.jpg",
+    "location": "184",
+    "split": "train",
+    "group": "multi"
+  },
+  {
+    "image_id": "e5390ffe-92d4-11e9-9ce1-000d3a74c7de",
+    "file_name": "animals/0082/1864.jpg",
+    "location": "751",
+    "split": "train",
+    "group": "multi"
+  },
+  {
+    "image_id": "d5da7055-92d4-11e9-b5eb-000d3a74c7de",
+    "file_name": "animals/0040/1437.jpg",
+    "location": "644",
+    "split": "train",
+    "group": "multi"
+  },
+  {
+    "image_id": "34cf4e31-92d5-11e9-97a2-000d3a74c7de",
+    "file_name": "animals/0300/0616.jpg",
+    "location": "1551",
+    "split": "train",
+    "group": "multi"
+  },
+  {
+    "image_id": "ea567e86-92d4-11e9-8af2-000d3a74c7de",
+    "file_name": "animals/0097/0104.jpg",
+    "location": "730",
+    "split": "train",
+    "group": "multi"
+  },
+  {
+    "image_id": "ddd2fe9e-92d4-11e9-aefe-000d3a74c7de",
+    "file_name": "animals/0062/1067.jpg",
+    "location": "669",
+    "split": "train",
+    "group": "multi"
+  },
+  {
+    "image_id": "4d38815c-92d5-11e9-8f4c-000d3a74c7de",
+    "file_name": "animals/0367/1433.jpg",
+    "location": "2706",
+    "split": "train",
+    "group": "multi"
+  },
+  {
+    "image_id": "e67c16f9-92d4-11e9-960d-000d3a74c7de",
+    "file_name": "animals/0086/0811.jpg",
+    "location": "732",
+    "split": "train",
+    "group": "multi"
+  },
+  {
+    "image_id": "072656a7-92d5-11e9-98b5-000d3a74c7de",
+    "file_name": "animals/0176/1204.jpg",
+    "location": "866",
+    "split": "train",
+    "group": "multi"
+  },
+  {
+    "image_id": "fde98025-92d4-11e9-ab10-000d3a74c7de",
+    "file_name": "animals/0151/0678.jpg",
+    "location": "853",
+    "split": "train",
+    "group": "multi"
+  },
+  {
+    "image_id": "fdd55b95-92d4-11e9-9920-000d3a74c7de",
+    "file_name": "animals/0151/0229.jpg",
+    "location": "852",
+    "split": "train",
+    "group": "multi"
+  },
+  {
+    "image_id": "057d1076-92d5-11e9-967f-000d3a74c7de",
+    "file_name": "animals/0172/0272.jpg",
+    "location": "866",
+    "split": "train",
+    "group": "multi"
+  },
+  {
+    "image_id": "23c9a968-92d5-11e9-b8a3-000d3a74c7de",
+    "file_name": "animals/0253/1674.jpg",
+    "location": "1371",
+    "split": "train",
+    "group": "multi"
+  },
+  {
+    "image_id": "4e1c7916-92d5-11e9-9d27-000d3a74c7de",
+    "file_name": "animals/0370/0403.jpg",
+    "location": "2728",
+    "split": "train",
+    "group": "multi"
+  },
+  {
+    "image_id": "dbdfe33a-92d4-11e9-b3eb-000d3a74c7de",
+    "file_name": "animals/0057/0292.jpg",
+    "location": "686",
+    "split": "train",
+    "group": "multi"
+  },
+  {
+    "image_id": "ef14f0f0-92d4-11e9-867d-000d3a74c7de",
+    "file_name": "animals/0110/0466.jpg",
+    "location": "787",
+    "split": "train",
+    "group": "multi"
+  },
+  {
+    "image_id": "ddcc960d-92d4-11e9-b22d-000d3a74c7de",
+    "file_name": "animals/0062/0918.jpg",
+    "location": "682",
+    "split": "train",
+    "group": "multi"
+  },
+  {
+    "image_id": "fd903c42-92d4-11e9-9ff9-000d3a74c7de",
+    "file_name": "animals/0150/0721.jpg",
+    "location": "850",
+    "split": "train",
+    "group": "multi"
+  },
+  {
+    "image_id": "e7d0bff2-92d4-11e9-a1e3-000d3a74c7de",
+    "file_name": "animals/0090/0132.jpg",
+    "location": "753",
+    "split": "train",
+    "group": "multi"
+  },
+  {
+    "image_id": "e82b1294-92d4-11e9-9862-000d3a74c7de",
+    "file_name": "animals/0091/0110.jpg",
+    "location": "747",
+    "split": "train",
+    "group": "multi"
+  },
+  {
+    "image_id": "09630940-92d5-11e9-85c3-000d3a74c7de",
+    "file_name": "animals/0182/1690.jpg",
+    "location": "654",
+    "split": "train",
+    "group": "multi"
+  },
+  {
+    "image_id": "37681dc4-92d5-11e9-9c4a-000d3a74c7de",
+    "file_name": "animals/0307/0839.jpg",
+    "location": "1594",
+    "split": "train",
+    "group": "multi"
+  },
+  {
+    "image_id": "4f1ecf27-92d5-11e9-9c6d-000d3a74c7de",
+    "file_name": "animals/0372/1968.jpg",
+    "location": "2739",
+    "split": "train",
+    "group": "multi"
+  },
+  {
+    "image_id": "49508e78-92d5-11e9-9e9e-000d3a74c7de",
+    "file_name": "animals/0356/1715.jpg",
+    "location": "1321",
+    "split": "train",
+    "group": "multi"
+  },
+  {
+    "image_id": "07f1480a-92d5-11e9-905e-000d3a74c7de",
+    "file_name": "animals/0178/1657.jpg",
+    "location": "866",
+    "split": "train",
+    "group": "multi"
+  },
+  {
+    "image_id": "d329f5ba-92d4-11e9-8754-000d3a74c7de",
+    "file_name": "animals/0033/0692.jpg",
+    "location": "485",
+    "split": "train",
+    "group": "multi"
+  },
+  {
+    "image_id": "e93b4af8-92d4-11e9-a824-000d3a74c7de",
+    "file_name": "animals/0093/1935.jpg",
+    "location": "743",
+    "split": "train",
+    "group": "multi"
+  },
+  {
+    "image_id": "e80a6b6c-92d4-11e9-97f9-000d3a74c7de",
+    "file_name": "animals/0090/1382.jpg",
+    "location": "762",
+    "split": "train",
+    "group": "multi"
+  },
+  {
+    "image_id": "30c3bf06-92d5-11e9-a0c5-000d3a74c7de",
+    "file_name": "animals/0289/0417.jpg",
+    "location": "1459",
+    "split": "train",
+    "group": "multi"
+  },
+  {
+    "image_id": "409ed5b0-92d5-11e9-b743-000d3a74c7de",
+    "file_name": "animals/0333/0019.jpg",
+    "location": "2633",
+    "split": "train",
+    "group": "multi"
+  },
+  {
+    "image_id": "0d1fe067-92d5-11e9-9acb-000d3a74c7de",
+    "file_name": "animals/0193/0358.jpg",
+    "location": "1203",
+    "split": "train",
+    "group": "multi"
+  },
+  {
+    "image_id": "e6e22bc6-92d4-11e9-b8e0-000d3a74c7de",
+    "file_name": "animals/0087/1020.jpg",
+    "location": "750",
+    "split": "train",
+    "group": "multi"
+  },
+  {
+    "image_id": "f6e81d06-92d4-11e9-b9f4-000d3a74c7de",
+    "file_name": "animals/0131/1823.jpg",
+    "location": "826",
+    "split": "train",
+    "group": "multi"
+  },
+  {
+    "image_id": "e3574724-92d4-11e9-9131-000d3a74c7de",
+    "file_name": "animals/0077/1503.jpg",
+    "location": "732",
+    "split": "train",
+    "group": "multi"
+  },
+  {
+    "image_id": "55140c69-92d5-11e9-bf95-000d3a74c7de",
+    "file_name": "animals/0389/0948.jpg",
+    "location": "2817",
+    "split": "train",
+    "group": "multi"
+  },
+  {
+    "image_id": "3b952856-92d5-11e9-99af-000d3a74c7de",
+    "file_name": "animals/0318/1948.jpg",
+    "location": "1652",
+    "split": "train",
+    "group": "multi"
+  },
+  {
+    "image_id": "4119857f-92d5-11e9-be30-000d3a74c7de",
+    "file_name": "animals/0334/0676.jpg",
+    "location": "2643",
+    "split": "train",
+    "group": "multi"
+  },
+  {
+    "image_id": "d3922d6c-92d4-11e9-a484-000d3a74c7de",
+    "file_name": "animals/0034/0958.jpg",
+    "location": "501",
+    "split": "train",
+    "group": "multi"
+  },
+  {
+    "image_id": "1b8d016a-92d5-11e9-bdb6-000d3a74c7de",
+    "file_name": "animals/0232/1062.jpg",
+    "location": "1331",
+    "split": "train",
+    "group": "multi"
+  },
+  {
+    "image_id": "00c2951d-92d5-11e9-bf5f-000d3a74c7de",
+    "file_name": "animals/0159/0457.jpg",
+    "location": "864",
+    "split": "train",
+    "group": "multi"
+  },
+  {
+    "image_id": "54f5121a-92d5-11e9-be20-000d3a74c7de",
+    "file_name": "animals/0389/0267.jpg",
+    "location": "2815",
+    "split": "train",
+    "group": "multi"
+  },
+  {
+    "image_id": "5d0212b9-92d5-11e9-ad02-000d3a74c7de",
+    "file_name": "animals/0411/0406.jpg",
+    "location": "2926",
+    "split": "train",
+    "group": "multi"
+  },
+  {
+    "image_id": "4cbf80b6-92d5-11e9-ab35-000d3a74c7de",
+    "file_name": "animals/0366/0864.jpg",
+    "location": "2698",
+    "split": "train",
+    "group": "small"
+  },
+  {
+    "image_id": "74523f52-92d5-11e9-be95-000d3a74c7de",
+    "file_name": "animals/0473/0279.jpg",
+    "location": "3428",
+    "split": "train",
+    "group": "small"
+  },
+  {
+    "image_id": "4548ab50-92d5-11e9-a2d1-000d3a74c7de",
+    "file_name": "animals/0345/1548.jpg",
+    "location": "1278",
+    "split": "train",
+    "group": "small"
+  },
+  {
+    "image_id": "560f8206-92d5-11e9-9f2a-000d3a74c7de",
+    "file_name": "animals/0392/0267.jpg",
+    "location": "2825",
+    "split": "train",
+    "group": "small"
+  },
+  {
+    "image_id": "603acfcd-92d5-11e9-bcd6-000d3a74c7de",
+    "file_name": "animals/0420/0214.jpg",
+    "location": "2994",
+    "split": "train",
+    "group": "small"
+  },
+  {
+    "image_id": "ee746ae7-92d4-11e9-8e83-000d3a74c7de",
+    "file_name": "animals/0108/1017.jpg",
+    "location": "783",
+    "split": "train",
+    "group": "small"
+  },
+  {
+    "image_id": "7d77309f-92d5-11e9-8e67-000d3a74c7de",
+    "file_name": "animals/0498/0140.jpg",
+    "location": "3905",
+    "split": "train",
+    "group": "small"
+  },
+  {
+    "image_id": "30dff9fa-92d5-11e9-b4a0-000d3a74c7de",
+    "file_name": "animals/0289/1011.jpg",
+    "location": "1462",
+    "split": "train",
+    "group": "small"
+  },
+  {
+    "image_id": "0ef9a9c4-92d5-11e9-98f2-000d3a74c7de",
+    "file_name": "animals/0198/0490.jpg",
+    "location": "1254",
+    "split": "train",
+    "group": "small"
+  },
+  {
+    "image_id": "7bed2590-92d5-11e9-8379-000d3a74c7de",
+    "file_name": "animals/0493/1737.jpg",
+    "location": "3905",
+    "split": "train",
+    "group": "small"
+  },
+  {
+    "image_id": "3e22ff52-92d5-11e9-8a3a-000d3a74c7de",
+    "file_name": "animals/0326/0163.jpg",
+    "location": "1832",
+    "split": "train",
+    "group": "small"
+  },
+  {
+    "image_id": "e7403db0-92d4-11e9-adb9-000d3a74c7de",
+    "file_name": "animals/0088/1053.jpg",
+    "location": "732",
+    "split": "train",
+    "group": "small"
+  },
+  {
+    "image_id": "55a0e1aa-92d5-11e9-90e4-000d3a74c7de",
+    "file_name": "animals/0390/1938.jpg",
+    "location": "2820",
+    "split": "train",
+    "group": "small"
+  },
+  {
+    "image_id": "eb7e8345-92d4-11e9-944e-000d3a74c7de",
+    "file_name": "animals/0100/0620.jpg",
+    "location": "744",
+    "split": "train",
+    "group": "small"
+  },
+  {
+    "image_id": "dd1bbc84-92d4-11e9-9794-000d3a74c7de",
+    "file_name": "animals/0060/1184.jpg",
+    "location": "700",
+    "split": "train",
+    "group": "small"
+  },
+  {
+    "image_id": "664721c9-92d5-11e9-803b-000d3a74c7de",
+    "file_name": "animals/0436/1760.jpg",
+    "location": "3032",
+    "split": "train",
+    "group": "small"
+  },
+  {
+    "image_id": "d845ca72-92d4-11e9-b89c-000d3a74c7de",
+    "file_name": "animals/0047/0614.jpg",
+    "location": "668",
+    "split": "train",
+    "group": "small"
+  },
+  {
+    "image_id": "09ff2026-92d5-11e9-9dac-000d3a74c7de",
+    "file_name": "animals/0184/1072.jpg",
+    "location": "1069",
+    "split": "train",
+    "group": "small"
+  },
+  {
+    "image_id": "737f3b70-92d5-11e9-a7d2-000d3a74c7de",
+    "file_name": "animals/0470/1722.jpg",
+    "location": "3428",
+    "split": "train",
+    "group": "small"
+  },
+  {
+    "image_id": "414094fc-92d5-11e9-8d3a-000d3a74c7de",
+    "file_name": "animals/0334/1484.jpg",
+    "location": "2644",
+    "split": "train",
+    "group": "small"
+  },
+  {
+    "image_id": "da9dc6f8-92d4-11e9-9c61-000d3a74c7de",
+    "file_name": "animals/0053/1407.jpg",
+    "location": "686",
+    "split": "train",
+    "group": "small"
+  },
+  {
+    "image_id": "553bde7e-92d5-11e9-9193-000d3a74c7de",
+    "file_name": "animals/0389/1819.jpg",
+    "location": "2818",
+    "split": "train",
+    "group": "small"
+  },
+  {
+    "image_id": "eede2c01-92d4-11e9-a783-000d3a74c7de",
+    "file_name": "animals/0109/1270.jpg",
+    "location": "787",
+    "split": "train",
+    "group": "small"
+  },
+  {
+    "image_id": "406bb6aa-92d5-11e9-a34d-000d3a74c7de",
+    "file_name": "animals/0332/0888.jpg",
+    "location": "2630",
+    "split": "train",
+    "group": "small"
+  },
+  {
+    "image_id": "86f478d8-92d5-11e9-885a-000d3a74c7de",
+    "file_name": "animals/0523/1825.jpg",
+    "location": "3915",
+    "split": "train",
+    "group": "small"
+  },
+  {
+    "image_id": "73676db2-92d5-11e9-8787-000d3a74c7de",
+    "file_name": "animals/0470/1194.jpg",
+    "location": "3421",
+    "split": "train",
+    "group": "small"
+  },
+  {
+    "image_id": "497d920a-92d5-11e9-954b-000d3a74c7de",
+    "file_name": "animals/0357/0661.jpg",
+    "location": "2619",
+    "split": "train",
+    "group": "small"
+  },
+  {
+    "image_id": "e94bc558-92d4-11e9-a72e-000d3a74c7de",
+    "file_name": "animals/0094/0291.jpg",
+    "location": "736",
+    "split": "train",
+    "group": "small"
+  },
+  {
+    "image_id": "3ffa0962-92d5-11e9-a637-000d3a74c7de",
+    "file_name": "animals/0331/0394.jpg",
+    "location": "2622",
+    "split": "train",
+    "group": "small"
+  },
+  {
+    "image_id": "5e0a33ea-92d5-11e9-8f32-000d3a74c7de",
+    "file_name": "animals/0414/0151.jpg",
+    "location": "2947",
+    "split": "train",
+    "group": "small"
+  },
+  {
+    "image_id": "fa240e4a-92d4-11e9-bfa8-000d3a74c7de",
+    "file_name": "animals/0140/1837.jpg",
+    "location": "837",
+    "split": "train",
+    "group": "small"
+  },
+  {
+    "image_id": "66e584b2-92d5-11e9-812c-000d3a74c7de",
+    "file_name": "animals/0438/1270.jpg",
+    "location": "3052",
+    "split": "train",
+    "group": "small"
+  },
+  {
+    "image_id": "6cca7617-92d5-11e9-9ab4-000d3a74c7de",
+    "file_name": "animals/0452/1234.jpg",
+    "location": "3080",
+    "split": "train",
+    "group": "small"
+  },
+  {
+    "image_id": "ed1b918a-92d4-11e9-9aec-000d3a74c7de",
+    "file_name": "animals/0104/1469.jpg",
+    "location": "771",
+    "split": "train",
+    "group": "small"
+  },
+  {
+    "image_id": "73303108-92d5-11e9-b015-000d3a74c7de",
+    "file_name": "animals/0470/0047.jpg",
+    "location": "3423",
+    "split": "train",
+    "group": "small"
+  },
+  {
+    "image_id": "76b11636-92d5-11e9-9cf2-000d3a74c7de",
+    "file_name": "animals/0479/1276.jpg",
+    "location": "3838",
+    "split": "train",
+    "group": "small"
+  },
+  {
+    "image_id": "dd3bc7be-92d4-11e9-ab07-000d3a74c7de",
+    "file_name": "animals/0060/1868.jpg",
+    "location": "669",
+    "split": "train",
+    "group": "small"
+  },
+  {
+    "image_id": "0a0365f8-92d5-11e9-8c9f-000d3a74c7de",
+    "file_name": "animals/0184/1168.jpg",
+    "location": "1072",
+    "split": "train",
+    "group": "small"
+  },
+  {
+    "image_id": "09ff4753-92d5-11e9-b010-000d3a74c7de",
+    "file_name": "animals/0184/1076.jpg",
+    "location": "1069",
+    "split": "train",
+    "group": "small"
+  },
+  {
+    "image_id": "d22138ae-92d4-11e9-a261-000d3a74c7de",
+    "file_name": "animals/0030/1015.jpg",
+    "location": "381",
+    "split": "train",
+    "group": "small"
+  },
+  {
+    "image_id": "3f361d86-92d5-11e9-9f29-000d3a74c7de",
+    "file_name": "animals/0329/0129.jpg",
+    "location": "2263",
+    "split": "train",
+    "group": "small"
+  },
+  {
+    "image_id": "72ff5d06-92d5-11e9-bfa8-000d3a74c7de",
+    "file_name": "animals/0469/1045.jpg",
+    "location": "3433",
+    "split": "train",
+    "group": "small"
+  },
+  {
+    "image_id": "e1bddd9c-92d4-11e9-84f1-000d3a74c7de",
+    "file_name": "animals/0073/0631.jpg",
+    "location": "721",
+    "split": "train",
+    "group": "small"
+  },
+  {
+    "image_id": "447ec0c0-92d5-11e9-8352-000d3a74c7de",
+    "file_name": "animals/0343/1398.jpg",
+    "location": "1258",
+    "split": "train",
+    "group": "small"
+  },
+  {
+    "image_id": "03343218-92d5-11e9-8dc8-000d3a74c7de",
+    "file_name": "animals/0165/1802.jpg",
+    "location": "628",
+    "split": "train",
+    "group": "small"
+  },
+  {
+    "image_id": "3e64ea4c-92d5-11e9-aa85-000d3a74c7de",
+    "file_name": "animals/0326/1614.jpg",
+    "location": "1935",
+    "split": "train",
+    "group": "small"
+  },
+  {
+    "image_id": "518ae863-92d5-11e9-8ffb-000d3a74c7de",
+    "file_name": "animals/0379/1507.jpg",
+    "location": "2805",
+    "split": "train",
+    "group": "small"
+  },
+  {
+    "image_id": "e2ddccaf-92d4-11e9-9dae-000d3a74c7de",
+    "file_name": "animals/0076/0913.jpg",
+    "location": "767",
+    "split": "train",
+    "group": "small"
+  },
+  {
+    "image_id": "3f590e7a-92d5-11e9-9743-000d3a74c7de",
+    "file_name": "animals/0329/0892.jpg",
+    "location": "2330",
+    "split": "train",
+    "group": "small"
+  },
+  {
+    "image_id": "7d4ff97c-92d5-11e9-b619-000d3a74c7de",
+    "file_name": "animals/0497/1315.jpg",
+    "location": "3905",
+    "split": "train",
+    "group": "small"
+  },
+  {
+    "image_id": "5029390c-92d5-11e9-9f70-000d3a74c7de",
+    "file_name": "animals/0375/1793.jpg",
+    "location": "1379",
+    "split": "train",
+    "group": "night"
+  },
+  {
+    "image_id": "0842ea7e-92d5-11e9-b3cd-000d3a74c7de",
+    "file_name": "animals/0179/1446.jpg",
+    "location": "650",
+    "split": "train",
+    "group": "night"
+  },
+  {
+    "image_id": "65305a8f-92d5-11e9-b20c-000d3a74c7de",
+    "file_name": "animals/0433/1762.jpg",
+    "location": "3021",
+    "split": "train",
+    "group": "night"
+  },
+  {
+    "image_id": "0d4a9a4d-92d5-11e9-8542-000d3a74c7de",
+    "file_name": "animals/0193/1260.jpg",
+    "location": "1210",
+    "split": "train",
+    "group": "night"
+  },
+  {
+    "image_id": "6780b318-92d5-11e9-9d47-000d3a74c7de",
+    "file_name": "animals/0440/0576.jpg",
+    "location": "3063",
+    "split": "train",
+    "group": "night"
+  },
+  {
+    "image_id": "3e8d59a8-92d5-11e9-9c64-000d3a74c7de",
+    "file_name": "animals/0327/0492.jpg",
+    "location": "1970",
+    "split": "train",
+    "group": "night"
+  },
+  {
+    "image_id": "7b7dc0a8-92d5-11e9-b676-000d3a74c7de",
+    "file_name": "animals/0492/1393.jpg",
+    "location": "3905",
+    "split": "train",
+    "group": "night"
+  },
+  {
+    "image_id": "08d4ca0c-92d5-11e9-892b-000d3a74c7de",
+    "file_name": "animals/0181/0609.jpg",
+    "location": "632",
+    "split": "train",
+    "group": "night"
+  },
+  {
+    "image_id": "7592fc6c-92d5-11e9-971b-000d3a74c7de",
+    "file_name": "animals/0476/1118.jpg",
+    "location": "3460",
+    "split": "train",
+    "group": "night"
+  },
+  {
+    "image_id": "168729eb-92d5-11e9-b845-000d3a74c7de",
+    "file_name": "animals/0218/1442.jpg",
+    "location": "1294",
+    "split": "train",
+    "group": "night"
+  },
+  {
+    "image_id": "036f6631-92d5-11e9-90ef-000d3a74c7de",
+    "file_name": "animals/0166/1065.jpg",
+    "location": "636",
+    "split": "train",
+    "group": "night"
+  },
+  {
+    "image_id": "86c29344-92d5-11e9-99b6-000d3a74c7de",
+    "file_name": "animals/0523/0722.jpg",
+    "location": "3914",
+    "split": "train",
+    "group": "night"
+  },
+  {
+    "image_id": "3eb2953f-92d5-11e9-b059-000d3a74c7de",
+    "file_name": "animals/0327/1332.jpg",
+    "location": "2025",
+    "split": "train",
+    "group": "night"
+  },
+  {
+    "image_id": "3b5d9f43-92d5-11e9-a4ef-000d3a74c7de",
+    "file_name": "animals/0318/0760.jpg",
+    "location": "1647",
+    "split": "train",
+    "group": "night"
+  },
+  {
+    "image_id": "f06405bf-92d4-11e9-9e48-000d3a74c7de",
+    "file_name": "animals/0113/1676.jpg",
+    "location": "795",
+    "split": "train",
+    "group": "night"
+  },
+  {
+    "image_id": "06d52997-92d5-11e9-a736-000d3a74c7de",
+    "file_name": "animals/0175/1516.jpg",
+    "location": "863",
+    "split": "train",
+    "group": "night"
+  },
+  {
+    "image_id": "5a66f19f-92d5-11e9-a5f8-000d3a74c7de",
+    "file_name": "animals/0404/0138.jpg",
+    "location": "2868",
+    "split": "train",
+    "group": "night"
+  },
+  {
+    "image_id": "115ffb33-92d5-11e9-b5cb-000d3a74c7de",
+    "file_name": "animals/0204/1542.jpg",
+    "location": "1274",
+    "split": "train",
+    "group": "night"
+  },
+  {
+    "image_id": "7288f48e-92d5-11e9-b026-000d3a74c7de",
+    "file_name": "animals/0468/0599.jpg",
+    "location": "3384",
+    "split": "train",
+    "group": "night"
+  },
+  {
+    "image_id": "4c4564a3-92d5-11e9-ae37-000d3a74c7de",
+    "file_name": "animals/0365/0215.jpg",
+    "location": "2645",
+    "split": "train",
+    "group": "night"
+  },
+  {
+    "image_id": "57dbffbb-92d5-11e9-a180-000d3a74c7de",
+    "file_name": "animals/0397/0153.jpg",
+    "location": "2815",
+    "split": "train",
+    "group": "night"
+  },
+  {
+    "image_id": "0e77a852-92d5-11e9-b2a7-000d3a74c7de",
+    "file_name": "animals/0196/1712.jpg",
+    "location": "1244",
+    "split": "train",
+    "group": "night"
+  },
+  {
+    "image_id": "0c994b3d-92d5-11e9-83b7-000d3a74c7de",
+    "file_name": "animals/0191/1485.jpg",
+    "location": "1191",
+    "split": "train",
+    "group": "night"
+  },
+  {
+    "image_id": "f58b4c29-92d4-11e9-9751-000d3a74c7de",
+    "file_name": "animals/0128/0167.jpg",
+    "location": "822",
+    "split": "train",
+    "group": "night"
+  },
+  {
+    "image_id": "7db8f29f-92d5-11e9-b13a-000d3a74c7de",
+    "file_name": "animals/0498/1532.jpg",
+    "location": "3905",
+    "split": "train",
+    "group": "night"
+  },
+  {
+    "image_id": "09f66da0-92d5-11e9-a060-000d3a74c7de",
+    "file_name": "animals/0184/0886.jpg",
+    "location": "1054",
+    "split": "train",
+    "group": "night"
+  },
+  {
+    "image_id": "297b9642-92d5-11e9-8c7d-000d3a74c7de",
+    "file_name": "animals/0269/0730.jpg",
+    "location": "1410",
+    "split": "train",
+    "group": "night"
+  },
+  {
+    "image_id": "41262f27-92d5-11e9-a4a6-000d3a74c7de",
+    "file_name": "animals/0334/0946.jpg",
+    "location": "2643",
+    "split": "train",
+    "group": "night"
+  },
+  {
+    "image_id": "7cc45bb8-92d5-11e9-9dcd-000d3a74c7de",
+    "file_name": "animals/0496/0307.jpg",
+    "location": "3905",
+    "split": "train",
+    "group": "night"
+  },
+  {
+    "image_id": "724a16cc-92d5-11e9-86ae-000d3a74c7de",
+    "file_name": "animals/0467/1231.jpg",
+    "location": "3301",
+    "split": "train",
+    "group": "night"
+  },
+  {
+    "image_id": "4e42eca2-92d5-11e9-b5a9-000d3a74c7de",
+    "file_name": "animals/0370/1231.jpg",
+    "location": "2730",
+    "split": "train",
+    "group": "night"
+  },
+  {
+    "image_id": "73a5af30-92d5-11e9-9e8e-000d3a74c7de",
+    "file_name": "animals/0471/0563.jpg",
+    "location": "3423",
+    "split": "train",
+    "group": "night"
+  },
+  {
+    "image_id": "4b274a58-92d5-11e9-b4f9-000d3a74c7de",
+    "file_name": "animals/0361/1944.jpg",
+    "location": "2620",
+    "split": "train",
+    "group": "night"
+  },
+  {
+    "image_id": "f50ad18a-92d4-11e9-8671-000d3a74c7de",
+    "file_name": "animals/0126/1400.jpg",
+    "location": "821",
+    "split": "train",
+    "group": "night"
+  },
+  {
+    "image_id": "03c8a9e6-92d5-11e9-8058-000d3a74c7de",
+    "file_name": "animals/0167/1012.jpg",
+    "location": "866",
+    "split": "train",
+    "group": "night"
+  },
+  {
+    "image_id": "0cebb100-92d5-11e9-bbda-000d3a74c7de",
+    "file_name": "animals/0192/1249.jpg",
+    "location": "1199",
+    "split": "train",
+    "group": "night"
+  },
+  {
+    "image_id": "cd58cf02-92d4-11e9-a5bc-000d3a74c7de",
+    "file_name": "animals/0017/0732.jpg",
+    "location": "310",
+    "split": "train",
+    "group": "night"
+  },
+  {
+    "image_id": "ea4f5339-92d4-11e9-89ec-000d3a74c7de",
+    "file_name": "animals/0096/1939.jpg",
+    "location": "730",
+    "split": "train",
+    "group": "night"
+  },
+  {
+    "image_id": "355ce452-92d5-11e9-ae53-000d3a74c7de",
+    "file_name": "animals/0301/1574.jpg",
+    "location": "1439",
+    "split": "train",
+    "group": "night"
+  },
+  {
+    "image_id": "73dec0af-92d5-11e9-8514-000d3a74c7de",
+    "file_name": "animals/0471/1792.jpg",
+    "location": "3434",
+    "split": "train",
+    "group": "night"
+  },
+  {
+    "image_id": "dac2654c-92d4-11e9-84f5-000d3a74c7de",
+    "file_name": "animals/0054/0201.jpg",
+    "location": "720",
+    "split": "train",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "3722b216-92d5-11e9-b73a-000d3a74c7de",
+    "file_name": "animals/0306/1317.jpg",
+    "location": "1585",
+    "split": "train",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "f0be0d92-92d4-11e9-b7a8-000d3a74c7de",
+    "file_name": "animals/0114/1581.jpg",
+    "location": "797",
+    "split": "train",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "f120ed9e-92d4-11e9-bc16-000d3a74c7de",
+    "file_name": "animals/0115/1765.jpg",
+    "location": "799",
+    "split": "train",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "dbcf40cc-92d4-11e9-a92f-000d3a74c7de",
+    "file_name": "animals/0056/1935.jpg",
+    "location": "669",
+    "split": "train",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "1175f463-92d5-11e9-8c3b-000d3a74c7de",
+    "file_name": "animals/0204/1998.jpg",
+    "location": "1277",
+    "split": "train",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "476216b0-92d5-11e9-a249-000d3a74c7de",
+    "file_name": "animals/0351/0955.jpg",
+    "location": "1316",
+    "split": "train",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "728e99d5-92d5-11e9-871a-000d3a74c7de",
+    "file_name": "animals/0468/0723.jpg",
+    "location": "3393",
+    "split": "train",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "366f17c3-92d5-11e9-aedf-000d3a74c7de",
+    "file_name": "animals/0304/1446.jpg",
+    "location": "1495",
+    "split": "train",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "05830410-92d5-11e9-aaac-000d3a74c7de",
+    "file_name": "animals/0172/0394.jpg",
+    "location": "632",
+    "split": "train",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "07b63a9a-92d5-11e9-a7dd-000d3a74c7de",
+    "file_name": "animals/0178/0354.jpg",
+    "location": "866",
+    "split": "train",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "ef00ceae-92d4-11e9-a29d-000d3a74c7de",
+    "file_name": "animals/0110/0037.jpg",
+    "location": "787",
+    "split": "train",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "0749961c-92d5-11e9-8606-000d3a74c7de",
+    "file_name": "animals/0176/1981.jpg",
+    "location": "623",
+    "split": "train",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "5d0ac54a-92d5-11e9-83a4-000d3a74c7de",
+    "file_name": "animals/0411/0608.jpg",
+    "location": "2926",
+    "split": "train",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "d09197aa-92d4-11e9-b897-000d3a74c7de",
+    "file_name": "animals/0026/0490.jpg",
+    "location": "324",
+    "split": "train",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "f227fd36-92d4-11e9-9695-000d3a74c7de",
+    "file_name": "animals/0118/1457.jpg",
+    "location": "805",
+    "split": "train",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "ff2363fc-92d4-11e9-845a-000d3a74c7de",
+    "file_name": "animals/0154/1487.jpg",
+    "location": "857",
+    "split": "train",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "76b33913-92d5-11e9-946e-000d3a74c7de",
+    "file_name": "animals/0479/1320.jpg",
+    "location": "3839",
+    "split": "train",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "31f03174-92d5-11e9-b157-000d3a74c7de",
+    "file_name": "animals/0292/0883.jpg",
+    "location": "1475",
+    "split": "train",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "e3b25f54-92d4-11e9-88dd-000d3a74c7de",
+    "file_name": "animals/0078/1419.jpg",
+    "location": "730",
+    "split": "train",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "27b58b2e-92d5-11e9-a1eb-000d3a74c7de",
+    "file_name": "animals/0264/0996.jpg",
+    "location": "1386",
+    "split": "train",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "76c00a8c-92d5-11e9-94cd-000d3a74c7de",
+    "file_name": "animals/0479/1582.jpg",
+    "location": "3851",
+    "split": "train",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "705068bc-92d5-11e9-8dad-000d3a74c7de",
+    "file_name": "animals/0462/0558.jpg",
+    "location": "3132",
+    "split": "train",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "d4c50872-92d4-11e9-aaf5-000d3a74c7de",
+    "file_name": "animals/0037/1476.jpg",
+    "location": "599",
+    "split": "train",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "eab8020d-92d4-11e9-834f-000d3a74c7de",
+    "file_name": "animals/0098/0259.jpg",
+    "location": "726",
+    "split": "train",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "0ee0ca8e-92d5-11e9-892b-000d3a74c7de",
+    "file_name": "animals/0197/1957.jpg",
+    "location": "1252",
+    "split": "train",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "f603da64-92d4-11e9-8581-000d3a74c7de",
+    "file_name": "animals/0129/0792.jpg",
+    "location": "822",
+    "split": "train",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "fc46cc4b-92d4-11e9-82c8-000d3a74c7de",
+    "file_name": "animals/0146/1586.jpg",
+    "location": "844",
+    "split": "train",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "c7276387-92d4-11e9-94eb-000d3a74c7de",
+    "file_name": "animals/0000/0882.jpg",
+    "location": "38",
+    "split": "train",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "09e186a5-92d5-11e9-902d-000d3a74c7de",
+    "file_name": "animals/0184/0429.jpg",
+    "location": "1004",
+    "split": "train",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "e62767d5-92d4-11e9-8ea4-000d3a74c7de",
+    "file_name": "animals/0085/1003.jpg",
+    "location": "738",
+    "split": "train",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "4b985bde-92d5-11e9-9d31-000d3a74c7de",
+    "file_name": "animals/0363/0439.jpg",
+    "location": "2629",
+    "split": "train",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "f1b4f0fe-92d4-11e9-8b2f-000d3a74c7de",
+    "file_name": "animals/0117/0956.jpg",
+    "location": "802",
+    "split": "train",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "3e8d327a-92d5-11e9-9ee4-000d3a74c7de",
+    "file_name": "animals/0327/0488.jpg",
+    "location": "1970",
+    "split": "train",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "c773c4d6-92d4-11e9-bffd-000d3a74c7de",
+    "file_name": "animals/0001/0542.jpg",
+    "location": "105",
+    "split": "train",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "c766b67c-92d4-11e9-aa7b-000d3a74c7de",
+    "file_name": "animals/0001/0259.jpg",
+    "location": "85",
+    "split": "train",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "49710ec0-92d5-11e9-8cff-000d3a74c7de",
+    "file_name": "animals/0357/0397.jpg",
+    "location": "2668",
+    "split": "train",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "f90ef720-92d4-11e9-b3f0-000d3a74c7de",
+    "file_name": "animals/0137/1773.jpg",
+    "location": "835",
+    "split": "train",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "34c1dfd2-92d5-11e9-a99d-000d3a74c7de",
+    "file_name": "animals/0300/0313.jpg",
+    "location": "1546",
+    "split": "train",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "2de6b6b6-92d5-11e9-b340-000d3a74c7de",
+    "file_name": "animals/0281/0826.jpg",
+    "location": "1436",
+    "split": "train",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "fe86fcfb-92d4-11e9-8b6e-000d3a74c7de",
+    "file_name": "animals/0153/0110.jpg",
+    "location": "856",
+    "split": "val",
+    "group": "empty"
+  },
+  {
+    "image_id": "ff9addfb-92d4-11e9-a5bb-000d3a74c7de",
+    "file_name": "animals/0156/0048.jpg",
+    "location": "859",
+    "split": "val",
+    "group": "empty"
+  },
+  {
+    "image_id": "60529de1-92d5-11e9-9f95-000d3a74c7de",
+    "file_name": "animals/0420/0707.jpg",
+    "location": "2995",
+    "split": "val",
+    "group": "empty"
+  },
+  {
+    "image_id": "04df22ee-92d5-11e9-aa05-000d3a74c7de",
+    "file_name": "animals/0170/0884.jpg",
+    "location": "865",
+    "split": "val",
+    "group": "empty"
+  },
+  {
+    "image_id": "e54ce768-92d4-11e9-805a-000d3a74c7de",
+    "file_name": "animals/0083/0280.jpg",
+    "location": "741",
+    "split": "val",
+    "group": "empty"
+  },
+  {
+    "image_id": "4f97818b-92d5-11e9-b754-000d3a74c7de",
+    "file_name": "animals/0374/0578.jpg",
+    "location": "2751",
+    "split": "val",
+    "group": "empty"
+  },
+  {
+    "image_id": "40f61e8d-92d5-11e9-abad-000d3a74c7de",
+    "file_name": "animals/0333/1895.jpg",
+    "location": "2642",
+    "split": "val",
+    "group": "empty"
+  },
+  {
+    "image_id": "670541a9-92d5-11e9-a6c1-000d3a74c7de",
+    "file_name": "animals/0438/1956.jpg",
+    "location": "3057",
+    "split": "val",
+    "group": "empty"
+  },
+  {
+    "image_id": "4f9bee56-92d5-11e9-8654-000d3a74c7de",
+    "file_name": "animals/0374/0676.jpg",
+    "location": "2751",
+    "split": "val",
+    "group": "empty"
+  },
+  {
+    "image_id": "eced2eb6-92d4-11e9-bee4-000d3a74c7de",
+    "file_name": "animals/0104/0475.jpg",
+    "location": "769",
+    "split": "val",
+    "group": "empty"
+  },
+  {
+    "image_id": "d4bf3bdb-92d4-11e9-a6ab-000d3a74c7de",
+    "file_name": "animals/0037/1360.jpg",
+    "location": "598",
+    "split": "val",
+    "group": "empty"
+  },
+  {
+    "image_id": "5e07c2e9-92d5-11e9-9da7-000d3a74c7de",
+    "file_name": "animals/0414/0097.jpg",
+    "location": "2945",
+    "split": "val",
+    "group": "empty"
+  },
+  {
+    "image_id": "f3cb4c9c-92d4-11e9-9954-000d3a74c7de",
+    "file_name": "animals/0123/0524.jpg",
+    "location": "817",
+    "split": "val",
+    "group": "empty"
+  },
+  {
+    "image_id": "505ad15c-92d5-11e9-89ff-000d3a74c7de",
+    "file_name": "animals/0376/0878.jpg",
+    "location": "2764",
+    "split": "val",
+    "group": "empty"
+  },
+  {
+    "image_id": "fe926e71-92d4-11e9-ab35-000d3a74c7de",
+    "file_name": "animals/0153/0352.jpg",
+    "location": "856",
+    "split": "val",
+    "group": "empty"
+  },
+  {
+    "image_id": "79418c0c-92d5-11e9-b4cd-000d3a74c7de",
+    "file_name": "animals/0486/1271.jpg",
+    "location": "3903",
+    "split": "val",
+    "group": "empty"
+  },
+  {
+    "image_id": "045b73be-92d5-11e9-8ade-000d3a74c7de",
+    "file_name": "animals/0169/0148.jpg",
+    "location": "875",
+    "split": "val",
+    "group": "empty"
+  },
+  {
+    "image_id": "471d9383-92d5-11e9-b8ab-000d3a74c7de",
+    "file_name": "animals/0350/1445.jpg",
+    "location": "1311",
+    "split": "val",
+    "group": "empty"
+  },
+  {
+    "image_id": "faa0df66-92d4-11e9-b6c8-000d3a74c7de",
+    "file_name": "animals/0142/0403.jpg",
+    "location": "838",
+    "split": "val",
+    "group": "empty"
+  },
+  {
+    "image_id": "fa963106-92d4-11e9-bff6-000d3a74c7de",
+    "file_name": "animals/0142/0186.jpg",
+    "location": "838",
+    "split": "val",
+    "group": "empty"
+  },
+  {
+    "image_id": "3b9d1786-92d5-11e9-9c1e-000d3a74c7de",
+    "file_name": "animals/0319/0132.jpg",
+    "location": "1654",
+    "split": "val",
+    "group": "multi"
+  },
+  {
+    "image_id": "d60e7890-92d4-11e9-911e-000d3a74c7de",
+    "file_name": "animals/0041/0556.jpg",
+    "location": "681",
+    "split": "val",
+    "group": "multi"
+  },
+  {
+    "image_id": "45825a06-92d5-11e9-a27b-000d3a74c7de",
+    "file_name": "animals/0346/0776.jpg",
+    "location": "1285",
+    "split": "val",
+    "group": "multi"
+  },
+  {
+    "image_id": "0c5bcd4e-92d5-11e9-b1aa-000d3a74c7de",
+    "file_name": "animals/0191/0218.jpg",
+    "location": "1183",
+    "split": "val",
+    "group": "multi"
+  },
+  {
+    "image_id": "0bc5ceba-92d5-11e9-9e36-000d3a74c7de",
+    "file_name": "animals/0189/0970.jpg",
+    "location": "1148",
+    "split": "val",
+    "group": "multi"
+  },
+  {
+    "image_id": "08653fce-92d5-11e9-9045-000d3a74c7de",
+    "file_name": "animals/0180/0205.jpg",
+    "location": "875",
+    "split": "val",
+    "group": "multi"
+  },
+  {
+    "image_id": "e4c4cb9e-92d4-11e9-a1aa-000d3a74c7de",
+    "file_name": "animals/0081/1383.jpg",
+    "location": "739",
+    "split": "val",
+    "group": "multi"
+  },
+  {
+    "image_id": "344e8374-92d5-11e9-b4b4-000d3a74c7de",
+    "file_name": "animals/0298/1834.jpg",
+    "location": "1497",
+    "split": "val",
+    "group": "multi"
+  },
+  {
+    "image_id": "ec3d66c8-92d4-11e9-9e4d-000d3a74c7de",
+    "file_name": "animals/0102/0730.jpg",
+    "location": "741",
+    "split": "val",
+    "group": "multi"
+  },
+  {
+    "image_id": "f74f1d56-92d4-11e9-89e6-000d3a74c7de",
+    "file_name": "animals/0133/0111.jpg",
+    "location": "828",
+    "split": "val",
+    "group": "multi"
+  },
+  {
+    "image_id": "123796b2-92d5-11e9-ba5e-000d3a74c7de",
+    "file_name": "animals/0207/0178.jpg",
+    "location": "1285",
+    "split": "val",
+    "group": "multi"
+  },
+  {
+    "image_id": "ebf22f1c-92d4-11e9-94f4-000d3a74c7de",
+    "file_name": "animals/0101/1067.jpg",
+    "location": "760",
+    "split": "val",
+    "group": "multi"
+  },
+  {
+    "image_id": "fece1860-92d4-11e9-86c7-000d3a74c7de",
+    "file_name": "animals/0153/1666.jpg",
+    "location": "856",
+    "split": "val",
+    "group": "multi"
+  },
+  {
+    "image_id": "504e755c-92d5-11e9-8c44-000d3a74c7de",
+    "file_name": "animals/0376/0608.jpg",
+    "location": "2764",
+    "split": "val",
+    "group": "multi"
+  },
+  {
+    "image_id": "5ddd578c-92d5-11e9-b0c2-000d3a74c7de",
+    "file_name": "animals/0413/1199.jpg",
+    "location": "2938",
+    "split": "val",
+    "group": "multi"
+  },
+  {
+    "image_id": "1900b156-92d5-11e9-8cda-000d3a74c7de",
+    "file_name": "animals/0225/1058.jpg",
+    "location": "1303",
+    "split": "val",
+    "group": "multi"
+  },
+  {
+    "image_id": "18f28082-92d5-11e9-8d76-000d3a74c7de",
+    "file_name": "animals/0225/0752.jpg",
+    "location": "1303",
+    "split": "val",
+    "group": "multi"
+  },
+  {
+    "image_id": "dcd90e70-92d4-11e9-a2bd-000d3a74c7de",
+    "file_name": "animals/0059/1722.jpg",
+    "location": "681",
+    "split": "val",
+    "group": "multi"
+  },
+  {
+    "image_id": "fa96cdf8-92d4-11e9-873b-000d3a74c7de",
+    "file_name": "animals/0142/0197.jpg",
+    "location": "838",
+    "split": "val",
+    "group": "multi"
+  },
+  {
+    "image_id": "508366b8-92d5-11e9-a4e3-000d3a74c7de",
+    "file_name": "animals/0376/1763.jpg",
+    "location": "2768",
+    "split": "val",
+    "group": "multi"
+  },
+  {
+    "image_id": "5096541c-92d5-11e9-ae4f-000d3a74c7de",
+    "file_name": "animals/0377/0153.jpg",
+    "location": "2768",
+    "split": "val",
+    "group": "multi"
+  },
+  {
+    "image_id": "d6e80f36-92d4-11e9-b254-000d3a74c7de",
+    "file_name": "animals/0043/1159.jpg",
+    "location": "695",
+    "split": "val",
+    "group": "multi"
+  },
+  {
+    "image_id": "e4f15882-92d4-11e9-bde0-000d3a74c7de",
+    "file_name": "animals/0082/0368.jpg",
+    "location": "760",
+    "split": "val",
+    "group": "multi"
+  },
+  {
+    "image_id": "d7e05202-92d4-11e9-98d5-000d3a74c7de",
+    "file_name": "animals/0046/0471.jpg",
+    "location": "695",
+    "split": "val",
+    "group": "multi"
+  },
+  {
+    "image_id": "fea2c2ac-92d4-11e9-9395-000d3a74c7de",
+    "file_name": "animals/0153/0710.jpg",
+    "location": "856",
+    "split": "val",
+    "group": "multi"
+  },
+  {
+    "image_id": "c82f258a-92d4-11e9-bb40-000d3a74c7de",
+    "file_name": "animals/0003/0616.jpg",
+    "location": "283",
+    "split": "val",
+    "group": "multi"
+  },
+  {
+    "image_id": "ea9b7658-92d4-11e9-ade4-000d3a74c7de",
+    "file_name": "animals/0097/1629.jpg",
+    "location": "741",
+    "split": "val",
+    "group": "multi"
+  },
+  {
+    "image_id": "f74a3bdb-92d4-11e9-b39d-000d3a74c7de",
+    "file_name": "animals/0132/1999.jpg",
+    "location": "828",
+    "split": "val",
+    "group": "multi"
+  },
+  {
+    "image_id": "2feac42f-92d5-11e9-add0-000d3a74c7de",
+    "file_name": "animals/0286/1810.jpg",
+    "location": "1450",
+    "split": "val",
+    "group": "multi"
+  },
+  {
+    "image_id": "f7bafe2e-92d4-11e9-8751-000d3a74c7de",
+    "file_name": "animals/0134/0366.jpg",
+    "location": "828",
+    "split": "val",
+    "group": "multi"
+  },
+  {
+    "image_id": "49b3e5f6-92d5-11e9-ae5a-000d3a74c7de",
+    "file_name": "animals/0357/1840.jpg",
+    "location": "2685",
+    "split": "val",
+    "group": "multi"
+  },
+  {
+    "image_id": "508c67b1-92d5-11e9-8e64-000d3a74c7de",
+    "file_name": "animals/0376/1951.jpg",
+    "location": "2768",
+    "split": "val",
+    "group": "multi"
+  },
+  {
+    "image_id": "c743c52e-92d4-11e9-b8d8-000d3a74c7de",
+    "file_name": "animals/0000/1489.jpg",
+    "location": "67",
+    "split": "val",
+    "group": "multi"
+  },
+  {
+    "image_id": "f75c3e22-92d4-11e9-8d62-000d3a74c7de",
+    "file_name": "animals/0133/0383.jpg",
+    "location": "828",
+    "split": "val",
+    "group": "multi"
+  },
+  {
+    "image_id": "127933a0-92d5-11e9-bd81-000d3a74c7de",
+    "file_name": "animals/0207/1601.jpg",
+    "location": "1285",
+    "split": "val",
+    "group": "multi"
+  },
+  {
+    "image_id": "190c70de-92d5-11e9-822d-000d3a74c7de",
+    "file_name": "animals/0225/1297.jpg",
+    "location": "1303",
+    "split": "val",
+    "group": "multi"
+  },
+  {
+    "image_id": "fea3acf1-92d4-11e9-91f6-000d3a74c7de",
+    "file_name": "animals/0153/0734.jpg",
+    "location": "856",
+    "split": "val",
+    "group": "multi"
+  },
+  {
+    "image_id": "121bf85a-92d5-11e9-ae3a-000d3a74c7de",
+    "file_name": "animals/0206/1571.jpg",
+    "location": "1285",
+    "split": "val",
+    "group": "multi"
+  },
+  {
+    "image_id": "0b0cb86e-92d5-11e9-8288-000d3a74c7de",
+    "file_name": "animals/0187/0953.jpg",
+    "location": "1133",
+    "split": "val",
+    "group": "multi"
+  },
+  {
+    "image_id": "56f749f3-92d5-11e9-977a-000d3a74c7de",
+    "file_name": "animals/0394/1276.jpg",
+    "location": "2809",
+    "split": "val",
+    "group": "multi"
+  },
+  {
+    "image_id": "f74f44cf-92d4-11e9-8034-000d3a74c7de",
+    "file_name": "animals/0133/0115.jpg",
+    "location": "828",
+    "split": "val",
+    "group": "multi"
+  },
+  {
+    "image_id": "1d36b80c-92d5-11e9-859b-000d3a74c7de",
+    "file_name": "animals/0235/1696.jpg",
+    "location": "1354",
+    "split": "val",
+    "group": "multi"
+  },
+  {
+    "image_id": "d044fe3a-92d4-11e9-85ec-000d3a74c7de",
+    "file_name": "animals/0025/0868.jpg",
+    "location": "316",
+    "split": "val",
+    "group": "multi"
+  },
+  {
+    "image_id": "4dab4077-92d5-11e9-aa1b-000d3a74c7de",
+    "file_name": "animals/0368/1907.jpg",
+    "location": "2717",
+    "split": "val",
+    "group": "multi"
+  },
+  {
+    "image_id": "08642e3c-92d5-11e9-8dbd-000d3a74c7de",
+    "file_name": "animals/0180/0180.jpg",
+    "location": "875",
+    "split": "val",
+    "group": "multi"
+  },
+  {
+    "image_id": "070624ce-92d5-11e9-a962-000d3a74c7de",
+    "file_name": "animals/0176/0515.jpg",
+    "location": "862",
+    "split": "val",
+    "group": "multi"
+  },
+  {
+    "image_id": "e64e2926-92d4-11e9-829c-000d3a74c7de",
+    "file_name": "animals/0085/1810.jpg",
+    "location": "757",
+    "split": "val",
+    "group": "multi"
+  },
+  {
+    "image_id": "ec1397b0-92d4-11e9-aab2-000d3a74c7de",
+    "file_name": "animals/0101/1808.jpg",
+    "location": "760",
+    "split": "val",
+    "group": "multi"
+  },
+  {
+    "image_id": "e7f0a1c7-92d4-11e9-bb39-000d3a74c7de",
+    "file_name": "animals/0090/0825.jpg",
+    "location": "760",
+    "split": "val",
+    "group": "multi"
+  },
+  {
+    "image_id": "04de8663-92d5-11e9-a596-000d3a74c7de",
+    "file_name": "animals/0170/0870.jpg",
+    "location": "865",
+    "split": "val",
+    "group": "multi"
+  },
+  {
+    "image_id": "3e17db9a-92d5-11e9-bdef-000d3a74c7de",
+    "file_name": "animals/0325/1927.jpg",
+    "location": "1814",
+    "split": "val",
+    "group": "small"
+  },
+  {
+    "image_id": "7198a11d-92d5-11e9-8047-000d3a74c7de",
+    "file_name": "animals/0465/1486.jpg",
+    "location": "3166",
+    "split": "val",
+    "group": "small"
+  },
+  {
+    "image_id": "da0a5e78-92d4-11e9-a259-000d3a74c7de",
+    "file_name": "animals/0052/0264.jpg",
+    "location": "681",
+    "split": "val",
+    "group": "small"
+  },
+  {
+    "image_id": "0dab30a4-92d5-11e9-b720-000d3a74c7de",
+    "file_name": "animals/0194/1365.jpg",
+    "location": "1214",
+    "split": "val",
+    "group": "small"
+  },
+  {
+    "image_id": "73babe16-92d5-11e9-9705-000d3a74c7de",
+    "file_name": "animals/0471/1028.jpg",
+    "location": "3426",
+    "split": "val",
+    "group": "small"
+  },
+  {
+    "image_id": "40f2ea66-92d5-11e9-9bc8-000d3a74c7de",
+    "file_name": "animals/0333/1835.jpg",
+    "location": "2642",
+    "split": "val",
+    "group": "small"
+  },
+  {
+    "image_id": "fb2d3b54-92d4-11e9-8afd-000d3a74c7de",
+    "file_name": "animals/0143/1434.jpg",
+    "location": "843",
+    "split": "val",
+    "group": "small"
+  },
+  {
+    "image_id": "471b6fd8-92d5-11e9-ba00-000d3a74c7de",
+    "file_name": "animals/0350/1395.jpg",
+    "location": "1311",
+    "split": "val",
+    "group": "small"
+  },
+  {
+    "image_id": "f778762d-92d4-11e9-971a-000d3a74c7de",
+    "file_name": "animals/0133/0966.jpg",
+    "location": "828",
+    "split": "val",
+    "group": "small"
+  },
+  {
+    "image_id": "50a54866-92d5-11e9-8a60-000d3a74c7de",
+    "file_name": "animals/0377/0475.jpg",
+    "location": "2768",
+    "split": "val",
+    "group": "small"
+  },
+  {
+    "image_id": "051acc3a-92d5-11e9-9464-000d3a74c7de",
+    "file_name": "animals/0171/0105.jpg",
+    "location": "875",
+    "split": "val",
+    "group": "small"
+  },
+  {
+    "image_id": "fb513dba-92d4-11e9-bff0-000d3a74c7de",
+    "file_name": "animals/0144/0196.jpg",
+    "location": "843",
+    "split": "val",
+    "group": "small"
+  },
+  {
+    "image_id": "4998bae4-92d5-11e9-9cc8-000d3a74c7de",
+    "file_name": "animals/0357/1241.jpg",
+    "location": "2685",
+    "split": "val",
+    "group": "small"
+  },
+  {
+    "image_id": "0922e9fe-92d5-11e9-8823-000d3a74c7de",
+    "file_name": "animals/0182/0305.jpg",
+    "location": "875",
+    "split": "val",
+    "group": "small"
+  },
+  {
+    "image_id": "08759330-92d5-11e9-b66d-000d3a74c7de",
+    "file_name": "animals/0180/0561.jpg",
+    "location": "865",
+    "split": "val",
+    "group": "small"
+  },
+  {
+    "image_id": "e998376a-92d4-11e9-a0c2-000d3a74c7de",
+    "file_name": "animals/0094/1942.jpg",
+    "location": "760",
+    "split": "val",
+    "group": "small"
+  },
+  {
+    "image_id": "5055ef6f-92d5-11e9-9818-000d3a74c7de",
+    "file_name": "animals/0376/0777.jpg",
+    "location": "2764",
+    "split": "val",
+    "group": "small"
+  },
+  {
+    "image_id": "17e94dea-92d5-11e9-9b44-000d3a74c7de",
+    "file_name": "animals/0222/0992.jpg",
+    "location": "1303",
+    "split": "val",
+    "group": "small"
+  },
+  {
+    "image_id": "de267756-92d4-11e9-9bdb-000d3a74c7de",
+    "file_name": "animals/0063/0841.jpg",
+    "location": "695",
+    "split": "val",
+    "group": "small"
+  },
+  {
+    "image_id": "537811f6-92d5-11e9-a9bc-000d3a74c7de",
+    "file_name": "animals/0385/0126.jpg",
+    "location": "2809",
+    "split": "val",
+    "group": "small"
+  },
+  {
+    "image_id": "fedb3766-92d4-11e9-8bde-000d3a74c7de",
+    "file_name": "animals/0153/1942.jpg",
+    "location": "856",
+    "split": "val",
+    "group": "small"
+  },
+  {
+    "image_id": "4c1f8eae-92d5-11e9-92cc-000d3a74c7de",
+    "file_name": "animals/0364/1401.jpg",
+    "location": "2642",
+    "split": "val",
+    "group": "small"
+  },
+  {
+    "image_id": "fe949178-92d4-11e9-8bc3-000d3a74c7de",
+    "file_name": "animals/0153/0401.jpg",
+    "location": "856",
+    "split": "val",
+    "group": "small"
+  },
+  {
+    "image_id": "120e3ca8-92d5-11e9-af21-000d3a74c7de",
+    "file_name": "animals/0206/1263.jpg",
+    "location": "1285",
+    "split": "val",
+    "group": "small"
+  },
+  {
+    "image_id": "e3702670-92d4-11e9-8190-000d3a74c7de",
+    "file_name": "animals/0078/0039.jpg",
+    "location": "739",
+    "split": "val",
+    "group": "small"
+  },
+  {
+    "image_id": "d7df6806-92d4-11e9-af7d-000d3a74c7de",
+    "file_name": "animals/0046/0451.jpg",
+    "location": "695",
+    "split": "val",
+    "group": "small"
+  },
+  {
+    "image_id": "e61da3b3-92d4-11e9-ac32-000d3a74c7de",
+    "file_name": "animals/0085/0810.jpg",
+    "location": "752",
+    "split": "val",
+    "group": "small"
+  },
+  {
+    "image_id": "f4e45dbc-92d4-11e9-a078-000d3a74c7de",
+    "file_name": "animals/0126/0546.jpg",
+    "location": "820",
+    "split": "val",
+    "group": "small"
+  },
+  {
+    "image_id": "d7c799cd-92d4-11e9-ad03-000d3a74c7de",
+    "file_name": "animals/0045/1931.jpg",
+    "location": "681",
+    "split": "val",
+    "group": "small"
+  },
+  {
+    "image_id": "d61a860e-92d4-11e9-b808-000d3a74c7de",
+    "file_name": "animals/0041/0811.jpg",
+    "location": "702",
+    "split": "val",
+    "group": "small"
+  },
+  {
+    "image_id": "da09ea6f-92d4-11e9-b61a-000d3a74c7de",
+    "file_name": "animals/0052/0261.jpg",
+    "location": "681",
+    "split": "val",
+    "group": "small"
+  },
+  {
+    "image_id": "722b4430-92d5-11e9-beff-000d3a74c7de",
+    "file_name": "animals/0467/0572.jpg",
+    "location": "3265",
+    "split": "val",
+    "group": "small"
+  },
+  {
+    "image_id": "2348aca3-92d5-11e9-a499-000d3a74c7de",
+    "file_name": "animals/0252/0906.jpg",
+    "location": "1362",
+    "split": "val",
+    "group": "small"
+  },
+  {
+    "image_id": "4c20790c-92d5-11e9-9849-000d3a74c7de",
+    "file_name": "animals/0364/1420.jpg",
+    "location": "2642",
+    "split": "val",
+    "group": "small"
+  },
+  {
+    "image_id": "09229bd2-92d5-11e9-9f66-000d3a74c7de",
+    "file_name": "animals/0182/0298.jpg",
+    "location": "875",
+    "split": "val",
+    "group": "small"
+  },
+  {
+    "image_id": "d5eb1282-92d4-11e9-be6c-000d3a74c7de",
+    "file_name": "animals/0040/1802.jpg",
+    "location": "659",
+    "split": "val",
+    "group": "small"
+  },
+  {
+    "image_id": "c7223369-92d4-11e9-a4cf-000d3a74c7de",
+    "file_name": "animals/0000/0768.jpg",
+    "location": "26",
+    "split": "val",
+    "group": "small"
+  },
+  {
+    "image_id": "38313a8c-92d5-11e9-addf-000d3a74c7de",
+    "file_name": "animals/0309/1179.jpg",
+    "location": "1624",
+    "split": "val",
+    "group": "small"
+  },
+  {
+    "image_id": "40f1d90a-92d5-11e9-a488-000d3a74c7de",
+    "file_name": "animals/0333/1811.jpg",
+    "location": "2642",
+    "split": "val",
+    "group": "small"
+  },
+  {
+    "image_id": "1d3f438c-92d5-11e9-bcb6-000d3a74c7de",
+    "file_name": "animals/0235/1877.jpg",
+    "location": "1354",
+    "split": "val",
+    "group": "small"
+  },
+  {
+    "image_id": "555336db-92d5-11e9-ac18-000d3a74c7de",
+    "file_name": "animals/0390/0314.jpg",
+    "location": "2819",
+    "split": "val",
+    "group": "small"
+  },
+  {
+    "image_id": "0f103f28-92d5-11e9-9cd4-000d3a74c7de",
+    "file_name": "animals/0198/0955.jpg",
+    "location": "1255",
+    "split": "val",
+    "group": "small"
+  },
+  {
+    "image_id": "5ddd0968-92d5-11e9-8581-000d3a74c7de",
+    "file_name": "animals/0413/1191.jpg",
+    "location": "2938",
+    "split": "val",
+    "group": "small"
+  },
+  {
+    "image_id": "50630dc8-92d5-11e9-91d2-000d3a74c7de",
+    "file_name": "animals/0376/1064.jpg",
+    "location": "2764",
+    "split": "val",
+    "group": "small"
+  },
+  {
+    "image_id": "50557a88-92d5-11e9-af53-000d3a74c7de",
+    "file_name": "animals/0376/0769.jpg",
+    "location": "2764",
+    "split": "val",
+    "group": "small"
+  },
+  {
+    "image_id": "f73c80e6-92d4-11e9-ae50-000d3a74c7de",
+    "file_name": "animals/0132/1690.jpg",
+    "location": "828",
+    "split": "val",
+    "group": "small"
+  },
+  {
+    "image_id": "e59cdc0c-92d4-11e9-9e93-000d3a74c7de",
+    "file_name": "animals/0084/0028.jpg",
+    "location": "741",
+    "split": "val",
+    "group": "small"
+  },
+  {
+    "image_id": "505a0e18-92d5-11e9-8b58-000d3a74c7de",
+    "file_name": "animals/0376/0860.jpg",
+    "location": "2764",
+    "split": "val",
+    "group": "small"
+  },
+  {
+    "image_id": "11f05445-92d5-11e9-9a09-000d3a74c7de",
+    "file_name": "animals/0206/0600.jpg",
+    "location": "1285",
+    "split": "val",
+    "group": "small"
+  },
+  {
+    "image_id": "f7c780a0-92d4-11e9-8609-000d3a74c7de",
+    "file_name": "animals/0134/0637.jpg",
+    "location": "828",
+    "split": "val",
+    "group": "small"
+  },
+  {
+    "image_id": "12201705-92d5-11e9-b5d2-000d3a74c7de",
+    "file_name": "animals/0206/1657.jpg",
+    "location": "1285",
+    "split": "val",
+    "group": "night"
+  },
+  {
+    "image_id": "5143ce33-92d5-11e9-963e-000d3a74c7de",
+    "file_name": "animals/0378/1948.jpg",
+    "location": "2791",
+    "split": "val",
+    "group": "night"
+  },
+  {
+    "image_id": "d8c5f70b-92d4-11e9-bf6f-000d3a74c7de",
+    "file_name": "animals/0048/1367.jpg",
+    "location": "659",
+    "split": "val",
+    "group": "night"
+  },
+  {
+    "image_id": "2ec2c04d-92d5-11e9-8b47-000d3a74c7de",
+    "file_name": "animals/0283/1517.jpg",
+    "location": "1440",
+    "split": "val",
+    "group": "night"
+  },
+  {
+    "image_id": "3601d6e0-92d5-11e9-803d-000d3a74c7de",
+    "file_name": "animals/0303/1179.jpg",
+    "location": "1470",
+    "split": "val",
+    "group": "night"
+  },
+  {
+    "image_id": "0847ccca-92d5-11e9-b74c-000d3a74c7de",
+    "file_name": "animals/0179/1556.jpg",
+    "location": "875",
+    "split": "val",
+    "group": "night"
+  },
+  {
+    "image_id": "fa59eb3c-92d4-11e9-a4c3-000d3a74c7de",
+    "file_name": "animals/0141/0893.jpg",
+    "location": "838",
+    "split": "val",
+    "group": "night"
+  },
+  {
+    "image_id": "759bd5f4-92d5-11e9-a50d-000d3a74c7de",
+    "file_name": "animals/0476/1312.jpg",
+    "location": "3479",
+    "split": "val",
+    "group": "night"
+  },
+  {
+    "image_id": "d259d4f2-92d4-11e9-b035-000d3a74c7de",
+    "file_name": "animals/0031/0236.jpg",
+    "location": "468",
+    "split": "val",
+    "group": "night"
+  },
+  {
+    "image_id": "4d9dac1a-92d5-11e9-b7c3-000d3a74c7de",
+    "file_name": "animals/0368/1610.jpg",
+    "location": "2717",
+    "split": "val",
+    "group": "night"
+  },
+  {
+    "image_id": "f1c654fa-92d4-11e9-9e5d-000d3a74c7de",
+    "file_name": "animals/0117/1342.jpg",
+    "location": "803",
+    "split": "val",
+    "group": "night"
+  },
+  {
+    "image_id": "febfe756-92d4-11e9-b6d3-000d3a74c7de",
+    "file_name": "animals/0153/1358.jpg",
+    "location": "856",
+    "split": "val",
+    "group": "night"
+  },
+  {
+    "image_id": "40f1ffdd-92d5-11e9-8f68-000d3a74c7de",
+    "file_name": "animals/0333/1813.jpg",
+    "location": "2642",
+    "split": "val",
+    "group": "night"
+  },
+  {
+    "image_id": "e28db0ef-92d4-11e9-bbdf-000d3a74c7de",
+    "file_name": "animals/0075/1143.jpg",
+    "location": "752",
+    "split": "val",
+    "group": "night"
+  },
+  {
+    "image_id": "4973f524-92d5-11e9-9d62-000d3a74c7de",
+    "file_name": "animals/0357/0462.jpg",
+    "location": "2680",
+    "split": "val",
+    "group": "night"
+  },
+  {
+    "image_id": "fe84da25-92d4-11e9-9978-000d3a74c7de",
+    "file_name": "animals/0153/0059.jpg",
+    "location": "856",
+    "split": "val",
+    "group": "night"
+  },
+  {
+    "image_id": "3019c541-92d5-11e9-abd5-000d3a74c7de",
+    "file_name": "animals/0287/0822.jpg",
+    "location": "1450",
+    "split": "val",
+    "group": "night"
+  },
+  {
+    "image_id": "10e5c28e-92d5-11e9-b4bc-000d3a74c7de",
+    "file_name": "animals/0203/0942.jpg",
+    "location": "1257",
+    "split": "val",
+    "group": "night"
+  },
+  {
+    "image_id": "0f0d0af7-92d5-11e9-8a76-000d3a74c7de",
+    "file_name": "animals/0198/0881.jpg",
+    "location": "1255",
+    "split": "val",
+    "group": "night"
+  },
+  {
+    "image_id": "d4426c90-92d4-11e9-88bd-000d3a74c7de",
+    "file_name": "animals/0036/0704.jpg",
+    "location": "529",
+    "split": "val",
+    "group": "night"
+  },
+  {
+    "image_id": "fb363b90-92d4-11e9-aa06-000d3a74c7de",
+    "file_name": "animals/0143/1628.jpg",
+    "location": "843",
+    "split": "val",
+    "group": "night"
+  },
+  {
+    "image_id": "f74f44d1-92d4-11e9-9d64-000d3a74c7de",
+    "file_name": "animals/0133/0116.jpg",
+    "location": "828",
+    "split": "val",
+    "group": "night"
+  },
+  {
+    "image_id": "722c5598-92d5-11e9-972e-000d3a74c7de",
+    "file_name": "animals/0467/0599.jpg",
+    "location": "3265",
+    "split": "val",
+    "group": "night"
+  },
+  {
+    "image_id": "f1c67cd3-92d4-11e9-87b9-000d3a74c7de",
+    "file_name": "animals/0117/1343.jpg",
+    "location": "803",
+    "split": "val",
+    "group": "night"
+  },
+  {
+    "image_id": "749d2a5a-92d5-11e9-a50b-000d3a74c7de",
+    "file_name": "animals/0473/1882.jpg",
+    "location": "3435",
+    "split": "val",
+    "group": "night"
+  },
+  {
+    "image_id": "3e83bccf-92d5-11e9-a4d3-000d3a74c7de",
+    "file_name": "animals/0327/0286.jpg",
+    "location": "1960",
+    "split": "val",
+    "group": "night"
+  },
+  {
+    "image_id": "75a59a09-92d5-11e9-b500-000d3a74c7de",
+    "file_name": "animals/0476/1521.jpg",
+    "location": "3522",
+    "split": "val",
+    "group": "night"
+  },
+  {
+    "image_id": "194ed0f9-92d5-11e9-b2b3-000d3a74c7de",
+    "file_name": "animals/0226/0745.jpg",
+    "location": "1311",
+    "split": "val",
+    "group": "night"
+  },
+  {
+    "image_id": "122f594c-92d5-11e9-b2cc-000d3a74c7de",
+    "file_name": "animals/0206/1988.jpg",
+    "location": "1285",
+    "split": "val",
+    "group": "night"
+  },
+  {
+    "image_id": "dd88d64a-92d4-11e9-a6cd-000d3a74c7de",
+    "file_name": "animals/0061/1484.jpg",
+    "location": "689",
+    "split": "val",
+    "group": "night"
+  },
+  {
+    "image_id": "72b70967-92d5-11e9-bc5c-000d3a74c7de",
+    "file_name": "animals/0468/1567.jpg",
+    "location": "3426",
+    "split": "val",
+    "group": "night"
+  },
+  {
+    "image_id": "ec8a0260-92d4-11e9-a898-000d3a74c7de",
+    "file_name": "animals/0103/0404.jpg",
+    "location": "741",
+    "split": "val",
+    "group": "night"
+  },
+  {
+    "image_id": "c83a7024-92d4-11e9-8c21-000d3a74c7de",
+    "file_name": "animals/0003/0852.jpg",
+    "location": "283",
+    "split": "val",
+    "group": "night"
+  },
+  {
+    "image_id": "727aeac6-92d5-11e9-963d-000d3a74c7de",
+    "file_name": "animals/0468/0310.jpg",
+    "location": "3374",
+    "split": "val",
+    "group": "night"
+  },
+  {
+    "image_id": "40eb9761-92d5-11e9-8c01-000d3a74c7de",
+    "file_name": "animals/0333/1666.jpg",
+    "location": "2642",
+    "split": "val",
+    "group": "night"
+  },
+  {
+    "image_id": "752a9d70-92d5-11e9-b78d-000d3a74c7de",
+    "file_name": "animals/0475/0917.jpg",
+    "location": "3435",
+    "split": "val",
+    "group": "night"
+  },
+  {
+    "image_id": "58a7db44-92d5-11e9-a356-000d3a74c7de",
+    "file_name": "animals/0399/0430.jpg",
+    "location": "2827",
+    "split": "val",
+    "group": "night"
+  },
+  {
+    "image_id": "76863745-92d5-11e9-857b-000d3a74c7de",
+    "file_name": "animals/0479/0339.jpg",
+    "location": "3806",
+    "split": "val",
+    "group": "night"
+  },
+  {
+    "image_id": "c856d215-92d4-11e9-b1f3-000d3a74c7de",
+    "file_name": "animals/0003/1459.jpg",
+    "location": "285",
+    "split": "val",
+    "group": "night"
+  },
+  {
+    "image_id": "7940c8b8-92d5-11e9-81b0-000d3a74c7de",
+    "file_name": "animals/0486/1254.jpg",
+    "location": "3903",
+    "split": "val",
+    "group": "night"
+  },
+  {
+    "image_id": "5815111d-92d5-11e9-8e88-000d3a74c7de",
+    "file_name": "animals/0397/1261.jpg",
+    "location": "2819",
+    "split": "val",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "ea8e08c0-92d4-11e9-88fc-000d3a74c7de",
+    "file_name": "animals/0097/1328.jpg",
+    "location": "741",
+    "split": "val",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "ec5caec1-92d4-11e9-b82f-000d3a74c7de",
+    "file_name": "animals/0102/1404.jpg",
+    "location": "757",
+    "split": "val",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "5ddbf804-92d5-11e9-b854-000d3a74c7de",
+    "file_name": "animals/0413/1167.jpg",
+    "location": "2938",
+    "split": "val",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "10f10cbc-92d5-11e9-82df-000d3a74c7de",
+    "file_name": "animals/0203/1167.jpg",
+    "location": "1257",
+    "split": "val",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "5815111f-92d5-11e9-b236-000d3a74c7de",
+    "file_name": "animals/0397/1262.jpg",
+    "location": "2819",
+    "split": "val",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "e8b9c06e-92d4-11e9-acd4-000d3a74c7de",
+    "file_name": "animals/0092/1227.jpg",
+    "location": "757",
+    "split": "val",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "e4d93c66-92d4-11e9-a266-000d3a74c7de",
+    "file_name": "animals/0081/1825.jpg",
+    "location": "760",
+    "split": "val",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "078259cc-92d5-11e9-ba20-000d3a74c7de",
+    "file_name": "animals/0177/1221.jpg",
+    "location": "862",
+    "split": "val",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "37f60689-92d5-11e9-b851-000d3a74c7de",
+    "file_name": "animals/0308/1928.jpg",
+    "location": "1614",
+    "split": "val",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "0582407c-92d5-11e9-a1e7-000d3a74c7de",
+    "file_name": "animals/0172/0377.jpg",
+    "location": "862",
+    "split": "val",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "fb59c942-92d4-11e9-9d10-000d3a74c7de",
+    "file_name": "animals/0144/0372.jpg",
+    "location": "843",
+    "split": "val",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "40f18aa2-92d5-11e9-9966-000d3a74c7de",
+    "file_name": "animals/0333/1805.jpg",
+    "location": "2642",
+    "split": "val",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "e5eb6fb5-92d4-11e9-a5dd-000d3a74c7de",
+    "file_name": "animals/0084/1735.jpg",
+    "location": "739",
+    "split": "val",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "509f2c13-92d5-11e9-9696-000d3a74c7de",
+    "file_name": "animals/0377/0350.jpg",
+    "location": "2768",
+    "split": "val",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "f4e177c2-92d4-11e9-b3c0-000d3a74c7de",
+    "file_name": "animals/0126/0478.jpg",
+    "location": "820",
+    "split": "val",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "164874dd-92d5-11e9-baba-000d3a74c7de",
+    "file_name": "animals/0218/0143.jpg",
+    "location": "1293",
+    "split": "val",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "f7c1db74-92d4-11e9-953b-000d3a74c7de",
+    "file_name": "animals/0134/0521.jpg",
+    "location": "828",
+    "split": "val",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "09fc1306-92d5-11e9-ada4-000d3a74c7de",
+    "file_name": "animals/0184/1014.jpg",
+    "location": "1061",
+    "split": "val",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "3185646c-92d5-11e9-9a89-000d3a74c7de",
+    "file_name": "animals/0291/0594.jpg",
+    "location": "1470",
+    "split": "val",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "f7d58ce7-92d4-11e9-9157-000d3a74c7de",
+    "file_name": "animals/0134/0941.jpg",
+    "location": "828",
+    "split": "val",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "d446142c-92d4-11e9-bf05-000d3a74c7de",
+    "file_name": "animals/0036/0775.jpg",
+    "location": "533",
+    "split": "val",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "e29c3021-92d4-11e9-8928-000d3a74c7de",
+    "file_name": "animals/0075/1463.jpg",
+    "location": "758",
+    "split": "val",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "e6edeb9b-92d4-11e9-b6c4-000d3a74c7de",
+    "file_name": "animals/0087/1259.jpg",
+    "location": "758",
+    "split": "val",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "ece7b2dc-92d4-11e9-a34e-000d3a74c7de",
+    "file_name": "animals/0104/0364.jpg",
+    "location": "769",
+    "split": "val",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "0afc8b8b-92d5-11e9-b13c-000d3a74c7de",
+    "file_name": "animals/0187/0612.jpg",
+    "location": "1133",
+    "split": "val",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "fa653616-92d4-11e9-a966-000d3a74c7de",
+    "file_name": "animals/0141/1137.jpg",
+    "location": "838",
+    "split": "val",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "499efcdd-92d5-11e9-a4ab-000d3a74c7de",
+    "file_name": "animals/0357/1384.jpg",
+    "location": "2685",
+    "split": "val",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "1103f8aa-92d5-11e9-8667-000d3a74c7de",
+    "file_name": "animals/0203/1560.jpg",
+    "location": "1257",
+    "split": "val",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "fa7f26a2-92d4-11e9-8b20-000d3a74c7de",
+    "file_name": "animals/0141/1701.jpg",
+    "location": "838",
+    "split": "val",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "75efc3de-92d5-11e9-a0bb-000d3a74c7de",
+    "file_name": "animals/0477/1117.jpg",
+    "location": "3765",
+    "split": "val",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "12053c0a-92d5-11e9-a771-000d3a74c7de",
+    "file_name": "animals/0206/1067.jpg",
+    "location": "1285",
+    "split": "val",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "3ba2e416-92d5-11e9-b9d1-000d3a74c7de",
+    "file_name": "animals/0319/0250.jpg",
+    "location": "1654",
+    "split": "val",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "111166de-92d5-11e9-916c-000d3a74c7de",
+    "file_name": "animals/0203/1856.jpg",
+    "location": "1257",
+    "split": "val",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "e3ec5b58-92d4-11e9-a4d1-000d3a74c7de",
+    "file_name": "animals/0079/0686.jpg",
+    "location": "752",
+    "split": "val",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "d3a19762-92d4-11e9-811e-000d3a74c7de",
+    "file_name": "animals/0034/1302.jpg",
+    "location": "504",
+    "split": "val",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "dde799a6-92d4-11e9-80fc-000d3a74c7de",
+    "file_name": "animals/0062/1507.jpg",
+    "location": "681",
+    "split": "val",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "d26b129c-92d4-11e9-adad-000d3a74c7de",
+    "file_name": "animals/0031/0618.jpg",
+    "location": "441",
+    "split": "val",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "1b7385fc-92d5-11e9-a01f-000d3a74c7de",
+    "file_name": "animals/0232/0509.jpg",
+    "location": "1328",
+    "split": "val",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "469a311d-92d5-11e9-a496-000d3a74c7de",
+    "file_name": "animals/0349/0777.jpg",
+    "location": "1311",
+    "split": "val",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "3ef14c1c-92d5-11e9-81d3-000d3a74c7de",
+    "file_name": "animals/0328/0671.jpg",
+    "location": "2130",
+    "split": "test",
+    "group": "empty"
+  },
+  {
+    "image_id": "08e93cde-92d5-11e9-9771-000d3a74c7de",
+    "file_name": "animals/0181/1037.jpg",
+    "location": "868",
+    "split": "test",
+    "group": "empty"
+  },
+  {
+    "image_id": "33930d0a-92d5-11e9-a3be-000d3a74c7de",
+    "file_name": "animals/0296/1848.jpg",
+    "location": "1493",
+    "split": "test",
+    "group": "empty"
+  },
+  {
+    "image_id": "34e877ea-92d5-11e9-8c3b-000d3a74c7de",
+    "file_name": "animals/0300/1148.jpg",
+    "location": "1406",
+    "split": "test",
+    "group": "empty"
+  },
+  {
+    "image_id": "07577956-92d5-11e9-8a64-000d3a74c7de",
+    "file_name": "animals/0177/0283.jpg",
+    "location": "869",
+    "split": "test",
+    "group": "empty"
+  },
+  {
+    "image_id": "7483fd0f-92d5-11e9-afd2-000d3a74c7de",
+    "file_name": "animals/0473/1361.jpg",
+    "location": "3437",
+    "split": "test",
+    "group": "empty"
+  },
+  {
+    "image_id": "03efe0ba-92d5-11e9-bfce-000d3a74c7de",
+    "file_name": "animals/0167/1830.jpg",
+    "location": "637",
+    "split": "test",
+    "group": "empty"
+  },
+  {
+    "image_id": "d1649f45-92d4-11e9-ad9a-000d3a74c7de",
+    "file_name": "animals/0028/0995.jpg",
+    "location": "339",
+    "split": "test",
+    "group": "empty"
+  },
+  {
+    "image_id": "82a200a3-92d5-11e9-8fbe-000d3a74c7de",
+    "file_name": "animals/0512/0137.jpg",
+    "location": "3911",
+    "split": "test",
+    "group": "empty"
+  },
+  {
+    "image_id": "83ac1f0c-92d5-11e9-a05f-000d3a74c7de",
+    "file_name": "animals/0514/1865.jpg",
+    "location": "3911",
+    "split": "test",
+    "group": "empty"
+  },
+  {
+    "image_id": "fabb6ca6-92d4-11e9-b13a-000d3a74c7de",
+    "file_name": "animals/0142/0975.jpg",
+    "location": "840",
+    "split": "test",
+    "group": "empty"
+  },
+  {
+    "image_id": "d36ec8a8-92d4-11e9-9e56-000d3a74c7de",
+    "file_name": "animals/0034/0188.jpg",
+    "location": "498",
+    "split": "test",
+    "group": "empty"
+  },
+  {
+    "image_id": "87a94a5f-92d5-11e9-ac37-000d3a74c7de",
+    "file_name": "animals/0525/1776.jpg",
+    "location": "4140",
+    "split": "test",
+    "group": "empty"
+  },
+  {
+    "image_id": "6e974653-92d5-11e9-891a-000d3a74c7de",
+    "file_name": "animals/0457/1064.jpg",
+    "location": "3105",
+    "split": "test",
+    "group": "empty"
+  },
+  {
+    "image_id": "085cb431-92d5-11e9-a97e-000d3a74c7de",
+    "file_name": "animals/0180/0008.jpg",
+    "location": "867",
+    "split": "test",
+    "group": "empty"
+  },
+  {
+    "image_id": "777095dd-92d5-11e9-8630-000d3a74c7de",
+    "file_name": "animals/0481/1360.jpg",
+    "location": "3900",
+    "split": "test",
+    "group": "empty"
+  },
+  {
+    "image_id": "74b128ee-92d5-11e9-add2-000d3a74c7de",
+    "file_name": "animals/0474/0322.jpg",
+    "location": "3427",
+    "split": "test",
+    "group": "empty"
+  },
+  {
+    "image_id": "ed98d7db-92d4-11e9-8dab-000d3a74c7de",
+    "file_name": "animals/0106/0187.jpg",
+    "location": "775",
+    "split": "test",
+    "group": "empty"
+  },
+  {
+    "image_id": "66a399a0-92d5-11e9-924e-000d3a74c7de",
+    "file_name": "animals/0437/1811.jpg",
+    "location": "3037",
+    "split": "test",
+    "group": "empty"
+  },
+  {
+    "image_id": "c7f5ed1a-92d4-11e9-9f96-000d3a74c7de",
+    "file_name": "animals/0002/1381.jpg",
+    "location": "278",
+    "split": "test",
+    "group": "empty"
+  },
+  {
+    "image_id": "fe5d54d2-92d4-11e9-a600-000d3a74c7de",
+    "file_name": "animals/0152/1231.jpg",
+    "location": "854",
+    "split": "test",
+    "group": "empty"
+  },
+  {
+    "image_id": "c8113eb8-92d4-11e9-92c6-000d3a74c7de",
+    "file_name": "animals/0002/1994.jpg",
+    "location": "280",
+    "split": "test",
+    "group": "empty"
+  },
+  {
+    "image_id": "3e4728ee-92d5-11e9-9e43-000d3a74c7de",
+    "file_name": "animals/0326/0966.jpg",
+    "location": "1886",
+    "split": "test",
+    "group": "empty"
+  },
+  {
+    "image_id": "fabb458c-92d4-11e9-a829-000d3a74c7de",
+    "file_name": "animals/0142/0973.jpg",
+    "location": "840",
+    "split": "test",
+    "group": "empty"
+  },
+  {
+    "image_id": "08dcb950-92d5-11e9-bab5-000d3a74c7de",
+    "file_name": "animals/0181/0768.jpg",
+    "location": "869",
+    "split": "test",
+    "group": "empty"
+  },
+  {
+    "image_id": "711bf5a7-92d5-11e9-b114-000d3a74c7de",
+    "file_name": "animals/0464/0789.jpg",
+    "location": "3150",
+    "split": "test",
+    "group": "empty"
+  },
+  {
+    "image_id": "006707e8-92d5-11e9-ae0e-000d3a74c7de",
+    "file_name": "animals/0158/0453.jpg",
+    "location": "869",
+    "split": "test",
+    "group": "empty"
+  },
+  {
+    "image_id": "732841ce-92d5-11e9-a46a-000d3a74c7de",
+    "file_name": "animals/0469/1875.jpg",
+    "location": "3436",
+    "split": "test",
+    "group": "empty"
+  },
+  {
+    "image_id": "d457eee9-92d4-11e9-8dc1-000d3a74c7de",
+    "file_name": "animals/0036/1175.jpg",
+    "location": "534",
+    "split": "test",
+    "group": "empty"
+  },
+  {
+    "image_id": "7818e3d1-92d5-11e9-9bfc-000d3a74c7de",
+    "file_name": "animals/0483/0903.jpg",
+    "location": "3902",
+    "split": "test",
+    "group": "empty"
+  },
+  {
+    "image_id": "018c32a6-92d5-11e9-8744-000d3a74c7de",
+    "file_name": "animals/0161/0748.jpg",
+    "location": "637",
+    "split": "test",
+    "group": "empty"
+  },
+  {
+    "image_id": "780e5c72-92d5-11e9-8881-000d3a74c7de",
+    "file_name": "animals/0483/0667.jpg",
+    "location": "3902",
+    "split": "test",
+    "group": "empty"
+  },
+  {
+    "image_id": "facea621-92d4-11e9-92c2-000d3a74c7de",
+    "file_name": "animals/0142/1394.jpg",
+    "location": "840",
+    "split": "test",
+    "group": "empty"
+  },
+  {
+    "image_id": "87a9982a-92d5-11e9-8f0a-000d3a74c7de",
+    "file_name": "animals/0525/1782.jpg",
+    "location": "4140",
+    "split": "test",
+    "group": "empty"
+  },
+  {
+    "image_id": "647ff658-92d5-11e9-9834-000d3a74c7de",
+    "file_name": "animals/0431/1883.jpg",
+    "location": "3017",
+    "split": "test",
+    "group": "empty"
+  },
+  {
+    "image_id": "f3b41b26-92d4-11e9-a3ba-000d3a74c7de",
+    "file_name": "animals/0123/0004.jpg",
+    "location": "816",
+    "split": "test",
+    "group": "empty"
+  },
+  {
+    "image_id": "042b3bee-92d5-11e9-b04d-000d3a74c7de",
+    "file_name": "animals/0168/1108.jpg",
+    "location": "648",
+    "split": "test",
+    "group": "empty"
+  },
+  {
+    "image_id": "08f60dba-92d5-11e9-80d9-000d3a74c7de",
+    "file_name": "animals/0181/1328.jpg",
+    "location": "868",
+    "split": "test",
+    "group": "empty"
+  },
+  {
+    "image_id": "07f36ae4-92d5-11e9-8b2f-000d3a74c7de",
+    "file_name": "animals/0178/1698.jpg",
+    "location": "867",
+    "split": "test",
+    "group": "empty"
+  },
+  {
+    "image_id": "3ef0133c-92d5-11e9-9658-000d3a74c7de",
+    "file_name": "animals/0328/0644.jpg",
+    "location": "2130",
+    "split": "test",
+    "group": "empty"
+  },
+  {
+    "image_id": "5e9b51ca-92d5-11e9-b294-000d3a74c7de",
+    "file_name": "animals/0415/1219.jpg",
+    "location": "2959",
+    "split": "test",
+    "group": "empty"
+  },
+  {
+    "image_id": "d3750a28-92d4-11e9-972c-000d3a74c7de",
+    "file_name": "animals/0034/0332.jpg",
+    "location": "499",
+    "split": "test",
+    "group": "empty"
+  },
+  {
+    "image_id": "35cc6f4c-92d5-11e9-86c6-000d3a74c7de",
+    "file_name": "animals/0303/0009.jpg",
+    "location": "1469",
+    "split": "test",
+    "group": "empty"
+  },
+  {
+    "image_id": "fd3c9e40-92d4-11e9-a095-000d3a74c7de",
+    "file_name": "animals/0149/0906.jpg",
+    "location": "849",
+    "split": "test",
+    "group": "empty"
+  },
+  {
+    "image_id": "3bd7d6e8-92d5-11e9-b476-000d3a74c7de",
+    "file_name": "animals/0319/1412.jpg",
+    "location": "1663",
+    "split": "test",
+    "group": "empty"
+  },
+  {
+    "image_id": "01217dca-92d5-11e9-943a-000d3a74c7de",
+    "file_name": "animals/0160/0526.jpg",
+    "location": "869",
+    "split": "test",
+    "group": "empty"
+  },
+  {
+    "image_id": "d3741fc0-92d4-11e9-bc77-000d3a74c7de",
+    "file_name": "animals/0034/0311.jpg",
+    "location": "499",
+    "split": "test",
+    "group": "empty"
+  },
+  {
+    "image_id": "72703c64-92d5-11e9-96c2-000d3a74c7de",
+    "file_name": "animals/0468/0077.jpg",
+    "location": "3351",
+    "split": "test",
+    "group": "empty"
+  },
+  {
+    "image_id": "6cdb8d04-92d5-11e9-9f1b-000d3a74c7de",
+    "file_name": "animals/0452/1605.jpg",
+    "location": "3081",
+    "split": "test",
+    "group": "empty"
+  },
+  {
+    "image_id": "66a34b84-92d5-11e9-9723-000d3a74c7de",
+    "file_name": "animals/0437/1805.jpg",
+    "location": "3037",
+    "split": "test",
+    "group": "empty"
+  },
+  {
+    "image_id": "f4c2a4f0-92d4-11e9-88ed-000d3a74c7de",
+    "file_name": "animals/0125/1793.jpg",
+    "location": "819",
+    "split": "test",
+    "group": "empty"
+  },
+  {
+    "image_id": "03f00801-92d5-11e9-84b7-000d3a74c7de",
+    "file_name": "animals/0167/1831.jpg",
+    "location": "637",
+    "split": "test",
+    "group": "empty"
+  },
+  {
+    "image_id": "fe5c91ec-92d4-11e9-a3f3-000d3a74c7de",
+    "file_name": "animals/0152/1216.jpg",
+    "location": "854",
+    "split": "test",
+    "group": "empty"
+  },
+  {
+    "image_id": "6254ab3c-92d5-11e9-a18c-000d3a74c7de",
+    "file_name": "animals/0425/1886.jpg",
+    "location": "3007",
+    "split": "test",
+    "group": "empty"
+  },
+  {
+    "image_id": "4034c835-92d5-11e9-8aa7-000d3a74c7de",
+    "file_name": "animals/0331/1697.jpg",
+    "location": "2626",
+    "split": "test",
+    "group": "empty"
+  },
+  {
+    "image_id": "edb00b5e-92d4-11e9-8e5e-000d3a74c7de",
+    "file_name": "animals/0106/0703.jpg",
+    "location": "775",
+    "split": "test",
+    "group": "empty"
+  },
+  {
+    "image_id": "3fcd7ad9-92d5-11e9-925d-000d3a74c7de",
+    "file_name": "animals/0330/1421.jpg",
+    "location": "2567",
+    "split": "test",
+    "group": "empty"
+  },
+  {
+    "image_id": "000511d8-92d5-11e9-8bac-000d3a74c7de",
+    "file_name": "animals/0157/0335.jpg",
+    "location": "637",
+    "split": "test",
+    "group": "empty"
+  },
+  {
+    "image_id": "87a94a61-92d5-11e9-bae7-000d3a74c7de",
+    "file_name": "animals/0525/1777.jpg",
+    "location": "4140",
+    "split": "test",
+    "group": "empty"
+  },
+  {
+    "image_id": "08aea489-92d5-11e9-b62b-000d3a74c7de",
+    "file_name": "animals/0180/1794.jpg",
+    "location": "637",
+    "split": "test",
+    "group": "empty"
+  },
+  {
+    "image_id": "36a01431-92d5-11e9-8979-000d3a74c7de",
+    "file_name": "animals/0305/0520.jpg",
+    "location": "1572",
+    "split": "test",
+    "group": "multi"
+  },
+  {
+    "image_id": "14c8a19f-92d5-11e9-bd0a-000d3a74c7de",
+    "file_name": "animals/0214/0025.jpg",
+    "location": "1291",
+    "split": "test",
+    "group": "multi"
+  },
+  {
+    "image_id": "edac14b6-92d4-11e9-b93e-000d3a74c7de",
+    "file_name": "animals/0106/0614.jpg",
+    "location": "775",
+    "split": "test",
+    "group": "multi"
+  },
+  {
+    "image_id": "c7147b0a-92d4-11e9-ad6c-000d3a74c7de",
+    "file_name": "animals/0000/0477.jpg",
+    "location": "22",
+    "split": "test",
+    "group": "multi"
+  },
+  {
+    "image_id": "d0ae6e7c-92d4-11e9-ac27-000d3a74c7de",
+    "file_name": "animals/0026/1072.jpg",
+    "location": "328",
+    "split": "test",
+    "group": "multi"
+  },
+  {
+    "image_id": "f481cb60-92d4-11e9-adc8-000d3a74c7de",
+    "file_name": "animals/0125/0408.jpg",
+    "location": "819",
+    "split": "test",
+    "group": "multi"
+  },
+  {
+    "image_id": "1916f81c-92d5-11e9-9a8e-000d3a74c7de",
+    "file_name": "animals/0225/1538.jpg",
+    "location": "1305",
+    "split": "test",
+    "group": "multi"
+  },
+  {
+    "image_id": "de1ab61a-92d4-11e9-8aa5-000d3a74c7de",
+    "file_name": "animals/0063/0581.jpg",
+    "location": "657",
+    "split": "test",
+    "group": "multi"
+  },
+  {
+    "image_id": "f4ad211e-92d4-11e9-bf6f-000d3a74c7de",
+    "file_name": "animals/0125/1325.jpg",
+    "location": "819",
+    "split": "test",
+    "group": "multi"
+  },
+  {
+    "image_id": "058e0051-92d5-11e9-a1f0-000d3a74c7de",
+    "file_name": "animals/0172/0631.jpg",
+    "location": "637",
+    "split": "test",
+    "group": "multi"
+  },
+  {
+    "image_id": "00feb3cf-92d5-11e9-8ed7-000d3a74c7de",
+    "file_name": "animals/0159/1776.jpg",
+    "location": "648",
+    "split": "test",
+    "group": "multi"
+  },
+  {
+    "image_id": "d0af7ffa-92d4-11e9-9a00-000d3a74c7de",
+    "file_name": "animals/0026/1096.jpg",
+    "location": "328",
+    "split": "test",
+    "group": "multi"
+  },
+  {
+    "image_id": "c72da524-92d4-11e9-8deb-000d3a74c7de",
+    "file_name": "animals/0000/1006.jpg",
+    "location": "19",
+    "split": "test",
+    "group": "multi"
+  },
+  {
+    "image_id": "f3aacc50-92d4-11e9-bea4-000d3a74c7de",
+    "file_name": "animals/0122/1808.jpg",
+    "location": "816",
+    "split": "test",
+    "group": "multi"
+  },
+  {
+    "image_id": "27f41979-92d5-11e9-8954-000d3a74c7de",
+    "file_name": "animals/0265/0359.jpg",
+    "location": "1395",
+    "split": "test",
+    "group": "multi"
+  },
+  {
+    "image_id": "357e27ee-92d5-11e9-844e-000d3a74c7de",
+    "file_name": "animals/0302/0297.jpg",
+    "location": "1430",
+    "split": "test",
+    "group": "multi"
+  },
+  {
+    "image_id": "f4c62796-92d4-11e9-813d-000d3a74c7de",
+    "file_name": "animals/0125/1876.jpg",
+    "location": "819",
+    "split": "test",
+    "group": "multi"
+  },
+  {
+    "image_id": "41e5d5ad-92d5-11e9-a234-000d3a74c7de",
+    "file_name": "animals/0336/1025.jpg",
+    "location": "1241",
+    "split": "test",
+    "group": "multi"
+  },
+  {
+    "image_id": "3447a4c0-92d5-11e9-8d98-000d3a74c7de",
+    "file_name": "animals/0298/1692.jpg",
+    "location": "1496",
+    "split": "test",
+    "group": "multi"
+  },
+  {
+    "image_id": "1d46be0b-92d5-11e9-bb24-000d3a74c7de",
+    "file_name": "animals/0236/0049.jpg",
+    "location": "1355",
+    "split": "test",
+    "group": "multi"
+  },
+  {
+    "image_id": "c7236c6c-92d4-11e9-9927-000d3a74c7de",
+    "file_name": "animals/0000/0793.jpg",
+    "location": "32",
+    "split": "test",
+    "group": "multi"
+  },
+  {
+    "image_id": "5c4e7a2a-92d5-11e9-98d9-000d3a74c7de",
+    "file_name": "animals/0409/0578.jpg",
+    "location": "2894",
+    "split": "test",
+    "group": "multi"
+  },
+  {
+    "image_id": "d371aecc-92d4-11e9-8da7-000d3a74c7de",
+    "file_name": "animals/0034/0254.jpg",
+    "location": "498",
+    "split": "test",
+    "group": "multi"
+  },
+  {
+    "image_id": "16d460f4-92d5-11e9-98b3-000d3a74c7de",
+    "file_name": "animals/0219/1075.jpg",
+    "location": "1296",
+    "split": "test",
+    "group": "multi"
+  },
+  {
+    "image_id": "f4ba1974-92d4-11e9-8d58-000d3a74c7de",
+    "file_name": "animals/0125/1621.jpg",
+    "location": "819",
+    "split": "test",
+    "group": "multi"
+  },
+  {
+    "image_id": "f4782e75-92d4-11e9-9130-000d3a74c7de",
+    "file_name": "animals/0125/0210.jpg",
+    "location": "819",
+    "split": "test",
+    "group": "multi"
+  },
+  {
+    "image_id": "0cb49b78-92d5-11e9-8ccc-000d3a74c7de",
+    "file_name": "animals/0192/0060.jpg",
+    "location": "1197",
+    "split": "test",
+    "group": "multi"
+  },
+  {
+    "image_id": "03f251e0-92d5-11e9-8b3d-000d3a74c7de",
+    "file_name": "animals/0167/1885.jpg",
+    "location": "637",
+    "split": "test",
+    "group": "multi"
+  },
+  {
+    "image_id": "d44fff7e-92d4-11e9-92d5-000d3a74c7de",
+    "file_name": "animals/0036/1007.jpg",
+    "location": "534",
+    "split": "test",
+    "group": "multi"
+  },
+  {
+    "image_id": "064eb849-92d5-11e9-bbdf-000d3a74c7de",
+    "file_name": "animals/0174/0785.jpg",
+    "location": "869",
+    "split": "test",
+    "group": "multi"
+  },
+  {
+    "image_id": "de1670b8-92d4-11e9-94f2-000d3a74c7de",
+    "file_name": "animals/0063/0494.jpg",
+    "location": "657",
+    "split": "test",
+    "group": "multi"
+  },
+  {
+    "image_id": "f4843c62-92d4-11e9-95b4-000d3a74c7de",
+    "file_name": "animals/0125/0462.jpg",
+    "location": "819",
+    "split": "test",
+    "group": "multi"
+  },
+  {
+    "image_id": "27c51a76-92d5-11e9-938f-000d3a74c7de",
+    "file_name": "animals/0264/1337.jpg",
+    "location": "1390",
+    "split": "test",
+    "group": "multi"
+  },
+  {
+    "image_id": "00f760be-92d5-11e9-a3a6-000d3a74c7de",
+    "file_name": "animals/0159/1612.jpg",
+    "location": "648",
+    "split": "test",
+    "group": "multi"
+  },
+  {
+    "image_id": "32ccd71a-92d5-11e9-94b0-000d3a74c7de",
+    "file_name": "animals/0294/1705.jpg",
+    "location": "1493",
+    "split": "test",
+    "group": "multi"
+  },
+  {
+    "image_id": "08ae2f6c-92d5-11e9-9678-000d3a74c7de",
+    "file_name": "animals/0180/1786.jpg",
+    "location": "637",
+    "split": "test",
+    "group": "multi"
+  },
+  {
+    "image_id": "00f712d5-92d5-11e9-9cf8-000d3a74c7de",
+    "file_name": "animals/0159/1603.jpg",
+    "location": "648",
+    "split": "test",
+    "group": "multi"
+  },
+  {
+    "image_id": "0560d5b8-92d5-11e9-978f-000d3a74c7de",
+    "file_name": "animals/0171/1646.jpg",
+    "location": "637",
+    "split": "test",
+    "group": "multi"
+  },
+  {
+    "image_id": "1d497d3a-92d5-11e9-a2b9-000d3a74c7de",
+    "file_name": "animals/0236/0111.jpg",
+    "location": "1355",
+    "split": "test",
+    "group": "multi"
+  },
+  {
+    "image_id": "f4863835-92d4-11e9-b6a9-000d3a74c7de",
+    "file_name": "animals/0125/0509.jpg",
+    "location": "819",
+    "split": "test",
+    "group": "multi"
+  },
+  {
+    "image_id": "59a24050-92d5-11e9-9837-000d3a74c7de",
+    "file_name": "animals/0401/1848.jpg",
+    "location": "2848",
+    "split": "test",
+    "group": "multi"
+  },
+  {
+    "image_id": "7588c339-92d5-11e9-b363-000d3a74c7de",
+    "file_name": "animals/0476/0904.jpg",
+    "location": "3443",
+    "split": "test",
+    "group": "multi"
+  },
+  {
+    "image_id": "de476d0b-92d4-11e9-bf1f-000d3a74c7de",
+    "file_name": "animals/0063/1564.jpg",
+    "location": "657",
+    "split": "test",
+    "group": "multi"
+  },
+  {
+    "image_id": "055e8c10-92d5-11e9-82b7-000d3a74c7de",
+    "file_name": "animals/0171/1605.jpg",
+    "location": "637",
+    "split": "test",
+    "group": "multi"
+  },
+  {
+    "image_id": "5d43135c-92d5-11e9-b7f2-000d3a74c7de",
+    "file_name": "animals/0411/1834.jpg",
+    "location": "2935",
+    "split": "test",
+    "group": "multi"
+  },
+  {
+    "image_id": "5ef186f8-92d5-11e9-9ab6-000d3a74c7de",
+    "file_name": "animals/0416/1088.jpg",
+    "location": "2963",
+    "split": "test",
+    "group": "multi"
+  },
+  {
+    "image_id": "de19a4c1-92d4-11e9-89db-000d3a74c7de",
+    "file_name": "animals/0063/0567.jpg",
+    "location": "657",
+    "split": "test",
+    "group": "multi"
+  },
+  {
+    "image_id": "41b59dbb-92d5-11e9-b732-000d3a74c7de",
+    "file_name": "animals/0335/1993.jpg",
+    "location": "1231",
+    "split": "test",
+    "group": "multi"
+  },
+  {
+    "image_id": "087b866c-92d5-11e9-b5de-000d3a74c7de",
+    "file_name": "animals/0180/0688.jpg",
+    "location": "637",
+    "split": "test",
+    "group": "multi"
+  },
+  {
+    "image_id": "f4cd0529-92d4-11e9-8bda-000d3a74c7de",
+    "file_name": "animals/0126/0019.jpg",
+    "location": "819",
+    "split": "test",
+    "group": "multi"
+  },
+  {
+    "image_id": "065288f0-92d5-11e9-ab34-000d3a74c7de",
+    "file_name": "animals/0174/0871.jpg",
+    "location": "869",
+    "split": "test",
+    "group": "multi"
+  },
+  {
+    "image_id": "4924115a-92d5-11e9-86b8-000d3a74c7de",
+    "file_name": "animals/0356/0731.jpg",
+    "location": "1320",
+    "split": "test",
+    "group": "multi"
+  },
+  {
+    "image_id": "5efb4b23-92d5-11e9-994f-000d3a74c7de",
+    "file_name": "animals/0416/1307.jpg",
+    "location": "2963",
+    "split": "test",
+    "group": "multi"
+  },
+  {
+    "image_id": "db345ee8-92d4-11e9-9d10-000d3a74c7de",
+    "file_name": "animals/0055/0599.jpg",
+    "location": "657",
+    "split": "test",
+    "group": "multi"
+  },
+  {
+    "image_id": "36ada964-92d5-11e9-886d-000d3a74c7de",
+    "file_name": "animals/0305/0813.jpg",
+    "location": "1572",
+    "split": "test",
+    "group": "multi"
+  },
+  {
+    "image_id": "32854535-92d5-11e9-974c-000d3a74c7de",
+    "file_name": "animals/0294/0121.jpg",
+    "location": "1493",
+    "split": "test",
+    "group": "multi"
+  },
+  {
+    "image_id": "03f1b5c2-92d5-11e9-9fb1-000d3a74c7de",
+    "file_name": "animals/0167/1871.jpg",
+    "location": "637",
+    "split": "test",
+    "group": "multi"
+  },
+  {
+    "image_id": "36d0722c-92d5-11e9-80ff-000d3a74c7de",
+    "file_name": "animals/0305/1569.jpg",
+    "location": "1577",
+    "split": "test",
+    "group": "multi"
+  },
+  {
+    "image_id": "dbcc5a8b-92d4-11e9-8fff-000d3a74c7de",
+    "file_name": "animals/0056/1881.jpg",
+    "location": "657",
+    "split": "test",
+    "group": "multi"
+  },
+  {
+    "image_id": "16c74046-92d5-11e9-91b9-000d3a74c7de",
+    "file_name": "animals/0219/0798.jpg",
+    "location": "1296",
+    "split": "test",
+    "group": "multi"
+  },
+  {
+    "image_id": "c82e1402-92d4-11e9-ae80-000d3a74c7de",
+    "file_name": "animals/0003/0593.jpg",
+    "location": "282",
+    "split": "test",
+    "group": "multi"
+  },
+  {
+    "image_id": "ccacfe68-92d4-11e9-8a0e-000d3a74c7de",
+    "file_name": "animals/0015/1040.jpg",
+    "location": "307",
+    "split": "test",
+    "group": "multi"
+  },
+  {
+    "image_id": "00f82411-92d5-11e9-94ab-000d3a74c7de",
+    "file_name": "animals/0159/1629.jpg",
+    "location": "648",
+    "split": "test",
+    "group": "multi"
+  },
+  {
+    "image_id": "f4ba4084-92d4-11e9-9790-000d3a74c7de",
+    "file_name": "animals/0125/1627.jpg",
+    "location": "819",
+    "split": "test",
+    "group": "multi"
+  },
+  {
+    "image_id": "0e35bd82-92d5-11e9-b758-000d3a74c7de",
+    "file_name": "animals/0196/0341.jpg",
+    "location": "1231",
+    "split": "test",
+    "group": "multi"
+  },
+  {
+    "image_id": "36bec069-92d5-11e9-af2b-000d3a74c7de",
+    "file_name": "animals/0305/1186.jpg",
+    "location": "1575",
+    "split": "test",
+    "group": "multi"
+  },
+  {
+    "image_id": "dbcd1e0a-92d4-11e9-93c6-000d3a74c7de",
+    "file_name": "animals/0056/1889.jpg",
+    "location": "657",
+    "split": "test",
+    "group": "multi"
+  },
+  {
+    "image_id": "cc832fb4-92d4-11e9-b46d-000d3a74c7de",
+    "file_name": "animals/0015/0158.jpg",
+    "location": "306",
+    "split": "test",
+    "group": "multi"
+  },
+  {
+    "image_id": "de138a4c-92d4-11e9-8a0d-000d3a74c7de",
+    "file_name": "animals/0063/0429.jpg",
+    "location": "657",
+    "split": "test",
+    "group": "multi"
+  },
+  {
+    "image_id": "04f17247-92d5-11e9-add8-000d3a74c7de",
+    "file_name": "animals/0170/1262.jpg",
+    "location": "867",
+    "split": "test",
+    "group": "multi"
+  },
+  {
+    "image_id": "5d411790-92d5-11e9-bfac-000d3a74c7de",
+    "file_name": "animals/0411/1791.jpg",
+    "location": "2935",
+    "split": "test",
+    "group": "multi"
+  },
+  {
+    "image_id": "14aeb124-92d5-11e9-9d1e-000d3a74c7de",
+    "file_name": "animals/0213/1440.jpg",
+    "location": "1291",
+    "split": "test",
+    "group": "multi"
+  },
+  {
+    "image_id": "1c3d644d-92d5-11e9-a807-000d3a74c7de",
+    "file_name": "animals/0234/0178.jpg",
+    "location": "1338",
+    "split": "test",
+    "group": "multi"
+  },
+  {
+    "image_id": "5ef7a174-92d5-11e9-a7a6-000d3a74c7de",
+    "file_name": "animals/0416/1226.jpg",
+    "location": "2963",
+    "split": "test",
+    "group": "multi"
+  },
+  {
+    "image_id": "064eb847-92d5-11e9-b4b8-000d3a74c7de",
+    "file_name": "animals/0174/0784.jpg",
+    "location": "869",
+    "split": "test",
+    "group": "multi"
+  },
+  {
+    "image_id": "16d63401-92d5-11e9-9fe0-000d3a74c7de",
+    "file_name": "animals/0219/1116.jpg",
+    "location": "1296",
+    "split": "test",
+    "group": "multi"
+  },
+  {
+    "image_id": "cc946dd4-92d4-11e9-8d9f-000d3a74c7de",
+    "file_name": "animals/0015/0515.jpg",
+    "location": "306",
+    "split": "test",
+    "group": "multi"
+  },
+  {
+    "image_id": "27bfc36d-92d5-11e9-9930-000d3a74c7de",
+    "file_name": "animals/0264/1214.jpg",
+    "location": "1390",
+    "split": "test",
+    "group": "multi"
+  },
+  {
+    "image_id": "de43ea9c-92d4-11e9-b1f0-000d3a74c7de",
+    "file_name": "animals/0063/1483.jpg",
+    "location": "657",
+    "split": "test",
+    "group": "multi"
+  },
+  {
+    "image_id": "3f3384e5-92d5-11e9-bf15-000d3a74c7de",
+    "file_name": "animals/0329/0073.jpg",
+    "location": "2258",
+    "split": "test",
+    "group": "multi"
+  },
+  {
+    "image_id": "cc832fba-92d4-11e9-b293-000d3a74c7de",
+    "file_name": "animals/0015/0161.jpg",
+    "location": "306",
+    "split": "test",
+    "group": "multi"
+  },
+  {
+    "image_id": "d42c4abc-92d4-11e9-b0d4-000d3a74c7de",
+    "file_name": "animals/0036/0206.jpg",
+    "location": "534",
+    "split": "test",
+    "group": "multi"
+  },
+  {
+    "image_id": "fd43a330-92d4-11e9-89da-000d3a74c7de",
+    "file_name": "animals/0149/1065.jpg",
+    "location": "849",
+    "split": "test",
+    "group": "multi"
+  },
+  {
+    "image_id": "36d5a226-92d5-11e9-8226-000d3a74c7de",
+    "file_name": "animals/0305/1665.jpg",
+    "location": "1577",
+    "split": "test",
+    "group": "multi"
+  },
+  {
+    "image_id": "36d2bc10-92d5-11e9-b649-000d3a74c7de",
+    "file_name": "animals/0305/1625.jpg",
+    "location": "1577",
+    "split": "test",
+    "group": "multi"
+  },
+  {
+    "image_id": "00f760bc-92d5-11e9-a44b-000d3a74c7de",
+    "file_name": "animals/0159/1611.jpg",
+    "location": "648",
+    "split": "test",
+    "group": "multi"
+  },
+  {
+    "image_id": "5ea6274e-92d5-11e9-9e77-000d3a74c7de",
+    "file_name": "animals/0415/1454.jpg",
+    "location": "2959",
+    "split": "test",
+    "group": "multi"
+  },
+  {
+    "image_id": "3d895784-92d5-11e9-9b49-000d3a74c7de",
+    "file_name": "animals/0324/0790.jpg",
+    "location": "1693",
+    "split": "test",
+    "group": "multi"
+  },
+  {
+    "image_id": "0cb47460-92d5-11e9-b360-000d3a74c7de",
+    "file_name": "animals/0192/0058.jpg",
+    "location": "1197",
+    "split": "test",
+    "group": "multi"
+  },
+  {
+    "image_id": "3f992479-92d5-11e9-99c0-000d3a74c7de",
+    "file_name": "animals/0330/0292.jpg",
+    "location": "2435",
+    "split": "test",
+    "group": "multi"
+  },
+  {
+    "image_id": "416c5fd5-92d5-11e9-b9d8-000d3a74c7de",
+    "file_name": "animals/0335/0436.jpg",
+    "location": "1291",
+    "split": "test",
+    "group": "multi"
+  },
+  {
+    "image_id": "748732d4-92d5-11e9-bee7-000d3a74c7de",
+    "file_name": "animals/0473/1420.jpg",
+    "location": "3427",
+    "split": "test",
+    "group": "multi"
+  },
+  {
+    "image_id": "625a502a-92d5-11e9-92bd-000d3a74c7de",
+    "file_name": "animals/0426/0018.jpg",
+    "location": "3007",
+    "split": "test",
+    "group": "multi"
+  },
+  {
+    "image_id": "f4843c66-92d4-11e9-a50d-000d3a74c7de",
+    "file_name": "animals/0125/0464.jpg",
+    "location": "819",
+    "split": "test",
+    "group": "multi"
+  },
+  {
+    "image_id": "fd45ed52-92d4-11e9-a1fc-000d3a74c7de",
+    "file_name": "animals/0149/1107.jpg",
+    "location": "849",
+    "split": "test",
+    "group": "multi"
+  },
+  {
+    "image_id": "36d8af46-92d5-11e9-b258-000d3a74c7de",
+    "file_name": "animals/0305/1733.jpg",
+    "location": "1577",
+    "split": "test",
+    "group": "multi"
+  },
+  {
+    "image_id": "37675a89-92d5-11e9-b80f-000d3a74c7de",
+    "file_name": "animals/0307/0820.jpg",
+    "location": "1593",
+    "split": "test",
+    "group": "multi"
+  },
+  {
+    "image_id": "cc832fb6-92d4-11e9-b54d-000d3a74c7de",
+    "file_name": "animals/0015/0159.jpg",
+    "location": "306",
+    "split": "test",
+    "group": "multi"
+  },
+  {
+    "image_id": "5ef0c382-92d5-11e9-8291-000d3a74c7de",
+    "file_name": "animals/0416/1072.jpg",
+    "location": "2963",
+    "split": "test",
+    "group": "multi"
+  },
+  {
+    "image_id": "27c51a74-92d5-11e9-be02-000d3a74c7de",
+    "file_name": "animals/0264/1336.jpg",
+    "location": "1390",
+    "split": "test",
+    "group": "multi"
+  },
+  {
+    "image_id": "625d36d6-92d5-11e9-af3c-000d3a74c7de",
+    "file_name": "animals/0426/0081.jpg",
+    "location": "3007",
+    "split": "test",
+    "group": "multi"
+  },
+  {
+    "image_id": "36c2b75f-92d5-11e9-b807-000d3a74c7de",
+    "file_name": "animals/0305/1275.jpg",
+    "location": "1575",
+    "split": "test",
+    "group": "multi"
+  },
+  {
+    "image_id": "c73daaae-92d4-11e9-9c90-000d3a74c7de",
+    "file_name": "animals/0000/1355.jpg",
+    "location": "52",
+    "split": "test",
+    "group": "multi"
+  },
+  {
+    "image_id": "db4b1b32-92d4-11e9-be62-000d3a74c7de",
+    "file_name": "animals/0055/1089.jpg",
+    "location": "657",
+    "split": "test",
+    "group": "multi"
+  },
+  {
+    "image_id": "064f2d5e-92d5-11e9-a89d-000d3a74c7de",
+    "file_name": "animals/0174/0795.jpg",
+    "location": "869",
+    "split": "test",
+    "group": "multi"
+  },
+  {
+    "image_id": "36c2dd64-92d5-11e9-97a8-000d3a74c7de",
+    "file_name": "animals/0305/1276.jpg",
+    "location": "1575",
+    "split": "test",
+    "group": "multi"
+  },
+  {
+    "image_id": "36d2955d-92d5-11e9-99c3-000d3a74c7de",
+    "file_name": "animals/0305/1621.jpg",
+    "location": "1577",
+    "split": "test",
+    "group": "multi"
+  },
+  {
+    "image_id": "5ea42b7e-92d5-11e9-8723-000d3a74c7de",
+    "file_name": "animals/0415/1409.jpg",
+    "location": "2959",
+    "split": "test",
+    "group": "multi"
+  },
+  {
+    "image_id": "38b0a372-92d5-11e9-a7c5-000d3a74c7de",
+    "file_name": "animals/0310/1963.jpg",
+    "location": "1639",
+    "split": "test",
+    "group": "multi"
+  },
+  {
+    "image_id": "f4a24bbb-92d4-11e9-8f34-000d3a74c7de",
+    "file_name": "animals/0125/1097.jpg",
+    "location": "819",
+    "split": "test",
+    "group": "multi"
+  },
+  {
+    "image_id": "de1d2764-92d4-11e9-a8a9-000d3a74c7de",
+    "file_name": "animals/0063/0630.jpg",
+    "location": "657",
+    "split": "test",
+    "group": "multi"
+  },
+  {
+    "image_id": "5ef55744-92d5-11e9-8974-000d3a74c7de",
+    "file_name": "animals/0416/1175.jpg",
+    "location": "2963",
+    "split": "test",
+    "group": "multi"
+  },
+  {
+    "image_id": "299f490b-92d5-11e9-977a-000d3a74c7de",
+    "file_name": "animals/0269/1463.jpg",
+    "location": "1415",
+    "split": "test",
+    "group": "multi"
+  },
+  {
+    "image_id": "f4a076f4-92d4-11e9-9880-000d3a74c7de",
+    "file_name": "animals/0125/1056.jpg",
+    "location": "819",
+    "split": "test",
+    "group": "multi"
+  },
+  {
+    "image_id": "088b8c38-92d5-11e9-bbbe-000d3a74c7de",
+    "file_name": "animals/0180/1038.jpg",
+    "location": "868",
+    "split": "test",
+    "group": "multi"
+  },
+  {
+    "image_id": "299f701c-92d5-11e9-9ca1-000d3a74c7de",
+    "file_name": "animals/0269/1466.jpg",
+    "location": "1415",
+    "split": "test",
+    "group": "multi"
+  },
+  {
+    "image_id": "5d429e31-92d5-11e9-b721-000d3a74c7de",
+    "file_name": "animals/0411/1825.jpg",
+    "location": "2935",
+    "split": "test",
+    "group": "multi"
+  },
+  {
+    "image_id": "c70a1ab6-92d4-11e9-a80e-000d3a74c7de",
+    "file_name": "animals/0000/0252.jpg",
+    "location": "13",
+    "split": "test",
+    "group": "multi"
+  },
+  {
+    "image_id": "3b8b1620-92d5-11e9-bbf8-000d3a74c7de",
+    "file_name": "animals/0318/1730.jpg",
+    "location": "1651",
+    "split": "test",
+    "group": "multi"
+  },
+  {
+    "image_id": "03f1b5c0-92d5-11e9-a28b-000d3a74c7de",
+    "file_name": "animals/0167/1870.jpg",
+    "location": "637",
+    "split": "test",
+    "group": "multi"
+  },
+  {
+    "image_id": "37a43d3a-92d5-11e9-a40c-000d3a74c7de",
+    "file_name": "animals/0308/0109.jpg",
+    "location": "1602",
+    "split": "test",
+    "group": "multi"
+  },
+  {
+    "image_id": "d3d5518c-92d4-11e9-865c-000d3a74c7de",
+    "file_name": "animals/0035/0425.jpg",
+    "location": "510",
+    "split": "test",
+    "group": "multi"
+  },
+  {
+    "image_id": "f4a5ce26-92d4-11e9-b76d-000d3a74c7de",
+    "file_name": "animals/0125/1173.jpg",
+    "location": "819",
+    "split": "test",
+    "group": "multi"
+  },
+  {
+    "image_id": "cc96b798-92d4-11e9-a203-000d3a74c7de",
+    "file_name": "animals/0015/0566.jpg",
+    "location": "306",
+    "split": "test",
+    "group": "multi"
+  },
+  {
+    "image_id": "32db0754-92d5-11e9-b710-000d3a74c7de",
+    "file_name": "animals/0295/0000.jpg",
+    "location": "1493",
+    "split": "test",
+    "group": "multi"
+  },
+  {
+    "image_id": "de474632-92d4-11e9-beb0-000d3a74c7de",
+    "file_name": "animals/0063/1562.jpg",
+    "location": "657",
+    "split": "test",
+    "group": "multi"
+  },
+  {
+    "image_id": "1c3d162e-92d5-11e9-81ed-000d3a74c7de",
+    "file_name": "animals/0234/0174.jpg",
+    "location": "1338",
+    "split": "test",
+    "group": "multi"
+  },
+  {
+    "image_id": "058c047d-92d5-11e9-bb39-000d3a74c7de",
+    "file_name": "animals/0172/0589.jpg",
+    "location": "637",
+    "split": "test",
+    "group": "multi"
+  },
+  {
+    "image_id": "3676e05e-92d5-11e9-89de-000d3a74c7de",
+    "file_name": "animals/0304/1612.jpg",
+    "location": "1493",
+    "split": "test",
+    "group": "multi"
+  },
+  {
+    "image_id": "f4aa620a-92d4-11e9-959e-000d3a74c7de",
+    "file_name": "animals/0125/1278.jpg",
+    "location": "819",
+    "split": "test",
+    "group": "multi"
+  },
+  {
+    "image_id": "38b2785a-92d5-11e9-8544-000d3a74c7de",
+    "file_name": "animals/0311/0006.jpg",
+    "location": "1639",
+    "split": "test",
+    "group": "multi"
+  },
+  {
+    "image_id": "d1651734-92d4-11e9-adba-000d3a74c7de",
+    "file_name": "animals/0028/1003.jpg",
+    "location": "339",
+    "split": "test",
+    "group": "multi"
+  },
+  {
+    "image_id": "058c52c2-92d5-11e9-af2f-000d3a74c7de",
+    "file_name": "animals/0172/0595.jpg",
+    "location": "637",
+    "split": "test",
+    "group": "multi"
+  },
+  {
+    "image_id": "5e1fb7b6-92d5-11e9-b358-000d3a74c7de",
+    "file_name": "animals/0414/0602.jpg",
+    "location": "2950",
+    "split": "test",
+    "group": "multi"
+  },
+  {
+    "image_id": "de136358-92d4-11e9-882c-000d3a74c7de",
+    "file_name": "animals/0063/0425.jpg",
+    "location": "657",
+    "split": "test",
+    "group": "multi"
+  },
+  {
+    "image_id": "edae3765-92d4-11e9-9715-000d3a74c7de",
+    "file_name": "animals/0106/0662.jpg",
+    "location": "775",
+    "split": "test",
+    "group": "multi"
+  },
+  {
+    "image_id": "fb0ac656-92d4-11e9-a017-000d3a74c7de",
+    "file_name": "animals/0143/0689.jpg",
+    "location": "842",
+    "split": "test",
+    "group": "multi"
+  },
+  {
+    "image_id": "00fdf0b6-92d5-11e9-843f-000d3a74c7de",
+    "file_name": "animals/0159/1758.jpg",
+    "location": "648",
+    "split": "test",
+    "group": "multi"
+  },
+  {
+    "image_id": "5efcaa99-92d5-11e9-a519-000d3a74c7de",
+    "file_name": "animals/0416/1326.jpg",
+    "location": "2963",
+    "split": "test",
+    "group": "multi"
+  },
+  {
+    "image_id": "09ae422e-92d5-11e9-866b-000d3a74c7de",
+    "file_name": "animals/0183/1348.jpg",
+    "location": "882",
+    "split": "test",
+    "group": "multi"
+  },
+  {
+    "image_id": "348e4b42-92d5-11e9-a0b2-000d3a74c7de",
+    "file_name": "animals/0299/1215.jpg",
+    "location": "1519",
+    "split": "test",
+    "group": "multi"
+  },
+  {
+    "image_id": "3f99c0d6-92d5-11e9-9614-000d3a74c7de",
+    "file_name": "animals/0330/0306.jpg",
+    "location": "2435",
+    "split": "test",
+    "group": "multi"
+  },
+  {
+    "image_id": "087bd4af-92d5-11e9-bb34-000d3a74c7de",
+    "file_name": "animals/0180/0694.jpg",
+    "location": "637",
+    "split": "test",
+    "group": "multi"
+  },
+  {
+    "image_id": "de162392-92d4-11e9-aabe-000d3a74c7de",
+    "file_name": "animals/0063/0487.jpg",
+    "location": "657",
+    "split": "test",
+    "group": "multi"
+  },
+  {
+    "image_id": "cc953141-92d4-11e9-883b-000d3a74c7de",
+    "file_name": "animals/0015/0532.jpg",
+    "location": "306",
+    "split": "test",
+    "group": "multi"
+  },
+  {
+    "image_id": "d3d773e2-92d4-11e9-a00c-000d3a74c7de",
+    "file_name": "animals/0035/0459.jpg",
+    "location": "510",
+    "split": "test",
+    "group": "multi"
+  },
+  {
+    "image_id": "3498d276-92d5-11e9-8bb6-000d3a74c7de",
+    "file_name": "animals/0299/1434.jpg",
+    "location": "1525",
+    "split": "test",
+    "group": "multi"
+  },
+  {
+    "image_id": "16cc4992-92d5-11e9-8c3f-000d3a74c7de",
+    "file_name": "animals/0219/0898.jpg",
+    "location": "1296",
+    "split": "test",
+    "group": "multi"
+  },
+  {
+    "image_id": "cc907612-92d4-11e9-91df-000d3a74c7de",
+    "file_name": "animals/0015/0441.jpg",
+    "location": "306",
+    "split": "test",
+    "group": "multi"
+  },
+  {
+    "image_id": "5ea9a846-92d5-11e9-b2f8-000d3a74c7de",
+    "file_name": "animals/0415/1523.jpg",
+    "location": "2959",
+    "split": "test",
+    "group": "multi"
+  },
+  {
+    "image_id": "fb22dafe-92d4-11e9-b73c-000d3a74c7de",
+    "file_name": "animals/0143/1214.jpg",
+    "location": "842",
+    "split": "test",
+    "group": "small"
+  },
+  {
+    "image_id": "062d4d8c-92d5-11e9-b2f1-000d3a74c7de",
+    "file_name": "animals/0174/0080.jpg",
+    "location": "640",
+    "split": "test",
+    "group": "small"
+  },
+  {
+    "image_id": "75119710-92d5-11e9-adb6-000d3a74c7de",
+    "file_name": "animals/0475/0405.jpg",
+    "location": "3427",
+    "split": "test",
+    "group": "small"
+  },
+  {
+    "image_id": "02752766-92d5-11e9-a581-000d3a74c7de",
+    "file_name": "animals/0163/1775.jpg",
+    "location": "868",
+    "split": "test",
+    "group": "small"
+  },
+  {
+    "image_id": "5ef09c76-92d5-11e9-97bf-000d3a74c7de",
+    "file_name": "animals/0416/1067.jpg",
+    "location": "2963",
+    "split": "test",
+    "group": "small"
+  },
+  {
+    "image_id": "06dca41f-92d5-11e9-b8a8-000d3a74c7de",
+    "file_name": "animals/0175/1676.jpg",
+    "location": "867",
+    "split": "test",
+    "group": "small"
+  },
+  {
+    "image_id": "c7095778-92d4-11e9-88bd-000d3a74c7de",
+    "file_name": "animals/0000/0237.jpg",
+    "location": "13",
+    "split": "test",
+    "group": "small"
+  },
+  {
+    "image_id": "73ad022c-92d5-11e9-8fbd-000d3a74c7de",
+    "file_name": "animals/0471/0733.jpg",
+    "location": "3427",
+    "split": "test",
+    "group": "small"
+  },
+  {
+    "image_id": "071d570c-92d5-11e9-b44e-000d3a74c7de",
+    "file_name": "animals/0176/0994.jpg",
+    "location": "868",
+    "split": "test",
+    "group": "small"
+  },
+  {
+    "image_id": "fb1212a0-92d4-11e9-b656-000d3a74c7de",
+    "file_name": "animals/0143/0850.jpg",
+    "location": "842",
+    "split": "test",
+    "group": "small"
+  },
+  {
+    "image_id": "733c660c-92d5-11e9-92c3-000d3a74c7de",
+    "file_name": "animals/0470/0312.jpg",
+    "location": "3427",
+    "split": "test",
+    "group": "small"
+  },
+  {
+    "image_id": "d62bc408-92d4-11e9-bf12-000d3a74c7de",
+    "file_name": "animals/0041/1179.jpg",
+    "location": "697",
+    "split": "test",
+    "group": "small"
+  },
+  {
+    "image_id": "3f872319-92d5-11e9-b0f3-000d3a74c7de",
+    "file_name": "animals/0329/1894.jpg",
+    "location": "2414",
+    "split": "test",
+    "group": "small"
+  },
+  {
+    "image_id": "72b9a177-92d5-11e9-9e40-000d3a74c7de",
+    "file_name": "animals/0468/1613.jpg",
+    "location": "3427",
+    "split": "test",
+    "group": "small"
+  },
+  {
+    "image_id": "c77b67b4-92d4-11e9-8b3e-000d3a74c7de",
+    "file_name": "animals/0001/0707.jpg",
+    "location": "106",
+    "split": "test",
+    "group": "small"
+  },
+  {
+    "image_id": "065c4d0c-92d5-11e9-a48f-000d3a74c7de",
+    "file_name": "animals/0174/1071.jpg",
+    "location": "637",
+    "split": "test",
+    "group": "small"
+  },
+  {
+    "image_id": "016bdbed-92d5-11e9-973f-000d3a74c7de",
+    "file_name": "animals/0161/0118.jpg",
+    "location": "640",
+    "split": "test",
+    "group": "small"
+  },
+  {
+    "image_id": "ed93f8da-92d4-11e9-8acf-000d3a74c7de",
+    "file_name": "animals/0106/0078.jpg",
+    "location": "775",
+    "split": "test",
+    "group": "small"
+  },
+  {
+    "image_id": "03d0e78a-92d5-11e9-b7d1-000d3a74c7de",
+    "file_name": "animals/0167/1183.jpg",
+    "location": "868",
+    "split": "test",
+    "group": "small"
+  },
+  {
+    "image_id": "071e40d3-92d5-11e9-9161-000d3a74c7de",
+    "file_name": "animals/0176/1015.jpg",
+    "location": "868",
+    "split": "test",
+    "group": "small"
+  },
+  {
+    "image_id": "41c2480d-92d5-11e9-88e5-000d3a74c7de",
+    "file_name": "animals/0336/0257.jpg",
+    "location": "1231",
+    "split": "test",
+    "group": "small"
+  },
+  {
+    "image_id": "071d2f14-92d5-11e9-81c4-000d3a74c7de",
+    "file_name": "animals/0176/0991.jpg",
+    "location": "868",
+    "split": "test",
+    "group": "small"
+  },
+  {
+    "image_id": "72f76dcf-92d5-11e9-b1a3-000d3a74c7de",
+    "file_name": "animals/0469/0866.jpg",
+    "location": "3427",
+    "split": "test",
+    "group": "small"
+  },
+  {
+    "image_id": "d239a3c8-92d4-11e9-b5d1-000d3a74c7de",
+    "file_name": "animals/0030/1530.jpg",
+    "location": "372",
+    "split": "test",
+    "group": "small"
+  },
+  {
+    "image_id": "734566be-92d5-11e9-a019-000d3a74c7de",
+    "file_name": "animals/0470/0498.jpg",
+    "location": "3436",
+    "split": "test",
+    "group": "small"
+  },
+  {
+    "image_id": "08dc9244-92d5-11e9-9954-000d3a74c7de",
+    "file_name": "animals/0181/0765.jpg",
+    "location": "869",
+    "split": "test",
+    "group": "small"
+  },
+  {
+    "image_id": "734651b6-92d5-11e9-b207-000d3a74c7de",
+    "file_name": "animals/0470/0515.jpg",
+    "location": "3429",
+    "split": "test",
+    "group": "small"
+  },
+  {
+    "image_id": "365ca1f0-92d5-11e9-b3ba-000d3a74c7de",
+    "file_name": "animals/0304/1053.jpg",
+    "location": "1493",
+    "split": "test",
+    "group": "small"
+  },
+  {
+    "image_id": "027638f4-92d5-11e9-a34f-000d3a74c7de",
+    "file_name": "animals/0163/1799.jpg",
+    "location": "868",
+    "split": "test",
+    "group": "small"
+  },
+  {
+    "image_id": "09397f38-92d5-11e9-a0ef-000d3a74c7de",
+    "file_name": "animals/0182/0780.jpg",
+    "location": "868",
+    "split": "test",
+    "group": "small"
+  },
+  {
+    "image_id": "83b2d60a-92d5-11e9-a4c3-000d3a74c7de",
+    "file_name": "animals/0515/0019.jpg",
+    "location": "3911",
+    "split": "test",
+    "group": "small"
+  },
+  {
+    "image_id": "09370e31-92d5-11e9-a0ab-000d3a74c7de",
+    "file_name": "animals/0182/0723.jpg",
+    "location": "868",
+    "split": "test",
+    "group": "small"
+  },
+  {
+    "image_id": "fad7a936-92d4-11e9-b944-000d3a74c7de",
+    "file_name": "animals/0142/1603.jpg",
+    "location": "841",
+    "split": "test",
+    "group": "small"
+  },
+  {
+    "image_id": "ed946b1e-92d4-11e9-8992-000d3a74c7de",
+    "file_name": "animals/0106/0087.jpg",
+    "location": "775",
+    "split": "test",
+    "group": "small"
+  },
+  {
+    "image_id": "ed95074f-92d4-11e9-8939-000d3a74c7de",
+    "file_name": "animals/0106/0101.jpg",
+    "location": "775",
+    "split": "test",
+    "group": "small"
+  },
+  {
+    "image_id": "facb71f2-92d4-11e9-aca4-000d3a74c7de",
+    "file_name": "animals/0142/1319.jpg",
+    "location": "840",
+    "split": "test",
+    "group": "small"
+  },
+  {
+    "image_id": "3e769dbc-92d5-11e9-bbff-000d3a74c7de",
+    "file_name": "animals/0326/1998.jpg",
+    "location": "1949",
+    "split": "test",
+    "group": "small"
+  },
+  {
+    "image_id": "741dc2d5-92d5-11e9-95ac-000d3a74c7de",
+    "file_name": "animals/0472/1145.jpg",
+    "location": "3427",
+    "split": "test",
+    "group": "small"
+  },
+  {
+    "image_id": "09373546-92d5-11e9-aba1-000d3a74c7de",
+    "file_name": "animals/0182/0725.jpg",
+    "location": "868",
+    "split": "test",
+    "group": "small"
+  },
+  {
+    "image_id": "625dd317-92d5-11e9-9cc0-000d3a74c7de",
+    "file_name": "animals/0426/0095.jpg",
+    "location": "3007",
+    "split": "test",
+    "group": "small"
+  },
+  {
+    "image_id": "7434310a-92d5-11e9-bf3e-000d3a74c7de",
+    "file_name": "animals/0472/1643.jpg",
+    "location": "3427",
+    "split": "test",
+    "group": "small"
+  },
+  {
+    "image_id": "00baf4da-92d5-11e9-8240-000d3a74c7de",
+    "file_name": "animals/0159/0283.jpg",
+    "location": "640",
+    "split": "test",
+    "group": "small"
+  },
+  {
+    "image_id": "0316708c-92d5-11e9-ac81-000d3a74c7de",
+    "file_name": "animals/0165/1183.jpg",
+    "location": "867",
+    "split": "test",
+    "group": "small"
+  },
+  {
+    "image_id": "d601a6e6-92d4-11e9-96ac-000d3a74c7de",
+    "file_name": "animals/0041/0284.jpg",
+    "location": "657",
+    "split": "test",
+    "group": "small"
+  },
+  {
+    "image_id": "0a03db30-92d5-11e9-bea1-000d3a74c7de",
+    "file_name": "animals/0184/1180.jpg",
+    "location": "1075",
+    "split": "test",
+    "group": "small"
+  },
+  {
+    "image_id": "fae785f2-92d4-11e9-9756-000d3a74c7de",
+    "file_name": "animals/0142/1945.jpg",
+    "location": "841",
+    "split": "test",
+    "group": "small"
+  },
+  {
+    "image_id": "01e4ce5a-92d5-11e9-9bd8-000d3a74c7de",
+    "file_name": "animals/0162/0630.jpg",
+    "location": "640",
+    "split": "test",
+    "group": "small"
+  },
+  {
+    "image_id": "fd418022-92d4-11e9-90e7-000d3a74c7de",
+    "file_name": "animals/0149/1017.jpg",
+    "location": "849",
+    "split": "test",
+    "group": "small"
+  },
+  {
+    "image_id": "3e6dc463-92d5-11e9-bf8b-000d3a74c7de",
+    "file_name": "animals/0326/1799.jpg",
+    "location": "1938",
+    "split": "test",
+    "group": "small"
+  },
+  {
+    "image_id": "08f3eaed-92d5-11e9-9ea8-000d3a74c7de",
+    "file_name": "animals/0181/1283.jpg",
+    "location": "868",
+    "split": "test",
+    "group": "small"
+  },
+  {
+    "image_id": "e5403bda-92d4-11e9-93e4-000d3a74c7de",
+    "file_name": "animals/0083/0012.jpg",
+    "location": "737",
+    "split": "test",
+    "group": "small"
+  },
+  {
+    "image_id": "738aad18-92d5-11e9-b9e8-000d3a74c7de",
+    "file_name": "animals/0470/1971.jpg",
+    "location": "3429",
+    "split": "test",
+    "group": "small"
+  },
+  {
+    "image_id": "4d541f9f-92d5-11e9-8ca0-000d3a74c7de",
+    "file_name": "animals/0368/0028.jpg",
+    "location": "2709",
+    "split": "test",
+    "group": "small"
+  },
+  {
+    "image_id": "c79fb6e8-92d4-11e9-933f-000d3a74c7de",
+    "file_name": "animals/0001/1500.jpg",
+    "location": "223",
+    "split": "test",
+    "group": "small"
+  },
+  {
+    "image_id": "73a0f437-92d5-11e9-b420-000d3a74c7de",
+    "file_name": "animals/0471/0453.jpg",
+    "location": "3427",
+    "split": "test",
+    "group": "small"
+  },
+  {
+    "image_id": "07ef2702-92d5-11e9-aaf4-000d3a74c7de",
+    "file_name": "animals/0178/1622.jpg",
+    "location": "868",
+    "split": "test",
+    "group": "small"
+  },
+  {
+    "image_id": "ed98b0dc-92d4-11e9-b8f0-000d3a74c7de",
+    "file_name": "animals/0106/0184.jpg",
+    "location": "775",
+    "split": "test",
+    "group": "small"
+  },
+  {
+    "image_id": "08dc9242-92d5-11e9-b6ba-000d3a74c7de",
+    "file_name": "animals/0181/0764.jpg",
+    "location": "869",
+    "split": "test",
+    "group": "small"
+  },
+  {
+    "image_id": "593d8b11-92d5-11e9-85bb-000d3a74c7de",
+    "file_name": "animals/0400/1684.jpg",
+    "location": "2848",
+    "split": "test",
+    "group": "small"
+  },
+  {
+    "image_id": "08e40cab-92d5-11e9-8487-000d3a74c7de",
+    "file_name": "animals/0181/0933.jpg",
+    "location": "868",
+    "split": "test",
+    "group": "small"
+  },
+  {
+    "image_id": "071d570e-92d5-11e9-bd06-000d3a74c7de",
+    "file_name": "animals/0176/0995.jpg",
+    "location": "868",
+    "split": "test",
+    "group": "small"
+  },
+  {
+    "image_id": "0c13c80e-92d5-11e9-a0e8-000d3a74c7de",
+    "file_name": "animals/0190/0665.jpg",
+    "location": "1164",
+    "split": "test",
+    "group": "small"
+  },
+  {
+    "image_id": "750d785e-92d5-11e9-80ad-000d3a74c7de",
+    "file_name": "animals/0475/0320.jpg",
+    "location": "3429",
+    "split": "test",
+    "group": "small"
+  },
+  {
+    "image_id": "db3bd8fc-92d4-11e9-bcad-000d3a74c7de",
+    "file_name": "animals/0055/0766.jpg",
+    "location": "697",
+    "split": "test",
+    "group": "small"
+  },
+  {
+    "image_id": "fabccbe4-92d4-11e9-a0aa-000d3a74c7de",
+    "file_name": "animals/0142/1006.jpg",
+    "location": "840",
+    "split": "test",
+    "group": "small"
+  },
+  {
+    "image_id": "e54014ca-92d4-11e9-9dea-000d3a74c7de",
+    "file_name": "animals/0083/0008.jpg",
+    "location": "737",
+    "split": "test",
+    "group": "small"
+  },
+  {
+    "image_id": "7327094c-92d5-11e9-a4ba-000d3a74c7de",
+    "file_name": "animals/0469/1847.jpg",
+    "location": "3427",
+    "split": "test",
+    "group": "small"
+  },
+  {
+    "image_id": "5d4201e8-92d5-11e9-ab64-000d3a74c7de",
+    "file_name": "animals/0411/1809.jpg",
+    "location": "2935",
+    "split": "test",
+    "group": "small"
+  },
+  {
+    "image_id": "00d8b576-92d5-11e9-8c8d-000d3a74c7de",
+    "file_name": "animals/0159/0941.jpg",
+    "location": "868",
+    "split": "test",
+    "group": "small"
+  },
+  {
+    "image_id": "f4785584-92d4-11e9-a8c9-000d3a74c7de",
+    "file_name": "animals/0125/0212.jpg",
+    "location": "819",
+    "split": "test",
+    "group": "small"
+  },
+  {
+    "image_id": "08930640-92d5-11e9-a572-000d3a74c7de",
+    "file_name": "animals/0180/1212.jpg",
+    "location": "868",
+    "split": "test",
+    "group": "small"
+  },
+  {
+    "image_id": "744b6104-92d5-11e9-86b4-000d3a74c7de",
+    "file_name": "animals/0473/0136.jpg",
+    "location": "3427",
+    "split": "test",
+    "group": "small"
+  },
+  {
+    "image_id": "08f5717e-92d5-11e9-aeca-000d3a74c7de",
+    "file_name": "animals/0181/1315.jpg",
+    "location": "868",
+    "split": "test",
+    "group": "small"
+  },
+  {
+    "image_id": "521e4f08-92d5-11e9-a50e-000d3a74c7de",
+    "file_name": "animals/0381/0684.jpg",
+    "location": "2807",
+    "split": "test",
+    "group": "small"
+  },
+  {
+    "image_id": "73ff1bce-92d5-11e9-81c6-000d3a74c7de",
+    "file_name": "animals/0472/0491.jpg",
+    "location": "3427",
+    "split": "test",
+    "group": "small"
+  },
+  {
+    "image_id": "088cebc8-92d5-11e9-abef-000d3a74c7de",
+    "file_name": "animals/0180/1070.jpg",
+    "location": "868",
+    "split": "test",
+    "group": "small"
+  },
+  {
+    "image_id": "27f021ce-92d5-11e9-bcc3-000d3a74c7de",
+    "file_name": "animals/0265/0272.jpg",
+    "location": "1395",
+    "split": "test",
+    "group": "small"
+  },
+  {
+    "image_id": "74766886-92d5-11e9-9e87-000d3a74c7de",
+    "file_name": "animals/0473/1062.jpg",
+    "location": "3437",
+    "split": "test",
+    "group": "small"
+  },
+  {
+    "image_id": "5c452b60-92d5-11e9-9de2-000d3a74c7de",
+    "file_name": "animals/0409/0368.jpg",
+    "location": "2893",
+    "split": "test",
+    "group": "small"
+  },
+  {
+    "image_id": "8315abf0-92d5-11e9-8da7-000d3a74c7de",
+    "file_name": "animals/0513/0632.jpg",
+    "location": "3911",
+    "split": "test",
+    "group": "small"
+  },
+  {
+    "image_id": "83f4e7ec-92d5-11e9-97df-000d3a74c7de",
+    "file_name": "animals/0515/1457.jpg",
+    "location": "3911",
+    "split": "test",
+    "group": "small"
+  },
+  {
+    "image_id": "08e40cad-92d5-11e9-af13-000d3a74c7de",
+    "file_name": "animals/0181/0934.jpg",
+    "location": "868",
+    "split": "test",
+    "group": "small"
+  },
+  {
+    "image_id": "09e779a8-92d5-11e9-9da5-000d3a74c7de",
+    "file_name": "animals/0184/0554.jpg",
+    "location": "1023",
+    "split": "test",
+    "group": "small"
+  },
+  {
+    "image_id": "41b8f952-92d5-11e9-a16e-000d3a74c7de",
+    "file_name": "animals/0336/0064.jpg",
+    "location": "1231",
+    "split": "test",
+    "group": "small"
+  },
+  {
+    "image_id": "79185926-92d5-11e9-b666-000d3a74c7de",
+    "file_name": "animals/0486/0384.jpg",
+    "location": "3902",
+    "split": "test",
+    "group": "small"
+  },
+  {
+    "image_id": "fd39defc-92d4-11e9-a468-000d3a74c7de",
+    "file_name": "animals/0149/0845.jpg",
+    "location": "849",
+    "split": "test",
+    "group": "small"
+  },
+  {
+    "image_id": "791c9ef2-92d5-11e9-a285-000d3a74c7de",
+    "file_name": "animals/0486/0477.jpg",
+    "location": "3902",
+    "split": "test",
+    "group": "small"
+  },
+  {
+    "image_id": "088cebc6-92d5-11e9-9cae-000d3a74c7de",
+    "file_name": "animals/0180/1069.jpg",
+    "location": "868",
+    "split": "test",
+    "group": "small"
+  },
+  {
+    "image_id": "73a11b48-92d5-11e9-a759-000d3a74c7de",
+    "file_name": "animals/0471/0457.jpg",
+    "location": "3437",
+    "split": "test",
+    "group": "small"
+  },
+  {
+    "image_id": "fae82567-92d4-11e9-9e7e-000d3a74c7de",
+    "file_name": "animals/0142/1956.jpg",
+    "location": "841",
+    "split": "test",
+    "group": "small"
+  },
+  {
+    "image_id": "d4437c09-92d4-11e9-9e44-000d3a74c7de",
+    "file_name": "animals/0036/0728.jpg",
+    "location": "551",
+    "split": "test",
+    "group": "small"
+  },
+  {
+    "image_id": "c782e07d-92d4-11e9-ae86-000d3a74c7de",
+    "file_name": "animals/0001/0880.jpg",
+    "location": "152",
+    "split": "test",
+    "group": "small"
+  },
+  {
+    "image_id": "737a0b4e-92d5-11e9-b780-000d3a74c7de",
+    "file_name": "animals/0470/1604.jpg",
+    "location": "3427",
+    "split": "test",
+    "group": "small"
+  },
+  {
+    "image_id": "fb21a224-92d4-11e9-bbdf-000d3a74c7de",
+    "file_name": "animals/0143/1189.jpg",
+    "location": "842",
+    "split": "test",
+    "group": "small"
+  },
+  {
+    "image_id": "0894db18-92d5-11e9-b138-000d3a74c7de",
+    "file_name": "animals/0180/1253.jpg",
+    "location": "868",
+    "split": "test",
+    "group": "small"
+  },
+  {
+    "image_id": "72dedcbc-92d5-11e9-ab79-000d3a74c7de",
+    "file_name": "animals/0469/0365.jpg",
+    "location": "3427",
+    "split": "test",
+    "group": "small"
+  },
+  {
+    "image_id": "73273060-92d5-11e9-bdd2-000d3a74c7de",
+    "file_name": "animals/0469/1850.jpg",
+    "location": "3427",
+    "split": "test",
+    "group": "small"
+  },
+  {
+    "image_id": "08e0ff15-92d5-11e9-86de-000d3a74c7de",
+    "file_name": "animals/0181/0867.jpg",
+    "location": "868",
+    "split": "test",
+    "group": "small"
+  },
+  {
+    "image_id": "83c942c3-92d5-11e9-9d09-000d3a74c7de",
+    "file_name": "animals/0515/0499.jpg",
+    "location": "3911",
+    "split": "test",
+    "group": "small"
+  },
+  {
+    "image_id": "0199a17a-92d5-11e9-81e6-000d3a74c7de",
+    "file_name": "animals/0161/1044.jpg",
+    "location": "868",
+    "split": "test",
+    "group": "small"
+  },
+  {
+    "image_id": "72fcc4fc-92d5-11e9-b3af-000d3a74c7de",
+    "file_name": "animals/0469/0986.jpg",
+    "location": "3427",
+    "split": "test",
+    "group": "small"
+  },
+  {
+    "image_id": "4b68c00e-92d5-11e9-a2bb-000d3a74c7de",
+    "file_name": "animals/0362/1395.jpg",
+    "location": "2626",
+    "split": "test",
+    "group": "small"
+  },
+  {
+    "image_id": "0031c6cd-92d5-11e9-80fc-000d3a74c7de",
+    "file_name": "animals/0157/1303.jpg",
+    "location": "868",
+    "split": "test",
+    "group": "small"
+  },
+  {
+    "image_id": "08868304-92d5-11e9-83b0-000d3a74c7de",
+    "file_name": "animals/0180/0934.jpg",
+    "location": "868",
+    "split": "test",
+    "group": "small"
+  },
+  {
+    "image_id": "00675616-92d5-11e9-b27d-000d3a74c7de",
+    "file_name": "animals/0158/0458.jpg",
+    "location": "868",
+    "split": "test",
+    "group": "small"
+  },
+  {
+    "image_id": "ddd0b4bb-92d4-11e9-8402-000d3a74c7de",
+    "file_name": "animals/0062/1014.jpg",
+    "location": "657",
+    "split": "test",
+    "group": "small"
+  },
+  {
+    "image_id": "fb24d67a-92d4-11e9-bf79-000d3a74c7de",
+    "file_name": "animals/0143/1262.jpg",
+    "location": "842",
+    "split": "test",
+    "group": "small"
+  },
+  {
+    "image_id": "41b5c4fe-92d5-11e9-a21f-000d3a74c7de",
+    "file_name": "animals/0335/1994.jpg",
+    "location": "1231",
+    "split": "test",
+    "group": "small"
+  },
+  {
+    "image_id": "73f04cc7-92d5-11e9-87bf-000d3a74c7de",
+    "file_name": "animals/0472/0170.jpg",
+    "location": "3427",
+    "split": "test",
+    "group": "small"
+  },
+  {
+    "image_id": "62d0b890-92d5-11e9-af1b-000d3a74c7de",
+    "file_name": "animals/0427/0590.jpg",
+    "location": "3012",
+    "split": "test",
+    "group": "small"
+  },
+  {
+    "image_id": "050bd848-92d5-11e9-99b0-000d3a74c7de",
+    "file_name": "animals/0170/1782.jpg",
+    "location": "640",
+    "split": "test",
+    "group": "small"
+  },
+  {
+    "image_id": "744aec05-92d5-11e9-9147-000d3a74c7de",
+    "file_name": "animals/0473/0126.jpg",
+    "location": "3427",
+    "split": "test",
+    "group": "small"
+  },
+  {
+    "image_id": "7328b6fb-92d5-11e9-be81-000d3a74c7de",
+    "file_name": "animals/0469/1885.jpg",
+    "location": "3427",
+    "split": "test",
+    "group": "small"
+  },
+  {
+    "image_id": "08952956-92d5-11e9-9f3c-000d3a74c7de",
+    "file_name": "animals/0180/1259.jpg",
+    "location": "868",
+    "split": "test",
+    "group": "small"
+  },
+  {
+    "image_id": "73a16972-92d5-11e9-8139-000d3a74c7de",
+    "file_name": "animals/0471/0466.jpg",
+    "location": "3437",
+    "split": "test",
+    "group": "small"
+  },
+  {
+    "image_id": "758678e7-92d5-11e9-8992-000d3a74c7de",
+    "file_name": "animals/0476/0851.jpg",
+    "location": "3441",
+    "split": "test",
+    "group": "small"
+  },
+  {
+    "image_id": "fb21f028-92d4-11e9-bdcd-000d3a74c7de",
+    "file_name": "animals/0143/1193.jpg",
+    "location": "842",
+    "split": "test",
+    "group": "small"
+  },
+  {
+    "image_id": "00d8e176-92d5-11e9-89fb-000d3a74c7de",
+    "file_name": "animals/0159/0945.jpg",
+    "location": "868",
+    "split": "test",
+    "group": "small"
+  },
+  {
+    "image_id": "7226b050-92d5-11e9-b4dd-000d3a74c7de",
+    "file_name": "animals/0467/0483.jpg",
+    "location": "3263",
+    "split": "test",
+    "group": "small"
+  },
+  {
+    "image_id": "4b68c010-92d5-11e9-a9c0-000d3a74c7de",
+    "file_name": "animals/0362/1396.jpg",
+    "location": "2626",
+    "split": "test",
+    "group": "small"
+  },
+  {
+    "image_id": "72e0d88c-92d5-11e9-97a0-000d3a74c7de",
+    "file_name": "animals/0469/0409.jpg",
+    "location": "3427",
+    "split": "test",
+    "group": "small"
+  },
+  {
+    "image_id": "32cc13c3-92d5-11e9-ad95-000d3a74c7de",
+    "file_name": "animals/0294/1689.jpg",
+    "location": "1493",
+    "split": "test",
+    "group": "small"
+  },
+  {
+    "image_id": "76322262-92d5-11e9-8705-000d3a74c7de",
+    "file_name": "animals/0478/0549.jpg",
+    "location": "3779",
+    "split": "test",
+    "group": "small"
+  },
+  {
+    "image_id": "7540bd59-92d5-11e9-b6f1-000d3a74c7de",
+    "file_name": "animals/0475/1364.jpg",
+    "location": "3437",
+    "split": "test",
+    "group": "small"
+  },
+  {
+    "image_id": "736a05bc-92d5-11e9-90f3-000d3a74c7de",
+    "file_name": "animals/0470/1252.jpg",
+    "location": "3429",
+    "split": "test",
+    "group": "small"
+  },
+  {
+    "image_id": "0893063a-92d5-11e9-9aa8-000d3a74c7de",
+    "file_name": "animals/0180/1209.jpg",
+    "location": "868",
+    "split": "test",
+    "group": "small"
+  },
+  {
+    "image_id": "752a4f72-92d5-11e9-966f-000d3a74c7de",
+    "file_name": "animals/0475/0910.jpg",
+    "location": "3427",
+    "split": "test",
+    "group": "small"
+  },
+  {
+    "image_id": "4036eb25-92d5-11e9-850f-000d3a74c7de",
+    "file_name": "animals/0331/1747.jpg",
+    "location": "2626",
+    "split": "test",
+    "group": "small"
+  },
+  {
+    "image_id": "73fcd000-92d5-11e9-972f-000d3a74c7de",
+    "file_name": "animals/0472/0436.jpg",
+    "location": "3436",
+    "split": "test",
+    "group": "small"
+  },
+  {
+    "image_id": "08bb760d-92d5-11e9-a01e-000d3a74c7de",
+    "file_name": "animals/0181/0067.jpg",
+    "location": "640",
+    "split": "test",
+    "group": "small"
+  },
+  {
+    "image_id": "d44ccade-92d4-11e9-84ee-000d3a74c7de",
+    "file_name": "animals/0036/0933.jpg",
+    "location": "551",
+    "split": "test",
+    "group": "small"
+  },
+  {
+    "image_id": "fb210628-92d4-11e9-95f3-000d3a74c7de",
+    "file_name": "animals/0143/1174.jpg",
+    "location": "842",
+    "split": "test",
+    "group": "small"
+  },
+  {
+    "image_id": "013d4f44-92d5-11e9-ba27-000d3a74c7de",
+    "file_name": "animals/0160/1115.jpg",
+    "location": "637",
+    "split": "test",
+    "group": "small"
+  },
+  {
+    "image_id": "fe58e818-92d4-11e9-b65f-000d3a74c7de",
+    "file_name": "animals/0152/1145.jpg",
+    "location": "854",
+    "split": "test",
+    "group": "small"
+  },
+  {
+    "image_id": "03d15c46-92d5-11e9-848c-000d3a74c7de",
+    "file_name": "animals/0167/1195.jpg",
+    "location": "868",
+    "split": "test",
+    "group": "small"
+  },
+  {
+    "image_id": "7918f568-92d5-11e9-9770-000d3a74c7de",
+    "file_name": "animals/0486/0395.jpg",
+    "location": "3902",
+    "split": "test",
+    "group": "small"
+  },
+  {
+    "image_id": "8315abf2-92d5-11e9-9ff7-000d3a74c7de",
+    "file_name": "animals/0513/0633.jpg",
+    "location": "3911",
+    "split": "test",
+    "group": "small"
+  },
+  {
+    "image_id": "fd3a7b27-92d4-11e9-970b-000d3a74c7de",
+    "file_name": "animals/0149/0857.jpg",
+    "location": "849",
+    "split": "test",
+    "group": "small"
+  },
+  {
+    "image_id": "76ef3124-92d5-11e9-a8db-000d3a74c7de",
+    "file_name": "animals/0480/0597.jpg",
+    "location": "3872",
+    "split": "test",
+    "group": "small"
+  },
+  {
+    "image_id": "40327e46-92d5-11e9-8019-000d3a74c7de",
+    "file_name": "animals/0331/1644.jpg",
+    "location": "2626",
+    "split": "test",
+    "group": "small"
+  },
+  {
+    "image_id": "83cdd7ec-92d5-11e9-8af2-000d3a74c7de",
+    "file_name": "animals/0515/0604.jpg",
+    "location": "3911",
+    "split": "test",
+    "group": "small"
+  },
+  {
+    "image_id": "73ad9e68-92d5-11e9-9b1d-000d3a74c7de",
+    "file_name": "animals/0471/0745.jpg",
+    "location": "3427",
+    "split": "test",
+    "group": "small"
+  },
+  {
+    "image_id": "72418b48-92d5-11e9-b916-000d3a74c7de",
+    "file_name": "animals/0467/1049.jpg",
+    "location": "3287",
+    "split": "test",
+    "group": "small"
+  },
+  {
+    "image_id": "c7a228bc-92d4-11e9-bf83-000d3a74c7de",
+    "file_name": "animals/0001/1558.jpg",
+    "location": "231",
+    "split": "test",
+    "group": "small"
+  },
+  {
+    "image_id": "733c8d19-92d5-11e9-b6ff-000d3a74c7de",
+    "file_name": "animals/0470/0316.jpg",
+    "location": "3427",
+    "split": "test",
+    "group": "small"
+  },
+  {
+    "image_id": "72fc76de-92d5-11e9-a2df-000d3a74c7de",
+    "file_name": "animals/0469/0981.jpg",
+    "location": "3427",
+    "split": "test",
+    "group": "small"
+  },
+  {
+    "image_id": "414e77fa-92d5-11e9-a6f0-000d3a74c7de",
+    "file_name": "animals/0334/1773.jpg",
+    "location": "2647",
+    "split": "test",
+    "group": "small"
+  },
+  {
+    "image_id": "38acabbd-92d5-11e9-a1df-000d3a74c7de",
+    "file_name": "animals/0310/1873.jpg",
+    "location": "1639",
+    "split": "test",
+    "group": "small"
+  },
+  {
+    "image_id": "00fe3edc-92d5-11e9-a8a5-000d3a74c7de",
+    "file_name": "animals/0159/1764.jpg",
+    "location": "648",
+    "split": "test",
+    "group": "small"
+  },
+  {
+    "image_id": "facc5c69-92d4-11e9-96e0-000d3a74c7de",
+    "file_name": "animals/0142/1341.jpg",
+    "location": "840",
+    "split": "test",
+    "group": "small"
+  },
+  {
+    "image_id": "83a715fa-92d5-11e9-b535-000d3a74c7de",
+    "file_name": "animals/0514/1752.jpg",
+    "location": "3911",
+    "split": "test",
+    "group": "night"
+  },
+  {
+    "image_id": "27c4a4fa-92d5-11e9-b860-000d3a74c7de",
+    "file_name": "animals/0264/1328.jpg",
+    "location": "1390",
+    "split": "test",
+    "group": "night"
+  },
+  {
+    "image_id": "0e247f86-92d5-11e9-ba70-000d3a74c7de",
+    "file_name": "animals/0195/1964.jpg",
+    "location": "1226",
+    "split": "test",
+    "group": "night"
+  },
+  {
+    "image_id": "016b658e-92d5-11e9-9193-000d3a74c7de",
+    "file_name": "animals/0161/0109.jpg",
+    "location": "640",
+    "split": "test",
+    "group": "night"
+  },
+  {
+    "image_id": "da4f7d67-92d4-11e9-b913-000d3a74c7de",
+    "file_name": "animals/0052/1765.jpg",
+    "location": "697",
+    "split": "test",
+    "group": "night"
+  },
+  {
+    "image_id": "fae42ab0-92d4-11e9-b907-000d3a74c7de",
+    "file_name": "animals/0142/1864.jpg",
+    "location": "841",
+    "split": "test",
+    "group": "night"
+  },
+  {
+    "image_id": "74347d88-92d5-11e9-a1a9-000d3a74c7de",
+    "file_name": "animals/0472/1648.jpg",
+    "location": "3427",
+    "split": "test",
+    "group": "night"
+  },
+  {
+    "image_id": "726eb5ce-92d5-11e9-9965-000d3a74c7de",
+    "file_name": "animals/0468/0044.jpg",
+    "location": "3347",
+    "split": "test",
+    "group": "night"
+  },
+  {
+    "image_id": "0e3177c4-92d5-11e9-9f23-000d3a74c7de",
+    "file_name": "animals/0196/0254.jpg",
+    "location": "1231",
+    "split": "test",
+    "group": "night"
+  },
+  {
+    "image_id": "7917209e-92d5-11e9-8f68-000d3a74c7de",
+    "file_name": "animals/0486/0359.jpg",
+    "location": "3902",
+    "split": "test",
+    "group": "night"
+  },
+  {
+    "image_id": "7937ef22-92d5-11e9-91bd-000d3a74c7de",
+    "file_name": "animals/0486/1058.jpg",
+    "location": "3902",
+    "split": "test",
+    "group": "night"
+  },
+  {
+    "image_id": "3e2c9c52-92d5-11e9-91b9-000d3a74c7de",
+    "file_name": "animals/0326/0371.jpg",
+    "location": "1854",
+    "split": "test",
+    "group": "night"
+  },
+  {
+    "image_id": "34ff33ee-92d5-11e9-bd65-000d3a74c7de",
+    "file_name": "animals/0300/1636.jpg",
+    "location": "1415",
+    "split": "test",
+    "group": "night"
+  },
+  {
+    "image_id": "069e3aea-92d5-11e9-90e3-000d3a74c7de",
+    "file_name": "animals/0175/0344.jpg",
+    "location": "868",
+    "split": "test",
+    "group": "night"
+  },
+  {
+    "image_id": "7400a0ce-92d5-11e9-90da-000d3a74c7de",
+    "file_name": "animals/0472/0526.jpg",
+    "location": "3427",
+    "split": "test",
+    "group": "night"
+  },
+  {
+    "image_id": "73920017-92d5-11e9-9f28-000d3a74c7de",
+    "file_name": "animals/0471/0128.jpg",
+    "location": "3427",
+    "split": "test",
+    "group": "night"
+  },
+  {
+    "image_id": "6fc67847-92d5-11e9-ac2c-000d3a74c7de",
+    "file_name": "animals/0460/1608.jpg",
+    "location": "3121",
+    "split": "test",
+    "group": "night"
+  },
+  {
+    "image_id": "3dff989b-92d5-11e9-885d-000d3a74c7de",
+    "file_name": "animals/0325/1385.jpg",
+    "location": "1771",
+    "split": "test",
+    "group": "night"
+  },
+  {
+    "image_id": "07f58e22-92d5-11e9-ace5-000d3a74c7de",
+    "file_name": "animals/0178/1746.jpg",
+    "location": "640",
+    "split": "test",
+    "group": "night"
+  },
+  {
+    "image_id": "3d8ab6ce-92d5-11e9-a9c2-000d3a74c7de",
+    "file_name": "animals/0324/0821.jpg",
+    "location": "1693",
+    "split": "test",
+    "group": "night"
+  },
+  {
+    "image_id": "32ae2ba8-92d5-11e9-9499-000d3a74c7de",
+    "file_name": "animals/0294/1035.jpg",
+    "location": "1493",
+    "split": "test",
+    "group": "night"
+  },
+  {
+    "image_id": "73db657a-92d5-11e9-837d-000d3a74c7de",
+    "file_name": "animals/0471/1731.jpg",
+    "location": "3427",
+    "split": "test",
+    "group": "night"
+  },
+  {
+    "image_id": "7824554e-92d5-11e9-9392-000d3a74c7de",
+    "file_name": "animals/0483/1142.jpg",
+    "location": "3902",
+    "split": "test",
+    "group": "night"
+  },
+  {
+    "image_id": "3f963ec0-92d5-11e9-8410-000d3a74c7de",
+    "file_name": "animals/0330/0227.jpg",
+    "location": "2430",
+    "split": "test",
+    "group": "night"
+  },
+  {
+    "image_id": "c811dad0-92d4-11e9-836b-000d3a74c7de",
+    "file_name": "animals/0003/0007.jpg",
+    "location": "280",
+    "split": "test",
+    "group": "night"
+  },
+  {
+    "image_id": "7364ae94-92d5-11e9-8421-000d3a74c7de",
+    "file_name": "animals/0470/1130.jpg",
+    "location": "3436",
+    "split": "test",
+    "group": "night"
+  },
+  {
+    "image_id": "78646bec-92d5-11e9-b078-000d3a74c7de",
+    "file_name": "animals/0484/0536.jpg",
+    "location": "3902",
+    "split": "test",
+    "group": "night"
+  },
+  {
+    "image_id": "434e8ea4-92d5-11e9-a753-000d3a74c7de",
+    "file_name": "animals/0340/0871.jpg",
+    "location": "2656",
+    "split": "test",
+    "group": "night"
+  },
+  {
+    "image_id": "3be17373-92d5-11e9-8ff5-000d3a74c7de",
+    "file_name": "animals/0319/1614.jpg",
+    "location": "1666",
+    "split": "test",
+    "group": "night"
+  },
+  {
+    "image_id": "047e650b-92d5-11e9-9867-000d3a74c7de",
+    "file_name": "animals/0169/0874.jpg",
+    "location": "867",
+    "split": "test",
+    "group": "night"
+  },
+  {
+    "image_id": "76b5f83c-92d5-11e9-b89c-000d3a74c7de",
+    "file_name": "animals/0479/1369.jpg",
+    "location": "3842",
+    "split": "test",
+    "group": "night"
+  },
+  {
+    "image_id": "786494d4-92d5-11e9-b191-000d3a74c7de",
+    "file_name": "animals/0484/0538.jpg",
+    "location": "3902",
+    "split": "test",
+    "group": "night"
+  },
+  {
+    "image_id": "7071d2cc-92d5-11e9-8d6b-000d3a74c7de",
+    "file_name": "animals/0462/1271.jpg",
+    "location": "3136",
+    "split": "test",
+    "group": "night"
+  },
+  {
+    "image_id": "d444dbbf-92d4-11e9-8b93-000d3a74c7de",
+    "file_name": "animals/0036/0747.jpg",
+    "location": "551",
+    "split": "test",
+    "group": "night"
+  },
+  {
+    "image_id": "7306fe30-92d5-11e9-beea-000d3a74c7de",
+    "file_name": "animals/0469/1205.jpg",
+    "location": "3437",
+    "split": "test",
+    "group": "night"
+  },
+  {
+    "image_id": "72a3a876-92d5-11e9-9656-000d3a74c7de",
+    "file_name": "animals/0468/1169.jpg",
+    "location": "3411",
+    "split": "test",
+    "group": "night"
+  },
+  {
+    "image_id": "c82b0824-92d4-11e9-a5b2-000d3a74c7de",
+    "file_name": "animals/0003/0523.jpg",
+    "location": "282",
+    "split": "test",
+    "group": "night"
+  },
+  {
+    "image_id": "07a08fec-92d5-11e9-a556-000d3a74c7de",
+    "file_name": "animals/0177/1887.jpg",
+    "location": "868",
+    "split": "test",
+    "group": "night"
+  },
+  {
+    "image_id": "ccabecf6-92d4-11e9-bdcb-000d3a74c7de",
+    "file_name": "animals/0015/1014.jpg",
+    "location": "307",
+    "split": "test",
+    "group": "night"
+  },
+  {
+    "image_id": "7238d8ba-92d5-11e9-a017-000d3a74c7de",
+    "file_name": "animals/0467/0863.jpg",
+    "location": "3280",
+    "split": "test",
+    "group": "night"
+  },
+  {
+    "image_id": "414d8d93-92d5-11e9-bbb4-000d3a74c7de",
+    "file_name": "animals/0334/1755.jpg",
+    "location": "2647",
+    "split": "test",
+    "group": "night"
+  },
+  {
+    "image_id": "32db546c-92d5-11e9-8581-000d3a74c7de",
+    "file_name": "animals/0295/0007.jpg",
+    "location": "1493",
+    "split": "test",
+    "group": "night"
+  },
+  {
+    "image_id": "0685d17e-92d5-11e9-912c-000d3a74c7de",
+    "file_name": "animals/0174/1855.jpg",
+    "location": "648",
+    "split": "test",
+    "group": "night"
+  },
+  {
+    "image_id": "d4267ea0-92d4-11e9-b62f-000d3a74c7de",
+    "file_name": "animals/0036/0077.jpg",
+    "location": "546",
+    "split": "test",
+    "group": "night"
+  },
+  {
+    "image_id": "7277b67a-92d5-11e9-9d97-000d3a74c7de",
+    "file_name": "animals/0468/0236.jpg",
+    "location": "3371",
+    "split": "test",
+    "group": "night"
+  },
+  {
+    "image_id": "ccaab47b-92d4-11e9-8b43-000d3a74c7de",
+    "file_name": "animals/0015/0987.jpg",
+    "location": "307",
+    "split": "test",
+    "group": "night"
+  },
+  {
+    "image_id": "da4f562c-92d4-11e9-98a9-000d3a74c7de",
+    "file_name": "animals/0052/1762.jpg",
+    "location": "697",
+    "split": "test",
+    "group": "night"
+  },
+  {
+    "image_id": "d4aec2cc-92d4-11e9-9876-000d3a74c7de",
+    "file_name": "animals/0037/1034.jpg",
+    "location": "594",
+    "split": "test",
+    "group": "night"
+  },
+  {
+    "image_id": "3f8aa591-92d5-11e9-810f-000d3a74c7de",
+    "file_name": "animals/0329/1972.jpg",
+    "location": "2417",
+    "split": "test",
+    "group": "night"
+  },
+  {
+    "image_id": "d61b9797-92d4-11e9-9ef3-000d3a74c7de",
+    "file_name": "animals/0041/0834.jpg",
+    "location": "706",
+    "split": "test",
+    "group": "night"
+  },
+  {
+    "image_id": "069ded04-92d5-11e9-97c8-000d3a74c7de",
+    "file_name": "animals/0175/0338.jpg",
+    "location": "868",
+    "split": "test",
+    "group": "night"
+  },
+  {
+    "image_id": "faf56808-92d4-11e9-8738-000d3a74c7de",
+    "file_name": "animals/0143/0239.jpg",
+    "location": "842",
+    "split": "test",
+    "group": "night"
+  },
+  {
+    "image_id": "c7ab9d9e-92d4-11e9-9f75-000d3a74c7de",
+    "file_name": "animals/0001/1759.jpg",
+    "location": "248",
+    "split": "test",
+    "group": "night"
+  },
+  {
+    "image_id": "ccb33ffa-92d4-11e9-8ffa-000d3a74c7de",
+    "file_name": "animals/0015/1167.jpg",
+    "location": "307",
+    "split": "test",
+    "group": "night"
+  },
+  {
+    "image_id": "59a833c7-92d5-11e9-ad5f-000d3a74c7de",
+    "file_name": "animals/0401/1971.jpg",
+    "location": "2850",
+    "split": "test",
+    "group": "night"
+  },
+  {
+    "image_id": "3f966591-92d5-11e9-9ae9-000d3a74c7de",
+    "file_name": "animals/0330/0230.jpg",
+    "location": "2430",
+    "split": "test",
+    "group": "night"
+  },
+  {
+    "image_id": "fd421c78-92d4-11e9-81f2-000d3a74c7de",
+    "file_name": "animals/0149/1033.jpg",
+    "location": "849",
+    "split": "test",
+    "group": "night"
+  },
+  {
+    "image_id": "3279aceb-92d5-11e9-a18f-000d3a74c7de",
+    "file_name": "animals/0293/1864.jpg",
+    "location": "1493",
+    "split": "test",
+    "group": "night"
+  },
+  {
+    "image_id": "72cdc5b4-92d5-11e9-b5e6-000d3a74c7de",
+    "file_name": "animals/0469/0027.jpg",
+    "location": "3427",
+    "split": "test",
+    "group": "night"
+  },
+  {
+    "image_id": "5d3c83b1-92d5-11e9-9919-000d3a74c7de",
+    "file_name": "animals/0411/1685.jpg",
+    "location": "2935",
+    "split": "test",
+    "group": "night"
+  },
+  {
+    "image_id": "089ca328-92d5-11e9-afc3-000d3a74c7de",
+    "file_name": "animals/0180/1414.jpg",
+    "location": "637",
+    "split": "test",
+    "group": "night"
+  },
+  {
+    "image_id": "87a9982c-92d5-11e9-b70d-000d3a74c7de",
+    "file_name": "animals/0525/1783.jpg",
+    "location": "4140",
+    "split": "test",
+    "group": "night"
+  },
+  {
+    "image_id": "721f3638-92d5-11e9-bb22-000d3a74c7de",
+    "file_name": "animals/0467/0311.jpg",
+    "location": "3259",
+    "split": "test",
+    "group": "night"
+  },
+  {
+    "image_id": "4921a13b-92d5-11e9-8780-000d3a74c7de",
+    "file_name": "animals/0356/0688.jpg",
+    "location": "1320",
+    "split": "test",
+    "group": "night"
+  },
+  {
+    "image_id": "fb1a9d2a-92d4-11e9-8880-000d3a74c7de",
+    "file_name": "animals/0143/1028.jpg",
+    "location": "842",
+    "split": "test",
+    "group": "night"
+  },
+  {
+    "image_id": "791991a3-92d5-11e9-99b9-000d3a74c7de",
+    "file_name": "animals/0486/0408.jpg",
+    "location": "3902",
+    "split": "test",
+    "group": "night"
+  },
+  {
+    "image_id": "56a1d6ed-92d5-11e9-a3a3-000d3a74c7de",
+    "file_name": "animals/0393/1419.jpg",
+    "location": "2807",
+    "split": "test",
+    "group": "night"
+  },
+  {
+    "image_id": "003e49f1-92d5-11e9-a66d-000d3a74c7de",
+    "file_name": "animals/0157/1573.jpg",
+    "location": "648",
+    "split": "test",
+    "group": "night"
+  },
+  {
+    "image_id": "069e3ae8-92d5-11e9-bc16-000d3a74c7de",
+    "file_name": "animals/0175/0343.jpg",
+    "location": "868",
+    "split": "test",
+    "group": "night"
+  },
+  {
+    "image_id": "41b88456-92d5-11e9-8dcc-000d3a74c7de",
+    "file_name": "animals/0336/0055.jpg",
+    "location": "1231",
+    "split": "test",
+    "group": "night"
+  },
+  {
+    "image_id": "088cebcc-92d5-11e9-9f18-000d3a74c7de",
+    "file_name": "animals/0180/1072.jpg",
+    "location": "868",
+    "split": "test",
+    "group": "night"
+  },
+  {
+    "image_id": "62cc99e4-92d5-11e9-a31f-000d3a74c7de",
+    "file_name": "animals/0427/0500.jpg",
+    "location": "3012",
+    "split": "test",
+    "group": "night"
+  },
+  {
+    "image_id": "d61f8f29-92d4-11e9-b4e6-000d3a74c7de",
+    "file_name": "animals/0041/0922.jpg",
+    "location": "691",
+    "split": "test",
+    "group": "night"
+  },
+  {
+    "image_id": "d5484359-92d4-11e9-85e8-000d3a74c7de",
+    "file_name": "animals/0039/0321.jpg",
+    "location": "607",
+    "split": "test",
+    "group": "night"
+  },
+  {
+    "image_id": "76eee2d8-92d5-11e9-a3f2-000d3a74c7de",
+    "file_name": "animals/0480/0589.jpg",
+    "location": "3872",
+    "split": "test",
+    "group": "night"
+  },
+  {
+    "image_id": "5c448f1a-92d5-11e9-91c7-000d3a74c7de",
+    "file_name": "animals/0409/0356.jpg",
+    "location": "2893",
+    "split": "test",
+    "group": "night"
+  },
+  {
+    "image_id": "0716c6ae-92d5-11e9-9965-000d3a74c7de",
+    "file_name": "animals/0176/0855.jpg",
+    "location": "867",
+    "split": "test",
+    "group": "night"
+  },
+  {
+    "image_id": "1d42ed0c-92d5-11e9-8e8f-000d3a74c7de",
+    "file_name": "animals/0235/1961.jpg",
+    "location": "1355",
+    "split": "test",
+    "group": "night"
+  },
+  {
+    "image_id": "27f181c6-92d5-11e9-9606-000d3a74c7de",
+    "file_name": "animals/0265/0300.jpg",
+    "location": "1395",
+    "split": "test",
+    "group": "night"
+  },
+  {
+    "image_id": "08e45a7b-92d5-11e9-b6d4-000d3a74c7de",
+    "file_name": "animals/0181/0941.jpg",
+    "location": "868",
+    "split": "test",
+    "group": "night"
+  },
+  {
+    "image_id": "0319f2fe-92d5-11e9-9d50-000d3a74c7de",
+    "file_name": "animals/0165/1258.jpg",
+    "location": "868",
+    "split": "test",
+    "group": "night"
+  },
+  {
+    "image_id": "72eb11b9-92d5-11e9-8577-000d3a74c7de",
+    "file_name": "animals/0469/0607.jpg",
+    "location": "3427",
+    "split": "test",
+    "group": "night"
+  },
+  {
+    "image_id": "56a6b8ec-92d5-11e9-93d1-000d3a74c7de",
+    "file_name": "animals/0393/1533.jpg",
+    "location": "2807",
+    "split": "test",
+    "group": "night"
+  },
+  {
+    "image_id": "466d0708-92d5-11e9-9293-000d3a74c7de",
+    "file_name": "animals/0348/1854.jpg",
+    "location": "1305",
+    "split": "test",
+    "group": "night"
+  },
+  {
+    "image_id": "fae2cb8c-92d4-11e9-a9f0-000d3a74c7de",
+    "file_name": "animals/0142/1838.jpg",
+    "location": "841",
+    "split": "test",
+    "group": "night"
+  },
+  {
+    "image_id": "d42a50fb-92d4-11e9-be8a-000d3a74c7de",
+    "file_name": "animals/0036/0162.jpg",
+    "location": "517",
+    "split": "test",
+    "group": "night"
+  },
+  {
+    "image_id": "3284f7ef-92d5-11e9-aab7-000d3a74c7de",
+    "file_name": "animals/0294/0112.jpg",
+    "location": "1493",
+    "split": "test",
+    "group": "night"
+  },
+  {
+    "image_id": "83b08c09-92d5-11e9-87d5-000d3a74c7de",
+    "file_name": "animals/0514/1969.jpg",
+    "location": "3911",
+    "split": "test",
+    "group": "night"
+  },
+  {
+    "image_id": "735b5fb8-92d5-11e9-8914-000d3a74c7de",
+    "file_name": "animals/0470/0928.jpg",
+    "location": "3436",
+    "split": "test",
+    "group": "night"
+  },
+  {
+    "image_id": "08f4d68a-92d5-11e9-b6bd-000d3a74c7de",
+    "file_name": "animals/0181/1302.jpg",
+    "location": "868",
+    "split": "test",
+    "group": "night"
+  },
+  {
+    "image_id": "726c92e8-92d5-11e9-a46f-000d3a74c7de",
+    "file_name": "animals/0467/1995.jpg",
+    "location": "3346",
+    "split": "test",
+    "group": "night"
+  },
+  {
+    "image_id": "c721973c-92d4-11e9-9997-000d3a74c7de",
+    "file_name": "animals/0000/0754.jpg",
+    "location": "22",
+    "split": "test",
+    "group": "night"
+  },
+  {
+    "image_id": "fb12fc4c-92d4-11e9-b8c6-000d3a74c7de",
+    "file_name": "animals/0143/0871.jpg",
+    "location": "842",
+    "split": "test",
+    "group": "night"
+  },
+  {
+    "image_id": "7719c47e-92d5-11e9-9000-000d3a74c7de",
+    "file_name": "animals/0480/1527.jpg",
+    "location": "3889",
+    "split": "test",
+    "group": "night"
+  },
+  {
+    "image_id": "731e56c1-92d5-11e9-b83d-000d3a74c7de",
+    "file_name": "animals/0469/1704.jpg",
+    "location": "3437",
+    "split": "test",
+    "group": "night"
+  },
+  {
+    "image_id": "f46cbcc4-92d4-11e9-b430-000d3a74c7de",
+    "file_name": "animals/0124/1954.jpg",
+    "location": "819",
+    "split": "test",
+    "group": "night"
+  },
+  {
+    "image_id": "32ae50fa-92d5-11e9-a901-000d3a74c7de",
+    "file_name": "animals/0294/1038.jpg",
+    "location": "1493",
+    "split": "test",
+    "group": "night"
+  },
+  {
+    "image_id": "6cd2dbd6-92d5-11e9-b817-000d3a74c7de",
+    "file_name": "animals/0452/1423.jpg",
+    "location": "3081",
+    "split": "test",
+    "group": "night"
+  },
+  {
+    "image_id": "dd7d16c3-92d4-11e9-8ba8-000d3a74c7de",
+    "file_name": "animals/0061/1229.jpg",
+    "location": "657",
+    "split": "test",
+    "group": "night"
+  },
+  {
+    "image_id": "e7f42424-92d4-11e9-ab74-000d3a74c7de",
+    "file_name": "animals/0090/0904.jpg",
+    "location": "737",
+    "split": "test",
+    "group": "night"
+  },
+  {
+    "image_id": "ccab9ee8-92d4-11e9-a450-000d3a74c7de",
+    "file_name": "animals/0015/1010.jpg",
+    "location": "307",
+    "split": "test",
+    "group": "night"
+  },
+  {
+    "image_id": "047d2c8e-92d5-11e9-ba70-000d3a74c7de",
+    "file_name": "animals/0169/0845.jpg",
+    "location": "867",
+    "split": "test",
+    "group": "night"
+  },
+  {
+    "image_id": "0e3177b8-92d5-11e9-be14-000d3a74c7de",
+    "file_name": "animals/0196/0248.jpg",
+    "location": "1231",
+    "split": "test",
+    "group": "night"
+  },
+  {
+    "image_id": "19128bd2-92d5-11e9-aa8d-000d3a74c7de",
+    "file_name": "animals/0225/1434.jpg",
+    "location": "1305",
+    "split": "test",
+    "group": "night"
+  },
+  {
+    "image_id": "006ef840-92d5-11e9-b3cb-000d3a74c7de",
+    "file_name": "animals/0158/0611.jpg",
+    "location": "868",
+    "split": "test",
+    "group": "night"
+  },
+  {
+    "image_id": "16c78ea3-92d5-11e9-a113-000d3a74c7de",
+    "file_name": "animals/0219/0806.jpg",
+    "location": "1296",
+    "split": "test",
+    "group": "night"
+  },
+  {
+    "image_id": "5ea0d03d-92d5-11e9-a2d1-000d3a74c7de",
+    "file_name": "animals/0415/1331.jpg",
+    "location": "2959",
+    "split": "test",
+    "group": "night"
+  },
+  {
+    "image_id": "4034a128-92d5-11e9-9c03-000d3a74c7de",
+    "file_name": "animals/0331/1694.jpg",
+    "location": "2626",
+    "split": "test",
+    "group": "night"
+  },
+  {
+    "image_id": "78242e28-92d5-11e9-bb7d-000d3a74c7de",
+    "file_name": "animals/0483/1139.jpg",
+    "location": "3902",
+    "split": "test",
+    "group": "night"
+  },
+  {
+    "image_id": "7865a491-92d5-11e9-a245-000d3a74c7de",
+    "file_name": "animals/0484/0562.jpg",
+    "location": "3902",
+    "split": "test",
+    "group": "night"
+  },
+  {
+    "image_id": "32ccfca3-92d5-11e9-90bb-000d3a74c7de",
+    "file_name": "animals/0294/1710.jpg",
+    "location": "1493",
+    "split": "test",
+    "group": "night"
+  },
+  {
+    "image_id": "d20c29bb-92d4-11e9-bb40-000d3a74c7de",
+    "file_name": "animals/0030/0549.jpg",
+    "location": "372",
+    "split": "test",
+    "group": "night"
+  },
+  {
+    "image_id": "3278c27a-92d5-11e9-9944-000d3a74c7de",
+    "file_name": "animals/0293/1843.jpg",
+    "location": "1493",
+    "split": "test",
+    "group": "night"
+  },
+  {
+    "image_id": "3ef8028f-92d5-11e9-9856-000d3a74c7de",
+    "file_name": "animals/0328/0812.jpg",
+    "location": "2139",
+    "split": "test",
+    "group": "night"
+  },
+  {
+    "image_id": "0936c014-92d5-11e9-b43d-000d3a74c7de",
+    "file_name": "animals/0182/0716.jpg",
+    "location": "640",
+    "split": "test",
+    "group": "night"
+  },
+  {
+    "image_id": "e7293372-92d4-11e9-886e-000d3a74c7de",
+    "file_name": "animals/0088/0534.jpg",
+    "location": "723",
+    "split": "test",
+    "group": "night"
+  },
+  {
+    "image_id": "1d4b78a4-92d5-11e9-bd9e-000d3a74c7de",
+    "file_name": "animals/0236/0146.jpg",
+    "location": "1355",
+    "split": "test",
+    "group": "night"
+  },
+  {
+    "image_id": "725895bb-92d5-11e9-ba87-000d3a74c7de",
+    "file_name": "animals/0467/1549.jpg",
+    "location": "3322",
+    "split": "test",
+    "group": "night"
+  },
+  {
+    "image_id": "72df78f8-92d5-11e9-829a-000d3a74c7de",
+    "file_name": "animals/0469/0378.jpg",
+    "location": "3427",
+    "split": "test",
+    "group": "night"
+  },
+  {
+    "image_id": "7328b6f7-92d5-11e9-b97c-000d3a74c7de",
+    "file_name": "animals/0469/1883.jpg",
+    "location": "3427",
+    "split": "test",
+    "group": "night"
+  },
+  {
+    "image_id": "0756dcbd-92d5-11e9-82e0-000d3a74c7de",
+    "file_name": "animals/0177/0270.jpg",
+    "location": "869",
+    "split": "test",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "87aa5ca0-92d5-11e9-a2f0-000d3a74c7de",
+    "file_name": "animals/0525/1800.jpg",
+    "location": "4140",
+    "split": "test",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "73894d90-92d5-11e9-a17e-000d3a74c7de",
+    "file_name": "animals/0470/1939.jpg",
+    "location": "3429",
+    "split": "test",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "414f3b43-92d5-11e9-8d28-000d3a74c7de",
+    "file_name": "animals/0334/1792.jpg",
+    "location": "2655",
+    "split": "test",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "edb589c1-92d4-11e9-ac34-000d3a74c7de",
+    "file_name": "animals/0106/0820.jpg",
+    "location": "775",
+    "split": "test",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "3d897e68-92d5-11e9-a1ee-000d3a74c7de",
+    "file_name": "animals/0324/0794.jpg",
+    "location": "1693",
+    "split": "test",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "0994c592-92d5-11e9-ab26-000d3a74c7de",
+    "file_name": "animals/0183/0795.jpg",
+    "location": "640",
+    "split": "test",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "728aa239-92d5-11e9-b3ca-000d3a74c7de",
+    "file_name": "animals/0468/0637.jpg",
+    "location": "3385",
+    "split": "test",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "0e296146-92d5-11e9-a53b-000d3a74c7de",
+    "file_name": "animals/0196/0061.jpg",
+    "location": "1231",
+    "split": "test",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "82ab9da1-92d5-11e9-988e-000d3a74c7de",
+    "file_name": "animals/0512/0348.jpg",
+    "location": "3911",
+    "split": "test",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "fabe79b8-92d4-11e9-b28d-000d3a74c7de",
+    "file_name": "animals/0142/1040.jpg",
+    "location": "840",
+    "split": "test",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "fd3746d6-92d4-11e9-bf4c-000d3a74c7de",
+    "file_name": "animals/0149/0784.jpg",
+    "location": "849",
+    "split": "test",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "36d21f8a-92d5-11e9-8c6b-000d3a74c7de",
+    "file_name": "animals/0305/1609.jpg",
+    "location": "1577",
+    "split": "test",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "87a57974-92d5-11e9-b4ed-000d3a74c7de",
+    "file_name": "animals/0525/1692.jpg",
+    "location": "4137",
+    "split": "test",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "3fca949c-92d5-11e9-9e4d-000d3a74c7de",
+    "file_name": "animals/0330/1356.jpg",
+    "location": "2564",
+    "split": "test",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "5eaa448b-92d5-11e9-af06-000d3a74c7de",
+    "file_name": "animals/0415/1540.jpg",
+    "location": "2959",
+    "split": "test",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "7071f9dc-92d5-11e9-bd92-000d3a74c7de",
+    "file_name": "animals/0462/1275.jpg",
+    "location": "3136",
+    "split": "test",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "19159898-92d5-11e9-a171-000d3a74c7de",
+    "file_name": "animals/0225/1507.jpg",
+    "location": "1305",
+    "split": "test",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "3f8b1ab8-92d5-11e9-87cf-000d3a74c7de",
+    "file_name": "animals/0329/1983.jpg",
+    "location": "2418",
+    "split": "test",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "19176d57-92d5-11e9-a9b2-000d3a74c7de",
+    "file_name": "animals/0225/1548.jpg",
+    "location": "1305",
+    "split": "test",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "6257df2b-92d5-11e9-8bd5-000d3a74c7de",
+    "file_name": "animals/0425/1960.jpg",
+    "location": "3007",
+    "split": "test",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "d41b8344-92d4-11e9-a002-000d3a74c7de",
+    "file_name": "animals/0035/1852.jpg",
+    "location": "531",
+    "split": "test",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "27c31ec3-92d5-11e9-a0ea-000d3a74c7de",
+    "file_name": "animals/0264/1290.jpg",
+    "location": "1390",
+    "split": "test",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "4a638534-92d5-11e9-8052-000d3a74c7de",
+    "file_name": "animals/0359/1645.jpg",
+    "location": "2636",
+    "split": "test",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "38a50a9a-92d5-11e9-8f18-000d3a74c7de",
+    "file_name": "animals/0310/1710.jpg",
+    "location": "1639",
+    "split": "test",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "5ef7a16e-92d5-11e9-9c7c-000d3a74c7de",
+    "file_name": "animals/0416/1223.jpg",
+    "location": "2963",
+    "split": "test",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "72279aaa-92d5-11e9-bc3d-000d3a74c7de",
+    "file_name": "animals/0467/0504.jpg",
+    "location": "3263",
+    "split": "test",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "d42a7604-92d4-11e9-8a4a-000d3a74c7de",
+    "file_name": "animals/0036/0166.jpg",
+    "location": "517",
+    "split": "test",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "d9619c20-92d4-11e9-b882-000d3a74c7de",
+    "file_name": "animals/0050/0670.jpg",
+    "location": "657",
+    "split": "test",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "328bfc0a-92d5-11e9-a139-000d3a74c7de",
+    "file_name": "animals/0294/0275.jpg",
+    "location": "1493",
+    "split": "test",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "76b64672-92d5-11e9-86f4-000d3a74c7de",
+    "file_name": "animals/0479/1377.jpg",
+    "location": "3842",
+    "split": "test",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "d4de5c77-92d4-11e9-abdc-000d3a74c7de",
+    "file_name": "animals/0038/0034.jpg",
+    "location": "602",
+    "split": "test",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "41c4e00c-92d5-11e9-9511-000d3a74c7de",
+    "file_name": "animals/0336/0312.jpg",
+    "location": "1231",
+    "split": "test",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "5ea563f7-92d5-11e9-b13e-000d3a74c7de",
+    "file_name": "animals/0415/1435.jpg",
+    "location": "2959",
+    "split": "test",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "1d44740c-92d5-11e9-9a14-000d3a74c7de",
+    "file_name": "animals/0235/1994.jpg",
+    "location": "1355",
+    "split": "test",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "f4701826-92d4-11e9-9fb8-000d3a74c7de",
+    "file_name": "animals/0125/0020.jpg",
+    "location": "819",
+    "split": "test",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "7270d8b2-92d5-11e9-a18f-000d3a74c7de",
+    "file_name": "animals/0468/0094.jpg",
+    "location": "3351",
+    "split": "test",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "40342c26-92d5-11e9-a464-000d3a74c7de",
+    "file_name": "animals/0331/1684.jpg",
+    "location": "2626",
+    "split": "test",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "5eefb27e-92d5-11e9-8270-000d3a74c7de",
+    "file_name": "animals/0416/1047.jpg",
+    "location": "2963",
+    "split": "test",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "763dbb2a-92d5-11e9-9c98-000d3a74c7de",
+    "file_name": "animals/0478/0791.jpg",
+    "location": "3782",
+    "split": "test",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "edb56260-92d4-11e9-8246-000d3a74c7de",
+    "file_name": "animals/0106/0819.jpg",
+    "location": "775",
+    "split": "test",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "3e463e95-92d5-11e9-a9a3-000d3a74c7de",
+    "file_name": "animals/0326/0947.jpg",
+    "location": "1886",
+    "split": "test",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "3f335d8e-92d5-11e9-8b01-000d3a74c7de",
+    "file_name": "animals/0329/0069.jpg",
+    "location": "2258",
+    "split": "test",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "c8150f40-92d4-11e9-bd6f-000d3a74c7de",
+    "file_name": "animals/0003/0069.jpg",
+    "location": "280",
+    "split": "test",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "d22e7fb8-92d4-11e9-bd02-000d3a74c7de",
+    "file_name": "animals/0030/1292.jpg",
+    "location": "399",
+    "split": "test",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "d5b92c1c-92d4-11e9-b816-000d3a74c7de",
+    "file_name": "animals/0040/0714.jpg",
+    "location": "618",
+    "split": "test",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "d78316e4-92d4-11e9-91cb-000d3a74c7de",
+    "file_name": "animals/0045/0432.jpg",
+    "location": "697",
+    "split": "test",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "f4a2e7f0-92d4-11e9-889c-000d3a74c7de",
+    "file_name": "animals/0125/1108.jpg",
+    "location": "819",
+    "split": "test",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "fabea0c3-92d4-11e9-86f3-000d3a74c7de",
+    "file_name": "animals/0142/1044.jpg",
+    "location": "840",
+    "split": "test",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "76edd14b-92d5-11e9-ab1f-000d3a74c7de",
+    "file_name": "animals/0480/0567.jpg",
+    "location": "3872",
+    "split": "test",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "d54ed1e8-92d4-11e9-a3eb-000d3a74c7de",
+    "file_name": "animals/0039/0454.jpg",
+    "location": "607",
+    "split": "test",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "72087a29-92d5-11e9-9cbf-000d3a74c7de",
+    "file_name": "animals/0466/1820.jpg",
+    "location": "3255",
+    "split": "test",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "7784e14a-92d5-11e9-8445-000d3a74c7de",
+    "file_name": "animals/0481/1808.jpg",
+    "location": "3900",
+    "split": "test",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "0415911a-92d5-11e9-a6f8-000d3a74c7de",
+    "file_name": "animals/0168/0640.jpg",
+    "location": "637",
+    "split": "test",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "3e2ee612-92d5-11e9-a558-000d3a74c7de",
+    "file_name": "animals/0326/0423.jpg",
+    "location": "1854",
+    "split": "test",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "07865112-92d5-11e9-a2c5-000d3a74c7de",
+    "file_name": "animals/0177/1298.jpg",
+    "location": "637",
+    "split": "test",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "018aad82-92d5-11e9-940b-000d3a74c7de",
+    "file_name": "animals/0161/0715.jpg",
+    "location": "637",
+    "split": "test",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "fad73449-92d4-11e9-8d22-000d3a74c7de",
+    "file_name": "animals/0142/1591.jpg",
+    "location": "841",
+    "split": "test",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "d5fb3eb4-92d4-11e9-8a21-000d3a74c7de",
+    "file_name": "animals/0041/0140.jpg",
+    "location": "657",
+    "split": "test",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "58d21ff0-92d5-11e9-8108-000d3a74c7de",
+    "file_name": "animals/0399/1327.jpg",
+    "location": "2807",
+    "split": "test",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "771a39ac-92d5-11e9-a26f-000d3a74c7de",
+    "file_name": "animals/0480/1534.jpg",
+    "location": "3889",
+    "split": "test",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "d5dce120-92d4-11e9-84e2-000d3a74c7de",
+    "file_name": "animals/0040/1493.jpg",
+    "location": "640",
+    "split": "test",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "d4ded1aa-92d4-11e9-a36f-000d3a74c7de",
+    "file_name": "animals/0038/0045.jpg",
+    "location": "602",
+    "split": "test",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "08a3cf22-92d5-11e9-9e88-000d3a74c7de",
+    "file_name": "animals/0180/1563.jpg",
+    "location": "648",
+    "split": "test",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "747e5878-92d5-11e9-a369-000d3a74c7de",
+    "file_name": "animals/0473/1237.jpg",
+    "location": "3429",
+    "split": "test",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "d3d948a7-92d4-11e9-abb6-000d3a74c7de",
+    "file_name": "animals/0035/0497.jpg",
+    "location": "510",
+    "split": "test",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "191805f7-92d5-11e9-b947-000d3a74c7de",
+    "file_name": "animals/0225/1562.jpg",
+    "location": "1305",
+    "split": "test",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "e04fa988-92d4-11e9-9f66-000d3a74c7de",
+    "file_name": "animals/0069/0698.jpg",
+    "location": "697",
+    "split": "test",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "d3d4b4ae-92d4-11e9-a9b2-000d3a74c7de",
+    "file_name": "animals/0035/0409.jpg",
+    "location": "510",
+    "split": "test",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "00c8d6b0-92d5-11e9-af17-000d3a74c7de",
+    "file_name": "animals/0159/0589.jpg",
+    "location": "640",
+    "split": "test",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "fadf221a-92d4-11e9-8249-000d3a74c7de",
+    "file_name": "animals/0142/1762.jpg",
+    "location": "841",
+    "split": "test",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "f49616b6-92d4-11e9-a06c-000d3a74c7de",
+    "file_name": "animals/0125/0846.jpg",
+    "location": "819",
+    "split": "test",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "55d8ba8a-92d5-11e9-b6cf-000d3a74c7de",
+    "file_name": "animals/0391/1141.jpg",
+    "location": "2823",
+    "split": "test",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "d54c3b08-92d4-11e9-bc02-000d3a74c7de",
+    "file_name": "animals/0039/0400.jpg",
+    "location": "607",
+    "split": "test",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "c7548e58-92d4-11e9-8f44-000d3a74c7de",
+    "file_name": "animals/0000/1862.jpg",
+    "location": "52",
+    "split": "test",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "754ec70c-92d5-11e9-b499-000d3a74c7de",
+    "file_name": "animals/0475/1657.jpg",
+    "location": "3427",
+    "split": "test",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "4166e1c6-92d5-11e9-a2dc-000d3a74c7de",
+    "file_name": "animals/0335/0310.jpg",
+    "location": "1291",
+    "split": "test",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "fada4012-92d4-11e9-992f-000d3a74c7de",
+    "file_name": "animals/0142/1656.jpg",
+    "location": "841",
+    "split": "test",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "745e73c3-92d5-11e9-90ea-000d3a74c7de",
+    "file_name": "animals/0473/0543.jpg",
+    "location": "3437",
+    "split": "test",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "5d40f080-92d5-11e9-8507-000d3a74c7de",
+    "file_name": "animals/0411/1786.jpg",
+    "location": "2935",
+    "split": "test",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "82abebb7-92d5-11e9-80df-000d3a74c7de",
+    "file_name": "animals/0512/0354.jpg",
+    "location": "3911",
+    "split": "test",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "3d85fbbb-92d5-11e9-82cf-000d3a74c7de",
+    "file_name": "animals/0324/0713.jpg",
+    "location": "1693",
+    "split": "test",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "758603a2-92d5-11e9-9c1f-000d3a74c7de",
+    "file_name": "animals/0476/0841.jpg",
+    "location": "3441",
+    "split": "test",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "f4bed46d-92d4-11e9-a9a4-000d3a74c7de",
+    "file_name": "animals/0125/1718.jpg",
+    "location": "819",
+    "split": "test",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "29a00e4e-92d5-11e9-ae05-000d3a74c7de",
+    "file_name": "animals/0269/1480.jpg",
+    "location": "1415",
+    "split": "test",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "05817d46-92d5-11e9-9dee-000d3a74c7de",
+    "file_name": "animals/0172/0359.jpg",
+    "location": "648",
+    "split": "test",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "1c07d562-92d5-11e9-8f1d-000d3a74c7de",
+    "file_name": "animals/0233/1730.jpg",
+    "location": "1338",
+    "split": "test",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "7207dda4-92d5-11e9-b2fb-000d3a74c7de",
+    "file_name": "animals/0466/1804.jpg",
+    "location": "3255",
+    "split": "test",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "32bdba78-92d5-11e9-9af5-000d3a74c7de",
+    "file_name": "animals/0294/1369.jpg",
+    "location": "1493",
+    "split": "test",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "793c5c29-92d5-11e9-a4dc-000d3a74c7de",
+    "file_name": "animals/0486/1156.jpg",
+    "location": "3902",
+    "split": "test",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "41e8bbdb-92d5-11e9-b27b-000d3a74c7de",
+    "file_name": "animals/0336/1093.jpg",
+    "location": "1241",
+    "split": "test",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "eb432aac-92d4-11e9-9011-000d3a74c7de",
+    "file_name": "animals/0099/1315.jpg",
+    "location": "737",
+    "split": "test",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "ffd3ef50-92d4-11e9-9ee7-000d3a74c7de",
+    "file_name": "animals/0156/1280.jpg",
+    "location": "637",
+    "split": "test",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "faf0d690-92d4-11e9-9052-000d3a74c7de",
+    "file_name": "animals/0143/0138.jpg",
+    "location": "842",
+    "split": "test",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "06503f29-92d5-11e9-87fd-000d3a74c7de",
+    "file_name": "animals/0174/0819.jpg",
+    "location": "869",
+    "split": "test",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "fae00bc6-92d4-11e9-a043-000d3a74c7de",
+    "file_name": "animals/0142/1781.jpg",
+    "location": "841",
+    "split": "test",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "decef48a-92d4-11e9-9f4b-000d3a74c7de",
+    "file_name": "animals/0065/0441.jpg",
+    "location": "657",
+    "split": "test",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "02f9248b-92d5-11e9-97f4-000d3a74c7de",
+    "file_name": "animals/0165/0578.jpg",
+    "location": "640",
+    "split": "test",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "59a0e0c6-92d5-11e9-8fc2-000d3a74c7de",
+    "file_name": "animals/0401/1816.jpg",
+    "location": "2848",
+    "split": "test",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "d44c7d2a-92d4-11e9-8b3c-000d3a74c7de",
+    "file_name": "animals/0036/0924.jpg",
+    "location": "551",
+    "split": "test",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "3e5cad0e-92d5-11e9-aa4b-000d3a74c7de",
+    "file_name": "animals/0326/1430.jpg",
+    "location": "1924",
+    "split": "test",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "3539cc1a-92d5-11e9-b1e2-000d3a74c7de",
+    "file_name": "animals/0301/0857.jpg",
+    "location": "1415",
+    "split": "test",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "c7e8f650-92d4-11e9-be04-000d3a74c7de",
+    "file_name": "animals/0002/1115.jpg",
+    "location": "278",
+    "split": "test",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "fada18fa-92d4-11e9-af57-000d3a74c7de",
+    "file_name": "animals/0142/1648.jpg",
+    "location": "841",
+    "split": "test",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "04705b4d-92d5-11e9-8749-000d3a74c7de",
+    "file_name": "animals/0169/0582.jpg",
+    "location": "637",
+    "split": "test",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "d370ebb6-92d4-11e9-84de-000d3a74c7de",
+    "file_name": "animals/0034/0234.jpg",
+    "location": "498",
+    "split": "test",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "dc3ef112-92d4-11e9-a137-000d3a74c7de",
+    "file_name": "animals/0058/0337.jpg",
+    "location": "657",
+    "split": "test",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "064ae7b4-92d5-11e9-b454-000d3a74c7de",
+    "file_name": "animals/0174/0697.jpg",
+    "location": "869",
+    "split": "test",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "02f8fd82-92d5-11e9-8dbd-000d3a74c7de",
+    "file_name": "animals/0165/0576.jpg",
+    "location": "640",
+    "split": "test",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "fb02607f-92d4-11e9-98c0-000d3a74c7de",
+    "file_name": "animals/0143/0513.jpg",
+    "location": "842",
+    "split": "test",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "ccad739b-92d4-11e9-8d39-000d3a74c7de",
+    "file_name": "animals/0015/1049.jpg",
+    "location": "307",
+    "split": "test",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "058d15ec-92d5-11e9-ab12-000d3a74c7de",
+    "file_name": "animals/0172/0613.jpg",
+    "location": "637",
+    "split": "test",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "00ff28d4-92d5-11e9-adf2-000d3a74c7de",
+    "file_name": "animals/0159/1785.jpg",
+    "location": "648",
+    "split": "test",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "5e1ecd58-92d5-11e9-a4c8-000d3a74c7de",
+    "file_name": "animals/0414/0580.jpg",
+    "location": "2950",
+    "split": "test",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "777e5150-92d5-11e9-b845-000d3a74c7de",
+    "file_name": "animals/0481/1663.jpg",
+    "location": "3900",
+    "split": "test",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "d5ca1c12-92d4-11e9-b4e6-000d3a74c7de",
+    "file_name": "animals/0040/1089.jpg",
+    "location": "640",
+    "split": "test",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "f47f5a61-92d4-11e9-8430-000d3a74c7de",
+    "file_name": "animals/0125/0359.jpg",
+    "location": "819",
+    "split": "test",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "771a39aa-92d5-11e9-824a-000d3a74c7de",
+    "file_name": "animals/0480/1533.jpg",
+    "location": "3889",
+    "split": "test",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "14bb0d5e-92d5-11e9-a1fd-000d3a74c7de",
+    "file_name": "animals/0213/1721.jpg",
+    "location": "1291",
+    "split": "test",
+    "group": "ordinary"
+  },
+  {
+    "image_id": "30aeb094-92d5-11e9-9516-000d3a74c7de",
+    "file_name": "animals/0288/1992.jpg",
+    "location": "1456",
+    "split": "test",
+    "group": "ordinary"
+  }
+]

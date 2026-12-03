@@ -1,0 +1,11 @@
+base smoke 20 images validated
+region smoke 20 images validated
+base val 200 images validated
+base test 600 images validated
+region val 200 images validated
+region test 600 images validated
+resolution_comparison.csv 120 rows
+rate_distortion_detection.csv 237 rows
+region_exploration.csv 96 rows
+fixed_budget_comparison.csv 144 rows
+bootstrap_ci.csv 1378 rows

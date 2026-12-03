@@ -1,0 +1,1205 @@
+[HAMI-core Msg(395742:135939750040000:libvgpu.c:856)]: Initializing.....
+[HAMI-core Msg(395742:135939750040000:libvgpu.c:878)]: Initialized
+[33;20m2026-12-02 13:33:06,592 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+/mnt/proj/progdtd/.venv/lib/python3.10/site-packages/torch/nn/modules/conv.py:459: UserWarning: Applied workaround for CuDNN issue, install nvrtc.so (Triggered internally at ../aten/src/ATen/native/cudnn/Conv_v8.cpp:80.)
+  return F.conv2d(input, weight, bias, self.stride,
+1 animals/0328/0671.jpg 2 1.899
+[33;20m2026-12-02 13:33:08,500 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+2 animals/0181/1037.jpg 2 0.334
+[33;20m2026-12-02 13:33:08,838 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+3 animals/0296/1848.jpg 1 0.161
+[33;20m2026-12-02 13:33:09,020 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+4 animals/0300/1148.jpg 2 0.324
+[33;20m2026-12-02 13:33:09,366 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+5 animals/0177/0283.jpg 0 0.308
+[33;20m2026-12-02 13:33:09,702 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+6 animals/0473/1361.jpg 0 0.299
+[33;20m2026-12-02 13:33:10,025 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+7 animals/0167/1830.jpg 1 0.315
+[33;20m2026-12-02 13:33:10,348 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+8 animals/0028/0995.jpg 0 0.139
+[33;20m2026-12-02 13:33:10,512 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+9 animals/0512/0137.jpg 0 0.308
+[33;20m2026-12-02 13:33:10,845 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+10 animals/0514/1865.jpg 1 0.302
+[33;20m2026-12-02 13:33:11,172 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+11 animals/0142/0975.jpg 0 0.282
+[33;20m2026-12-02 13:33:11,457 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+12 animals/0034/0188.jpg 4 0.173
+[33;20m2026-12-02 13:33:11,654 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+13 animals/0525/1776.jpg 10 0.18
+[33;20m2026-12-02 13:33:11,854 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+14 animals/0457/1064.jpg 0 0.299
+[33;20m2026-12-02 13:33:12,177 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+15 animals/0180/0008.jpg 1 0.304
+[33;20m2026-12-02 13:33:12,497 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+16 animals/0481/1360.jpg 8 0.331
+[33;20m2026-12-02 13:33:12,851 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+17 animals/0474/0322.jpg 2 0.275
+[33;20m2026-12-02 13:33:13,139 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+18 animals/0106/0187.jpg 4 0.223
+[33;20m2026-12-02 13:33:13,384 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+19 animals/0437/1811.jpg 12 0.375
+[33;20m2026-12-02 13:33:13,777 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+20 animals/0002/1381.jpg 1 0.308
+[33;20m2026-12-02 13:33:14,104 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+21 animals/0152/1231.jpg 2 0.315
+[33;20m2026-12-02 13:33:14,428 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+22 animals/0002/1994.jpg 2 0.165
+[33;20m2026-12-02 13:33:14,664 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+23 animals/0326/0966.jpg 0 0.982
+[33;20m2026-12-02 13:33:15,654 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+24 animals/0142/0973.jpg 0 0.304
+[33;20m2026-12-02 13:33:15,982 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+25 animals/0181/0768.jpg 3 0.327
+[33;20m2026-12-02 13:33:16,324 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+26 animals/0464/0789.jpg 11 0.355
+[33;20m2026-12-02 13:33:16,692 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+27 animals/0158/0453.jpg 0 0.208
+[33;20m2026-12-02 13:33:16,920 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+28 animals/0469/1875.jpg 1 0.32
+[33;20m2026-12-02 13:33:17,324 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+29 animals/0036/1175.jpg 2 1.158
+[33;20m2026-12-02 13:33:18,478 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+30 animals/0483/0903.jpg 6 0.321
+[33;20m2026-12-02 13:33:18,830 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+31 animals/0161/0748.jpg 0 0.312
+[33;20m2026-12-02 13:33:19,160 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+32 animals/0483/0667.jpg 9 0.368
+[33;20m2026-12-02 13:33:19,557 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+33 animals/0142/1394.jpg 1 0.316
+[33;20m2026-12-02 13:33:19,898 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+34 animals/0525/1782.jpg 2 0.173
+[33;20m2026-12-02 13:33:20,094 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+35 animals/0431/1883.jpg 1 0.269
+[33;20m2026-12-02 13:33:20,375 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+36 animals/0123/0004.jpg 0 0.194
+[33;20m2026-12-02 13:33:20,590 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+37 animals/0168/1108.jpg 0 0.303
+[33;20m2026-12-02 13:33:20,912 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+38 animals/0181/1328.jpg 2 0.309
+[33;20m2026-12-02 13:33:21,238 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+39 animals/0178/1698.jpg 3 0.316
+[33;20m2026-12-02 13:33:21,641 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+40 animals/0328/0644.jpg 0 1.172
+[33;20m2026-12-02 13:33:22,794 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+41 animals/0415/1219.jpg 1 0.134
+[33;20m2026-12-02 13:33:22,938 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+42 animals/0034/0332.jpg 1 0.137
+[33;20m2026-12-02 13:33:23,104 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+43 animals/0303/0009.jpg 1 0.262
+[33;20m2026-12-02 13:33:23,397 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+44 animals/0149/0906.jpg 1 0.294
+[33;20m2026-12-02 13:33:23,698 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+45 animals/0319/1412.jpg 1 0.148
+[33;20m2026-12-02 13:33:23,864 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+46 animals/0160/0526.jpg 0 0.189
+[33;20m2026-12-02 13:33:24,060 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+47 animals/0034/0311.jpg 2 0.145
+[33;20m2026-12-02 13:33:24,240 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+48 animals/0468/0077.jpg 3 0.297
+[33;20m2026-12-02 13:33:24,557 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+49 animals/0452/1605.jpg 0 0.28
+[33;20m2026-12-02 13:33:24,858 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+50 animals/0437/1805.jpg 7 0.31
+[33;20m2026-12-02 13:33:25,189 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+51 animals/0125/1793.jpg 1 0.295
+[33;20m2026-12-02 13:33:25,514 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+52 animals/0167/1831.jpg 1 0.25
+[33;20m2026-12-02 13:33:25,794 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+53 animals/0152/1216.jpg 0 0.269
+[33;20m2026-12-02 13:33:26,082 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+54 animals/0425/1886.jpg 5 0.288
+[33;20m2026-12-02 13:33:26,391 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+55 animals/0331/1697.jpg 2 0.313
+[33;20m2026-12-02 13:33:26,716 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+56 animals/0106/0703.jpg 0 0.213
+[33;20m2026-12-02 13:33:26,932 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+57 animals/0330/1421.jpg 1 0.058
+[33;20m2026-12-02 13:33:27,011 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+58 animals/0157/0335.jpg 1 0.306
+[33;20m2026-12-02 13:33:27,343 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+59 animals/0525/1777.jpg 5 0.167
+[33;20m2026-12-02 13:33:27,531 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+60 animals/0180/1794.jpg 0 0.285
+[33;20m2026-12-02 13:33:27,836 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+61 animals/0305/0520.jpg 30 0.35
+[33;20m2026-12-02 13:33:28,195 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+62 animals/0214/0025.jpg 12 0.178
+[33;20m2026-12-02 13:33:28,390 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+63 animals/0106/0614.jpg 9 0.169
+[33;20m2026-12-02 13:33:28,563 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+64 animals/0000/0477.jpg 8 0.213
+[33;20m2026-12-02 13:33:28,787 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+65 animals/0026/1072.jpg 3 0.14
+[33;20m2026-12-02 13:33:28,953 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+66 animals/0125/0408.jpg 6 0.323
+[33;20m2026-12-02 13:33:29,284 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+67 animals/0225/1538.jpg 7 0.156
+[33;20m2026-12-02 13:33:29,459 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+68 animals/0063/0581.jpg 15 0.319
+[33;20m2026-12-02 13:33:29,805 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+69 animals/0125/1325.jpg 11 0.326
+[33;20m2026-12-02 13:33:30,152 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+70 animals/0172/0631.jpg 9 0.335
+[33;20m2026-12-02 13:33:30,498 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+71 animals/0159/1776.jpg 7 0.208
+[33;20m2026-12-02 13:33:30,716 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+72 animals/0026/1096.jpg 6 0.157
+[33;20m2026-12-02 13:33:30,876 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+73 animals/0000/1006.jpg 2 0.07
+[33;20m2026-12-02 13:33:30,961 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+74 animals/0122/1808.jpg 8 0.232
+[33;20m2026-12-02 13:33:31,201 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+75 animals/0265/0359.jpg 3 0.128
+[33;20m2026-12-02 13:33:31,351 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+76 animals/0302/0297.jpg 3 0.301
+[33;20m2026-12-02 13:33:31,681 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+77 animals/0125/1876.jpg 15 0.311
+[33;20m2026-12-02 13:33:32,000 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+78 animals/0336/1025.jpg 4 0.169
+[33;20m2026-12-02 13:33:32,178 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+79 animals/0298/1692.jpg 13 0.158
+[33;20m2026-12-02 13:33:32,344 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+80 animals/0236/0049.jpg 8 0.173
+[33;20m2026-12-02 13:33:32,521 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+81 animals/0000/0793.jpg 2 0.066
+[33;20m2026-12-02 13:33:32,606 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+82 animals/0409/0578.jpg 9 0.263
+[33;20m2026-12-02 13:33:32,879 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+83 animals/0034/0254.jpg 5 0.175
+[33;20m2026-12-02 13:33:33,068 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+84 animals/0219/1075.jpg 8 0.228
+[33;20m2026-12-02 13:33:33,325 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+85 animals/0125/1621.jpg 1 0.304
+[33;20m2026-12-02 13:33:33,646 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+86 animals/0125/0210.jpg 3 0.308
+[33;20m2026-12-02 13:33:33,962 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+87 animals/0192/0060.jpg 3 0.142
+[33;20m2026-12-02 13:33:34,133 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+88 animals/0167/1885.jpg 11 0.275
+[33;20m2026-12-02 13:33:34,490 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+89 animals/0036/1007.jpg 0 1.174
+[33;20m2026-12-02 13:33:35,660 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+90 animals/0174/0785.jpg 6 0.232
+[33;20m2026-12-02 13:33:35,904 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+91 animals/0063/0494.jpg 12 0.226
+[33;20m2026-12-02 13:33:36,160 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+92 animals/0125/0462.jpg 8 0.307
+[33;20m2026-12-02 13:33:36,476 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+93 animals/0264/1337.jpg 7 0.169
+[33;20m2026-12-02 13:33:36,665 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+94 animals/0159/1612.jpg 14 0.311
+[33;20m2026-12-02 13:33:36,984 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+95 animals/0294/1705.jpg 3 0.138
+[33;20m2026-12-02 13:33:37,141 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+96 animals/0180/1786.jpg 4 0.3
+[33;20m2026-12-02 13:33:37,453 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+97 animals/0159/1603.jpg 7 0.22
+[33;20m2026-12-02 13:33:37,701 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+98 animals/0171/1646.jpg 20 0.326
+[33;20m2026-12-02 13:33:38,036 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+99 animals/0236/0111.jpg 6 0.185
+[33;20m2026-12-02 13:33:38,247 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+100 animals/0125/0509.jpg 8 0.314
+[33;20m2026-12-02 13:33:38,592 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+101 animals/0401/1848.jpg 7 0.244
+[33;20m2026-12-02 13:33:38,876 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+102 animals/0476/0904.jpg 13 0.33
+[33;20m2026-12-02 13:33:39,225 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+103 animals/0063/1564.jpg 7 0.321
+[33;20m2026-12-02 13:33:39,564 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+104 animals/0171/1605.jpg 22 0.29
+[33;20m2026-12-02 13:33:39,862 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+105 animals/0411/1834.jpg 4 0.137
+[33;20m2026-12-02 13:33:40,023 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+106 animals/0416/1088.jpg 18 0.282
+[33;20m2026-12-02 13:33:40,323 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+107 animals/0063/0567.jpg 14 0.288
+[33;20m2026-12-02 13:33:40,617 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+108 animals/0335/1993.jpg 1 0.151
+[33;20m2026-12-02 13:33:40,797 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+109 animals/0180/0688.jpg 14 0.274
+[33;20m2026-12-02 13:33:41,094 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+110 animals/0126/0019.jpg 8 0.286
+[33;20m2026-12-02 13:33:41,404 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+111 animals/0174/0871.jpg 12 0.305
+[33;20m2026-12-02 13:33:41,716 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+112 animals/0356/0731.jpg 5 0.155
+[33;20m2026-12-02 13:33:41,895 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+113 animals/0416/1307.jpg 23 0.298
+[33;20m2026-12-02 13:33:42,210 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+114 animals/0055/0599.jpg 13 0.261
+[33;20m2026-12-02 13:33:42,491 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+115 animals/0305/0813.jpg 18 0.283
+[33;20m2026-12-02 13:33:42,782 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+116 animals/0294/0121.jpg 3 0.14
+[33;20m2026-12-02 13:33:42,952 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+117 animals/0167/1871.jpg 20 0.296
+[33;20m2026-12-02 13:33:43,269 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+118 animals/0305/1569.jpg 10 0.275
+[33;20m2026-12-02 13:33:43,573 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+119 animals/0056/1881.jpg 8 0.27
+[33;20m2026-12-02 13:33:43,855 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+120 animals/0219/0798.jpg 3 0.183
+[33;20m2026-12-02 13:33:44,067 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+121 animals/0003/0593.jpg 2 0.271
+[33;20m2026-12-02 13:33:44,360 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+122 animals/0015/1040.jpg 18 0.285
+[33;20m2026-12-02 13:33:44,656 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+123 animals/0159/1629.jpg 9 0.19
+[33;20m2026-12-02 13:33:44,875 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+124 animals/0125/1627.jpg 10 0.236
+[33;20m2026-12-02 13:33:45,118 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+125 animals/0196/0341.jpg 24 0.156
+[33;20m2026-12-02 13:33:45,297 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+126 animals/0305/1186.jpg 15 0.295
+[33;20m2026-12-02 13:33:45,620 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+127 animals/0056/1889.jpg 1 0.25
+[33;20m2026-12-02 13:33:45,878 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+128 animals/0015/0158.jpg 6 0.142
+[33;20m2026-12-02 13:33:46,040 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+129 animals/0063/0429.jpg 14 0.272
+[33;20m2026-12-02 13:33:46,330 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+130 animals/0170/1262.jpg 6 0.224
+[33;20m2026-12-02 13:33:46,610 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+131 animals/0411/1791.jpg 3 0.138
+[33;20m2026-12-02 13:33:46,760 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+132 animals/0213/1440.jpg 20 0.172
+[33;20m2026-12-02 13:33:46,943 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+133 animals/0234/0178.jpg 16 0.166
+[33;20m2026-12-02 13:33:47,134 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+134 animals/0416/1226.jpg 12 0.325
+[33;20m2026-12-02 13:33:47,474 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+135 animals/0174/0784.jpg 4 0.201
+[33;20m2026-12-02 13:33:47,688 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+136 animals/0219/1116.jpg 9 0.209
+[33;20m2026-12-02 13:33:47,904 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+137 animals/0015/0515.jpg 7 0.166
+[33;20m2026-12-02 13:33:48,078 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+138 animals/0264/1214.jpg 4 0.169
+[33;20m2026-12-02 13:33:48,267 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+139 animals/0063/1483.jpg 8 0.311
+[33;20m2026-12-02 13:33:48,578 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+140 animals/0329/0073.jpg 1 0.187
+[33;20m2026-12-02 13:33:48,776 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+141 animals/0015/0161.jpg 4 0.168
+[33;20m2026-12-02 13:33:49,034 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+142 animals/0036/0206.jpg 10 1.187
+[33;20m2026-12-02 13:33:50,219 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+143 animals/0149/1065.jpg 3 0.293
+[33;20m2026-12-02 13:33:50,544 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+144 animals/0305/1665.jpg 22 0.3
+[33;20m2026-12-02 13:33:50,863 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+145 animals/0305/1625.jpg 27 0.338
+[33;20m2026-12-02 13:33:51,223 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+146 animals/0159/1611.jpg 12 0.337
+[33;20m2026-12-02 13:33:51,565 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+147 animals/0415/1454.jpg 4 0.17
+[33;20m2026-12-02 13:33:51,745 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+148 animals/0324/0790.jpg 9 0.173
+[33;20m2026-12-02 13:33:51,925 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+149 animals/0192/0058.jpg 3 0.156
+[33;20m2026-12-02 13:33:52,094 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+150 animals/0330/0292.jpg 2 0.134
+[33;20m2026-12-02 13:33:52,236 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+151 animals/0335/0436.jpg 20 0.151
+[33;20m2026-12-02 13:33:52,408 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+152 animals/0473/1420.jpg 2 0.293
+[33;20m2026-12-02 13:33:52,723 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+153 animals/0426/0018.jpg 7 0.348
+[33;20m2026-12-02 13:33:53,098 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+154 animals/0125/0464.jpg 8 0.289
+[33;20m2026-12-02 13:33:53,406 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+155 animals/0149/1107.jpg 2 0.291
+[33;20m2026-12-02 13:33:53,720 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+156 animals/0305/1733.jpg 12 0.341
+[33;20m2026-12-02 13:33:54,081 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+157 animals/0307/0820.jpg 7 0.333
+[33;20m2026-12-02 13:33:54,424 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+158 animals/0015/0159.jpg 6 0.176
+[33;20m2026-12-02 13:33:54,626 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+159 animals/0416/1072.jpg 10 0.318
+[33;20m2026-12-02 13:33:54,952 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+160 animals/0264/1336.jpg 5 0.137
+[33;20m2026-12-02 13:33:55,116 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+161 animals/0426/0081.jpg 4 0.306
+[33;20m2026-12-02 13:33:55,444 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+162 animals/0305/1275.jpg 13 0.352
+[33;20m2026-12-02 13:33:55,798 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+163 animals/0000/1355.jpg 4 0.069
+[33;20m2026-12-02 13:33:55,900 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+164 animals/0055/1089.jpg 9 0.289
+[33;20m2026-12-02 13:33:56,213 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+165 animals/0174/0795.jpg 10 0.297
+[33;20m2026-12-02 13:33:56,535 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+166 animals/0305/1276.jpg 13 0.341
+[33;20m2026-12-02 13:33:56,896 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+167 animals/0305/1621.jpg 10 0.308
+[33;20m2026-12-02 13:33:57,210 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+168 animals/0415/1409.jpg 4 0.179
+[33;20m2026-12-02 13:33:57,399 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+169 animals/0310/1963.jpg 6 0.174
+[33;20m2026-12-02 13:33:57,591 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+170 animals/0125/1097.jpg 14 0.297
+[33;20m2026-12-02 13:33:57,900 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+171 animals/0063/0630.jpg 15 0.226
+[33;20m2026-12-02 13:33:58,150 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+172 animals/0416/1175.jpg 30 0.331
+[33;20m2026-12-02 13:33:58,490 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+173 animals/0269/1463.jpg 5 0.176
+[33;20m2026-12-02 13:33:58,696 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+174 animals/0125/1056.jpg 2 0.291
+[33;20m2026-12-02 13:33:59,005 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+175 animals/0180/1038.jpg 2 0.31
+[33;20m2026-12-02 13:33:59,323 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+176 animals/0269/1466.jpg 1 0.17
+[33;20m2026-12-02 13:33:59,502 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+177 animals/0411/1825.jpg 4 0.185
+[33;20m2026-12-02 13:33:59,691 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+178 animals/0000/0252.jpg 9 0.068
+[33;20m2026-12-02 13:33:59,770 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+179 animals/0318/1730.jpg 5 0.179
+[33;20m2026-12-02 13:33:59,977 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+180 animals/0167/1870.jpg 19 0.313
+[33;20m2026-12-02 13:34:00,315 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+181 animals/0308/0109.jpg 6 0.285
+[33;20m2026-12-02 13:34:00,609 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+182 animals/0035/0425.jpg 11 0.168
+[33;20m2026-12-02 13:34:00,806 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+183 animals/0125/1173.jpg 12 0.328
+[33;20m2026-12-02 13:34:01,141 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+184 animals/0015/0566.jpg 16 0.175
+[33;20m2026-12-02 13:34:01,326 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+185 animals/0295/0000.jpg 2 0.168
+[33;20m2026-12-02 13:34:01,514 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+186 animals/0063/1562.jpg 6 0.299
+[33;20m2026-12-02 13:34:01,819 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+187 animals/0234/0174.jpg 11 0.121
+[33;20m2026-12-02 13:34:01,961 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+188 animals/0172/0589.jpg 8 0.321
+[33;20m2026-12-02 13:34:02,307 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+189 animals/0304/1612.jpg 12 0.31
+[33;20m2026-12-02 13:34:02,638 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+190 animals/0125/1278.jpg 23 0.336
+[33;20m2026-12-02 13:34:02,982 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+191 animals/0311/0006.jpg 6 0.166
+[33;20m2026-12-02 13:34:03,157 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+192 animals/0028/1003.jpg 8 0.125
+[33;20m2026-12-02 13:34:03,302 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+193 animals/0172/0595.jpg 10 0.315
+[33;20m2026-12-02 13:34:03,623 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+194 animals/0414/0602.jpg 4 0.159
+[33;20m2026-12-02 13:34:03,802 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+195 animals/0063/0425.jpg 18 0.319
+[33;20m2026-12-02 13:34:04,139 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+196 animals/0106/0662.jpg 12 0.22
+[33;20m2026-12-02 13:34:04,380 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+197 animals/0143/0689.jpg 3 0.291
+[33;20m2026-12-02 13:34:04,684 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+198 animals/0159/1758.jpg 5 0.189
+[33;20m2026-12-02 13:34:04,899 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+199 animals/0416/1326.jpg 6 0.334
+[33;20m2026-12-02 13:34:05,258 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+200 animals/0183/1348.jpg 3 0.308
+[33;20m2026-12-02 13:34:05,585 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+201 animals/0299/1215.jpg 19 0.348
+[33;20m2026-12-02 13:34:05,946 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+202 animals/0330/0306.jpg 1 0.132
+[33;20m2026-12-02 13:34:06,107 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+203 animals/0180/0694.jpg 6 0.305
+[33;20m2026-12-02 13:34:06,428 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+204 animals/0063/0487.jpg 23 0.335
+[33;20m2026-12-02 13:34:06,770 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+205 animals/0015/0532.jpg 16 0.182
+[33;20m2026-12-02 13:34:06,963 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+206 animals/0035/0459.jpg 4 0.165
+[33;20m2026-12-02 13:34:07,150 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+207 animals/0299/1434.jpg 4 0.296
+[33;20m2026-12-02 13:34:07,459 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+208 animals/0219/0898.jpg 1 0.166
+[33;20m2026-12-02 13:34:07,632 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+209 animals/0015/0441.jpg 10 0.165
+[33;20m2026-12-02 13:34:07,803 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+210 animals/0415/1523.jpg 7 0.173
+[33;20m2026-12-02 13:34:08,004 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+211 animals/0143/1214.jpg 1 0.281
+[33;20m2026-12-02 13:34:08,304 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+212 animals/0174/0080.jpg 4 0.304
+[33;20m2026-12-02 13:34:08,638 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+213 animals/0475/0405.jpg 2 0.268
+[33;20m2026-12-02 13:34:08,924 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+214 animals/0163/1775.jpg 4 0.301
+[33;20m2026-12-02 13:34:09,251 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+215 animals/0416/1067.jpg 1 0.298
+[33;20m2026-12-02 13:34:09,568 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+216 animals/0175/1676.jpg 0 0.31
+[33;20m2026-12-02 13:34:09,880 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+217 animals/0000/0237.jpg 1 0.065
+[33;20m2026-12-02 13:34:09,966 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+218 animals/0471/0733.jpg 2 0.319
+[33;20m2026-12-02 13:34:10,305 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+219 animals/0176/0994.jpg 3 0.275
+[33;20m2026-12-02 13:34:10,601 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+220 animals/0143/0850.jpg 0 0.31
+[33;20m2026-12-02 13:34:10,929 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+221 animals/0470/0312.jpg 2 0.292
+[33;20m2026-12-02 13:34:11,291 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+222 animals/0041/1179.jpg 3 0.355
+[33;20m2026-12-02 13:34:11,657 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+223 animals/0329/1894.jpg 1 0.162
+[33;20m2026-12-02 13:34:11,840 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+224 animals/0468/1613.jpg 3 0.309
+[33;20m2026-12-02 13:34:12,157 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+225 animals/0001/0707.jpg 2 0.16
+[33;20m2026-12-02 13:34:12,346 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+226 animals/0174/1071.jpg 4 0.323
+[33;20m2026-12-02 13:34:12,688 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+227 animals/0161/0118.jpg 1 0.308
+[33;20m2026-12-02 13:34:13,008 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+228 animals/0106/0078.jpg 4 0.172
+[33;20m2026-12-02 13:34:13,201 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+229 animals/0167/1183.jpg 2 0.261
+[33;20m2026-12-02 13:34:13,481 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+230 animals/0176/1015.jpg 3 0.292
+[33;20m2026-12-02 13:34:13,780 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+231 animals/0336/0257.jpg 1 0.157
+[33;20m2026-12-02 13:34:13,957 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+232 animals/0176/0991.jpg 6 0.33
+[33;20m2026-12-02 13:34:14,305 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+233 animals/0469/0866.jpg 2 0.263
+[33;20m2026-12-02 13:34:14,647 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+234 animals/0030/1530.jpg 2 0.361
+[33;20m2026-12-02 13:34:15,026 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+235 animals/0470/0498.jpg 1 0.303
+[33;20m2026-12-02 13:34:15,349 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+236 animals/0181/0765.jpg 3 0.31
+[33;20m2026-12-02 13:34:15,687 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+237 animals/0470/0515.jpg 2 0.3
+[33;20m2026-12-02 13:34:16,010 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+238 animals/0304/1053.jpg 2 0.288
+[33;20m2026-12-02 13:34:16,318 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+239 animals/0163/1799.jpg 2 0.328
+[33;20m2026-12-02 13:34:16,666 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+240 animals/0182/0780.jpg 1 0.321
+[33;20m2026-12-02 13:34:17,016 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+241 animals/0515/0019.jpg 9 0.315
+[33;20m2026-12-02 13:34:17,350 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+242 animals/0182/0723.jpg 3 0.289
+[33;20m2026-12-02 13:34:17,667 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+243 animals/0142/1603.jpg 2 0.304
+[33;20m2026-12-02 13:34:17,983 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+244 animals/0106/0087.jpg 3 0.214
+[33;20m2026-12-02 13:34:18,209 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+245 animals/0106/0101.jpg 1 0.208
+[33;20m2026-12-02 13:34:18,454 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+246 animals/0142/1319.jpg 1 0.297
+[33;20m2026-12-02 13:34:18,828 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+247 animals/0326/1998.jpg 0 0.935
+[33;20m2026-12-02 13:34:19,761 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+248 animals/0472/1145.jpg 3 0.278
+[33;20m2026-12-02 13:34:20,066 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+249 animals/0182/0725.jpg 2 0.307
+[33;20m2026-12-02 13:34:20,397 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+250 animals/0426/0095.jpg 1 0.301
+[33;20m2026-12-02 13:34:20,717 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+251 animals/0472/1643.jpg 4 0.316
+[33;20m2026-12-02 13:34:21,062 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+252 animals/0159/0283.jpg 1 0.309
+[33;20m2026-12-02 13:34:21,391 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+253 animals/0165/1183.jpg 2 0.319
+[33;20m2026-12-02 13:34:21,784 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+254 animals/0041/0284.jpg 3 0.37
+[33;20m2026-12-02 13:34:22,204 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+255 animals/0184/1180.jpg 25 0.638
+[33;20m2026-12-02 13:34:22,867 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+256 animals/0142/1945.jpg 2 0.299
+[33;20m2026-12-02 13:34:23,187 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+257 animals/0162/0630.jpg 1 0.306
+[33;20m2026-12-02 13:34:23,522 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+258 animals/0149/1017.jpg 1 0.297
+[33;20m2026-12-02 13:34:23,895 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+259 animals/0326/1799.jpg 3 0.949
+[33;20m2026-12-02 13:34:24,842 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+260 animals/0181/1283.jpg 2 0.297
+[33;20m2026-12-02 13:34:25,352 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+261 animals/0083/0012.jpg 6 0.327
+[33;20m2026-12-02 13:34:25,698 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+262 animals/0470/1971.jpg 2 0.281
+[33;20m2026-12-02 13:34:26,028 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+263 animals/0368/0028.jpg 1 0.286
+[33;20m2026-12-02 13:34:26,334 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+264 animals/0001/1500.jpg 1 0.298
+[33;20m2026-12-02 13:34:26,653 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+265 animals/0471/0453.jpg 2 0.312
+[33;20m2026-12-02 13:34:26,984 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+266 animals/0178/1622.jpg 6 0.329
+[33;20m2026-12-02 13:34:27,326 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+267 animals/0106/0184.jpg 5 0.216
+[33;20m2026-12-02 13:34:27,565 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+268 animals/0181/0764.jpg 3 0.278
+[33;20m2026-12-02 13:34:27,864 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+269 animals/0400/1684.jpg 5 0.232
+[33;20m2026-12-02 13:34:28,117 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+270 animals/0181/0933.jpg 5 0.308
+[33;20m2026-12-02 13:34:28,446 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+271 animals/0176/0995.jpg 3 0.292
+[33;20m2026-12-02 13:34:28,762 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+272 animals/0190/0665.jpg 3 0.305
+[33;20m2026-12-02 13:34:29,099 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+273 animals/0475/0320.jpg 3 0.303
+[33;20m2026-12-02 13:34:29,414 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+274 animals/0055/0766.jpg 0 0.205
+[33;20m2026-12-02 13:34:29,641 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+275 animals/0142/1006.jpg 2 0.329
+[33;20m2026-12-02 13:34:30,002 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+276 animals/0083/0008.jpg 6 0.328
+[33;20m2026-12-02 13:34:30,348 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+277 animals/0469/1847.jpg 2 0.266
+[33;20m2026-12-02 13:34:30,621 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+278 animals/0411/1809.jpg 1 0.168
+[33;20m2026-12-02 13:34:30,822 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+279 animals/0159/0941.jpg 1 0.295
+[33;20m2026-12-02 13:34:31,144 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+280 animals/0125/0212.jpg 2 0.279
+[33;20m2026-12-02 13:34:31,445 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+281 animals/0180/1212.jpg 0 0.307
+[33;20m2026-12-02 13:34:31,772 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+282 animals/0473/0136.jpg 5 0.328
+[33;20m2026-12-02 13:34:32,120 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+283 animals/0181/1315.jpg 2 0.304
+[33;20m2026-12-02 13:34:32,465 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+284 animals/0381/0684.jpg 3 0.515
+[33;20m2026-12-02 13:34:33,001 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+285 animals/0472/0491.jpg 5 0.288
+[33;20m2026-12-02 13:34:33,313 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+286 animals/0180/1070.jpg 3 0.309
+[33;20m2026-12-02 13:34:33,627 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+287 animals/0265/0272.jpg 4 0.173
+[33;20m2026-12-02 13:34:33,825 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+288 animals/0473/1062.jpg 0 0.28
+[33;20m2026-12-02 13:34:34,123 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+289 animals/0409/0368.jpg 4 0.23
+[33;20m2026-12-02 13:34:34,376 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+290 animals/0513/0632.jpg 1 0.302
+[33;20m2026-12-02 13:34:34,706 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+291 animals/0515/1457.jpg 1 0.304
+[33;20m2026-12-02 13:34:35,029 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+292 animals/0181/0934.jpg 4 0.32
+[33;20m2026-12-02 13:34:35,379 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+293 animals/0184/0554.jpg 9 0.312
+[33;20m2026-12-02 13:34:35,697 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+294 animals/0336/0064.jpg 2 0.163
+[33;20m2026-12-02 13:34:35,882 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+295 animals/0486/0384.jpg 5 0.273
+[33;20m2026-12-02 13:34:36,180 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+296 animals/0149/0845.jpg 2 0.296
+[33;20m2026-12-02 13:34:36,497 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+297 animals/0486/0477.jpg 3 0.309
+[33;20m2026-12-02 13:34:36,826 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+298 animals/0180/1069.jpg 3 0.273
+[33;20m2026-12-02 13:34:37,122 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+299 animals/0471/0457.jpg 2 0.308
+[33;20m2026-12-02 13:34:37,450 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+300 animals/0142/1956.jpg 2 0.318
+[33;20m2026-12-02 13:34:37,860 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+301 animals/0036/0728.jpg 3 1.166
+[33;20m2026-12-02 13:34:39,006 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+302 animals/0001/0880.jpg 1 0.047
+[33;20m2026-12-02 13:34:39,083 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+303 animals/0470/1604.jpg 4 0.321
+[33;20m2026-12-02 13:34:39,430 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+304 animals/0143/1189.jpg 7 0.314
+[33;20m2026-12-02 13:34:39,762 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+305 animals/0180/1253.jpg 2 0.289
+[33;20m2026-12-02 13:34:40,070 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+306 animals/0469/0365.jpg 4 0.293
+[33;20m2026-12-02 13:34:40,381 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+307 animals/0469/1850.jpg 2 0.309
+[33;20m2026-12-02 13:34:40,710 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+308 animals/0181/0867.jpg 4 0.304
+[33;20m2026-12-02 13:34:41,035 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+309 animals/0515/0499.jpg 2 0.333
+[33;20m2026-12-02 13:34:41,388 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+310 animals/0161/1044.jpg 1 0.292
+[33;20m2026-12-02 13:34:41,698 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+311 animals/0469/0986.jpg 5 0.255
+[33;20m2026-12-02 13:34:41,971 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+312 animals/0362/1395.jpg 3 0.314
+[33;20m2026-12-02 13:34:42,304 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+313 animals/0157/1303.jpg 3 0.273
+[33;20m2026-12-02 13:34:42,597 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+314 animals/0180/0934.jpg 1 0.282
+[33;20m2026-12-02 13:34:42,898 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+315 animals/0158/0458.jpg 3 0.303
+[33;20m2026-12-02 13:34:43,220 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+316 animals/0062/1014.jpg 1 0.315
+[33;20m2026-12-02 13:34:43,565 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+317 animals/0143/1262.jpg 1 0.301
+[33;20m2026-12-02 13:34:43,872 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+318 animals/0335/1994.jpg 2 0.161
+[33;20m2026-12-02 13:34:44,059 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+319 animals/0472/0170.jpg 2 0.31
+[33;20m2026-12-02 13:34:44,391 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+320 animals/0427/0590.jpg 5 0.303
+[33;20m2026-12-02 13:34:44,719 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+321 animals/0170/1782.jpg 6 0.299
+[33;20m2026-12-02 13:34:45,040 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+322 animals/0473/0126.jpg 8 0.302
+[33;20m2026-12-02 13:34:45,360 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+323 animals/0469/1885.jpg 2 0.296
+[33;20m2026-12-02 13:34:45,676 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+324 animals/0180/1259.jpg 8 0.308
+[33;20m2026-12-02 13:34:46,006 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+325 animals/0471/0466.jpg 2 0.309
+[33;20m2026-12-02 13:34:46,352 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+326 animals/0476/0851.jpg 2 0.3
+[33;20m2026-12-02 13:34:46,673 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+327 animals/0143/1193.jpg 5 0.307
+[33;20m2026-12-02 13:34:47,000 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+328 animals/0159/0945.jpg 1 0.303
+[33;20m2026-12-02 13:34:47,316 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+329 animals/0467/0483.jpg 0 0.146
+[33;20m2026-12-02 13:34:47,481 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+330 animals/0362/1396.jpg 3 0.254
+[33;20m2026-12-02 13:34:47,753 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+331 animals/0469/0409.jpg 2 0.3
+[33;20m2026-12-02 13:34:48,061 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+332 animals/0294/1689.jpg 2 0.136
+[33;20m2026-12-02 13:34:48,213 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+333 animals/0478/0549.jpg 5 0.239
+[33;20m2026-12-02 13:34:48,482 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+334 animals/0475/1364.jpg 2 0.291
+[33;20m2026-12-02 13:34:48,791 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+335 animals/0470/1252.jpg 3 0.294
+[33;20m2026-12-02 13:34:49,105 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+336 animals/0180/1209.jpg 1 0.3
+[33;20m2026-12-02 13:34:49,423 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+337 animals/0475/0910.jpg 3 0.307
+[33;20m2026-12-02 13:34:49,752 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+338 animals/0331/1747.jpg 4 0.315
+[33;20m2026-12-02 13:34:50,085 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+339 animals/0472/0436.jpg 6 0.314
+[33;20m2026-12-02 13:34:50,419 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+340 animals/0181/0067.jpg 1 0.282
+[33;20m2026-12-02 13:34:50,790 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+341 animals/0036/0933.jpg 6 1.17
+[33;20m2026-12-02 13:34:51,967 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+342 animals/0143/1174.jpg 1 0.317
+[33;20m2026-12-02 13:34:52,315 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+343 animals/0160/1115.jpg 0 0.303
+[33;20m2026-12-02 13:34:52,637 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+344 animals/0152/1145.jpg 2 0.309
+[33;20m2026-12-02 13:34:52,966 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+345 animals/0167/1195.jpg 4 0.288
+[33;20m2026-12-02 13:34:53,273 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+346 animals/0486/0395.jpg 4 0.266
+[33;20m2026-12-02 13:34:53,560 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+347 animals/0513/0633.jpg 1 0.268
+[33;20m2026-12-02 13:34:53,848 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+348 animals/0149/0857.jpg 3 0.306
+[33;20m2026-12-02 13:34:54,180 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+349 animals/0480/0597.jpg 2 0.316
+[33;20m2026-12-02 13:34:54,516 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+350 animals/0331/1644.jpg 4 0.324
+[33;20m2026-12-02 13:34:54,861 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+351 animals/0515/0604.jpg 5 0.3
+[33;20m2026-12-02 13:34:55,180 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+352 animals/0471/0745.jpg 3 0.315
+[33;20m2026-12-02 13:34:55,519 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+353 animals/0467/1049.jpg 4 0.181
+[33;20m2026-12-02 13:34:55,720 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+354 animals/0001/1558.jpg 2 0.303
+[33;20m2026-12-02 13:34:56,041 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+355 animals/0470/0316.jpg 4 0.275
+[33;20m2026-12-02 13:34:56,335 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+356 animals/0469/0981.jpg 6 0.293
+[33;20m2026-12-02 13:34:56,703 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+357 animals/0334/1773.jpg 5 0.37
+[33;20m2026-12-02 13:34:57,080 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+358 animals/0310/1873.jpg 4 0.161
+[33;20m2026-12-02 13:34:57,272 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+359 animals/0159/1764.jpg 3 0.29
+[33;20m2026-12-02 13:34:57,582 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+360 animals/0142/1341.jpg 2 0.299
+[33;20m2026-12-02 13:34:57,899 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+361 animals/0514/1752.jpg 3 0.294
+[33;20m2026-12-02 13:34:58,201 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+362 animals/0264/1328.jpg 2 0.153
+[33;20m2026-12-02 13:34:58,363 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+363 animals/0195/1964.jpg 2 0.169
+[33;20m2026-12-02 13:34:58,553 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+364 animals/0161/0109.jpg 3 0.324
+[33;20m2026-12-02 13:34:58,888 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+365 animals/0052/1765.jpg 10 0.158
+[33;20m2026-12-02 13:34:59,067 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+366 animals/0142/1864.jpg 3 0.285
+[33;20m2026-12-02 13:34:59,371 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+367 animals/0472/1648.jpg 4 0.28
+[33;20m2026-12-02 13:34:59,685 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+368 animals/0468/0044.jpg 5 0.35
+[33;20m2026-12-02 13:35:00,042 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+369 animals/0196/0254.jpg 3 0.162
+[33;20m2026-12-02 13:35:00,222 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+370 animals/0486/0359.jpg 10 0.338
+[33;20m2026-12-02 13:35:00,577 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+371 animals/0486/1058.jpg 11 0.338
+[33;20m2026-12-02 13:35:01,000 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+372 animals/0326/0371.jpg 8 1.17
+[33;20m2026-12-02 13:35:02,168 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+373 animals/0300/1636.jpg 9 0.33
+[33;20m2026-12-02 13:35:02,527 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+374 animals/0175/0344.jpg 3 0.315
+[33;20m2026-12-02 13:35:02,859 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+375 animals/0472/0526.jpg 5 0.293
+[33;20m2026-12-02 13:35:03,171 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+376 animals/0471/0128.jpg 2 0.299
+[33;20m2026-12-02 13:35:03,487 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+377 animals/0460/1608.jpg 8 0.309
+[33;20m2026-12-02 13:35:03,801 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+378 animals/0325/1385.jpg 3 0.176
+[33;20m2026-12-02 13:35:03,999 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+379 animals/0178/1746.jpg 3 0.303
+[33;20m2026-12-02 13:35:04,311 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+380 animals/0324/0821.jpg 2 0.181
+[33;20m2026-12-02 13:35:04,502 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+381 animals/0294/1035.jpg 2 0.124
+[33;20m2026-12-02 13:35:04,645 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+382 animals/0471/1731.jpg 4 0.284
+[33;20m2026-12-02 13:35:04,948 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+383 animals/0483/1142.jpg 13 0.285
+[33;20m2026-12-02 13:35:05,240 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+384 animals/0330/0227.jpg 4 0.146
+[33;20m2026-12-02 13:35:05,396 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+385 animals/0003/0007.jpg 3 0.153
+[33;20m2026-12-02 13:35:05,570 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+386 animals/0470/1130.jpg 6 0.326
+[33;20m2026-12-02 13:35:05,912 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+387 animals/0484/0536.jpg 8 0.314
+[33;20m2026-12-02 13:35:06,237 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+388 animals/0340/0871.jpg 2 0.205
+[33;20m2026-12-02 13:35:06,451 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+389 animals/0319/1614.jpg 6 0.177
+[33;20m2026-12-02 13:35:06,650 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+390 animals/0169/0874.jpg 6 0.322
+[33;20m2026-12-02 13:35:06,984 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+391 animals/0479/1369.jpg 5 0.258
+[33;20m2026-12-02 13:35:07,258 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+392 animals/0484/0538.jpg 7 0.3
+[33;20m2026-12-02 13:35:07,578 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+393 animals/0462/1271.jpg 7 0.31
+[33;20m2026-12-02 13:35:07,977 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+394 animals/0036/0747.jpg 2 1.196
+[33;20m2026-12-02 13:35:09,171 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+395 animals/0469/1205.jpg 2 0.311
+[33;20m2026-12-02 13:35:09,506 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+396 animals/0468/1169.jpg 2 0.178
+[33;20m2026-12-02 13:35:09,711 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+397 animals/0003/0523.jpg 5 0.328
+[33;20m2026-12-02 13:35:10,056 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+398 animals/0177/1887.jpg 3 0.244
+[33;20m2026-12-02 13:35:10,324 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+399 animals/0015/1014.jpg 1 0.271
+[33;20m2026-12-02 13:35:10,627 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+400 animals/0467/0863.jpg 3 0.298
+[33;20m2026-12-02 13:35:11,002 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+401 animals/0334/1755.jpg 5 0.377
+[33;20m2026-12-02 13:35:11,387 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+402 animals/0295/0007.jpg 4 0.16
+[33;20m2026-12-02 13:35:11,564 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+403 animals/0174/1855.jpg 7 0.322
+[33;20m2026-12-02 13:35:11,969 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+404 animals/0036/0077.jpg 3 0.969
+[33;20m2026-12-02 13:35:12,942 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+405 animals/0468/0236.jpg 3 0.155
+[33;20m2026-12-02 13:35:13,130 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+406 animals/0015/0987.jpg 2 0.286
+[33;20m2026-12-02 13:35:13,427 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+407 animals/0052/1762.jpg 6 0.198
+[33;20m2026-12-02 13:35:13,659 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+408 animals/0037/1034.jpg 1 0.297
+[33;20m2026-12-02 13:35:13,966 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+409 animals/0329/1972.jpg 0 0.152
+[33;20m2026-12-02 13:35:14,189 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+410 animals/0041/0834.jpg 13 0.412
+[33;20m2026-12-02 13:35:14,619 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+411 animals/0175/0338.jpg 5 0.315
+[33;20m2026-12-02 13:35:14,954 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+412 animals/0143/0239.jpg 3 0.309
+[33;20m2026-12-02 13:35:15,347 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+413 animals/0001/1759.jpg 7 0.374
+[33;20m2026-12-02 13:35:15,746 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+414 animals/0015/1167.jpg 0 0.255
+[33;20m2026-12-02 13:35:16,014 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+415 animals/0401/1971.jpg 9 0.207
+[33;20m2026-12-02 13:35:16,234 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+416 animals/0330/0230.jpg 2 0.142
+[33;20m2026-12-02 13:35:16,395 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+417 animals/0149/1033.jpg 5 0.316
+[33;20m2026-12-02 13:35:16,719 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+418 animals/0293/1864.jpg 3 0.182
+[33;20m2026-12-02 13:35:16,920 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+419 animals/0469/0027.jpg 4 0.322
+[33;20m2026-12-02 13:35:17,246 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+420 animals/0411/1685.jpg 1 0.154
+[33;20m2026-12-02 13:35:17,420 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+421 animals/0180/1414.jpg 13 0.336
+[33;20m2026-12-02 13:35:17,783 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+422 animals/0525/1783.jpg 4 0.177
+[33;20m2026-12-02 13:35:17,985 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+423 animals/0467/0311.jpg 3 0.161
+[33;20m2026-12-02 13:35:18,155 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+424 animals/0356/0688.jpg 7 0.176
+[33;20m2026-12-02 13:35:18,352 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+425 animals/0143/1028.jpg 7 0.292
+[33;20m2026-12-02 13:35:18,662 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+426 animals/0486/0408.jpg 6 0.277
+[33;20m2026-12-02 13:35:18,972 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+427 animals/0393/1419.jpg 2 0.496
+[33;20m2026-12-02 13:35:19,486 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+428 animals/0157/1573.jpg 2 0.311
+[33;20m2026-12-02 13:35:19,815 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+429 animals/0175/0343.jpg 6 0.314
+[33;20m2026-12-02 13:35:20,136 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+430 animals/0336/0055.jpg 0 0.152
+[33;20m2026-12-02 13:35:20,308 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+431 animals/0180/1072.jpg 2 0.304
+[33;20m2026-12-02 13:35:20,629 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+432 animals/0427/0500.jpg 10 0.326
+[33;20m2026-12-02 13:35:21,025 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+433 animals/0041/0922.jpg 9 0.408
+[33;20m2026-12-02 13:35:21,458 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+434 animals/0039/0321.jpg 2 0.259
+[33;20m2026-12-02 13:35:21,736 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+435 animals/0480/0589.jpg 3 0.284
+[33;20m2026-12-02 13:35:22,035 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+436 animals/0409/0356.jpg 7 0.264
+[33;20m2026-12-02 13:35:22,316 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+437 animals/0176/0855.jpg 8 0.362
+[33;20m2026-12-02 13:35:22,685 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+438 animals/0235/1961.jpg 4 0.175
+[33;20m2026-12-02 13:35:22,869 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+439 animals/0265/0300.jpg 2 0.182
+[33;20m2026-12-02 13:35:23,071 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+440 animals/0181/0941.jpg 2 0.322
+[33;20m2026-12-02 13:35:23,412 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+441 animals/0165/1258.jpg 1 0.305
+[33;20m2026-12-02 13:35:23,739 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+442 animals/0469/0607.jpg 3 0.305
+[33;20m2026-12-02 13:35:24,085 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+443 animals/0393/1533.jpg 2 0.484
+[33;20m2026-12-02 13:35:24,571 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+444 animals/0348/1854.jpg 5 0.136
+[33;20m2026-12-02 13:35:24,727 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+445 animals/0142/1838.jpg 6 0.349
+[33;20m2026-12-02 13:35:25,147 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+446 animals/0036/0162.jpg 0 1.108
+[33;20m2026-12-02 13:35:26,242 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+447 animals/0294/0112.jpg 3 0.171
+[33;20m2026-12-02 13:35:26,435 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+448 animals/0514/1969.jpg 4 0.34
+[33;20m2026-12-02 13:35:26,798 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+449 animals/0470/0928.jpg 3 0.273
+[33;20m2026-12-02 13:35:27,090 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+450 animals/0181/1302.jpg 4 0.311
+[33;20m2026-12-02 13:35:27,434 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+451 animals/0467/1995.jpg 4 0.266
+[33;20m2026-12-02 13:35:27,703 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+452 animals/0000/0754.jpg 1 0.063
+[33;20m2026-12-02 13:35:27,784 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+453 animals/0143/0871.jpg 6 0.319
+[33;20m2026-12-02 13:35:28,123 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+454 animals/0480/1527.jpg 6 0.324
+[33;20m2026-12-02 13:35:28,465 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+455 animals/0469/1704.jpg 2 0.324
+[33;20m2026-12-02 13:35:28,808 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+456 animals/0124/1954.jpg 2 0.322
+[33;20m2026-12-02 13:35:29,138 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+457 animals/0294/1038.jpg 2 0.171
+[33;20m2026-12-02 13:35:29,326 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+458 animals/0452/1423.jpg 3 0.282
+[33;20m2026-12-02 13:35:29,621 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+459 animals/0061/1229.jpg 4 0.2
+[33;20m2026-12-02 13:35:29,842 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+460 animals/0090/0904.jpg 4 0.291
+[33;20m2026-12-02 13:35:30,157 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+461 animals/0015/1010.jpg 1 0.302
+[33;20m2026-12-02 13:35:30,480 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+462 animals/0169/0845.jpg 6 0.303
+[33;20m2026-12-02 13:35:30,789 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+463 animals/0196/0248.jpg 0 0.153
+[33;20m2026-12-02 13:35:30,951 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+464 animals/0225/1434.jpg 6 0.183
+[33;20m2026-12-02 13:35:31,153 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+465 animals/0158/0611.jpg 2 0.286
+[33;20m2026-12-02 13:35:31,451 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+466 animals/0219/0806.jpg 2 0.209
+[33;20m2026-12-02 13:35:31,665 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+467 animals/0415/1331.jpg 3 0.18
+[33;20m2026-12-02 13:35:31,866 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+468 animals/0331/1694.jpg 2 0.312
+[33;20m2026-12-02 13:35:32,193 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+469 animals/0483/1139.jpg 14 0.306
+[33;20m2026-12-02 13:35:32,513 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+470 animals/0484/0562.jpg 7 0.347
+[33;20m2026-12-02 13:35:32,869 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+471 animals/0294/1710.jpg 4 0.176
+[33;20m2026-12-02 13:35:33,119 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+472 animals/0030/0549.jpg 15 0.365
+[33;20m2026-12-02 13:35:33,491 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+473 animals/0293/1843.jpg 2 0.155
+[33;20m2026-12-02 13:35:33,725 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+474 animals/0328/0812.jpg 2 1.184
+[33;20m2026-12-02 13:35:34,906 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+475 animals/0182/0716.jpg 4 0.294
+[33;20m2026-12-02 13:35:35,241 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+476 animals/0088/0534.jpg 6 0.327
+[33;20m2026-12-02 13:35:35,575 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+477 animals/0236/0146.jpg 5 0.165
+[33;20m2026-12-02 13:35:35,752 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+478 animals/0467/1549.jpg 1 0.146
+[33;20m2026-12-02 13:35:35,919 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+479 animals/0469/0378.jpg 2 0.277
+[33;20m2026-12-02 13:35:36,215 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+480 animals/0469/1883.jpg 3 0.293
+[33;20m2026-12-02 13:35:36,520 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+481 animals/0177/0270.jpg 2 0.186
+[33;20m2026-12-02 13:35:36,729 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+482 animals/0525/1800.jpg 7 0.171
+[33;20m2026-12-02 13:35:36,921 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+483 animals/0470/1939.jpg 2 0.306
+[33;20m2026-12-02 13:35:37,308 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+484 animals/0334/1792.jpg 4 0.4
+[33;20m2026-12-02 13:35:37,726 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+485 animals/0106/0820.jpg 3 0.178
+[33;20m2026-12-02 13:35:37,910 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+486 animals/0324/0794.jpg 3 0.16
+[33;20m2026-12-02 13:35:38,101 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+487 animals/0183/0795.jpg 3 0.318
+[33;20m2026-12-02 13:35:38,444 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+488 animals/0468/0637.jpg 3 0.18
+[33;20m2026-12-02 13:35:38,633 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+489 animals/0196/0061.jpg 3 0.172
+[33;20m2026-12-02 13:35:38,836 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+490 animals/0512/0348.jpg 5 0.249
+[33;20m2026-12-02 13:35:39,116 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+491 animals/0142/1040.jpg 2 0.303
+[33;20m2026-12-02 13:35:39,439 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+492 animals/0149/0784.jpg 7 0.323
+[33;20m2026-12-02 13:35:39,782 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+493 animals/0305/1609.jpg 11 0.315
+[33;20m2026-12-02 13:35:40,127 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+494 animals/0525/1692.jpg 1 0.162
+[33;20m2026-12-02 13:35:40,291 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+495 animals/0330/1356.jpg 3 0.198
+[33;20m2026-12-02 13:35:40,497 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+496 animals/0415/1540.jpg 3 0.167
+[33;20m2026-12-02 13:35:40,687 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+497 animals/0462/1275.jpg 3 0.304
+[33;20m2026-12-02 13:35:40,998 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+498 animals/0225/1507.jpg 2 0.155
+[33;20m2026-12-02 13:35:41,166 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+499 animals/0329/1983.jpg 3 0.146
+[33;20m2026-12-02 13:35:41,320 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+500 animals/0225/1548.jpg 4 0.166
+[33;20m2026-12-02 13:35:41,507 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+501 animals/0425/1960.jpg 8 0.286
+[33;20m2026-12-02 13:35:41,883 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+502 animals/0035/1852.jpg 4 1.247
+[33;20m2026-12-02 13:35:43,118 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+503 animals/0264/1290.jpg 2 0.154
+[33;20m2026-12-02 13:35:43,303 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+504 animals/0359/1645.jpg 2 0.28
+[33;20m2026-12-02 13:35:43,589 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+505 animals/0310/1710.jpg 6 0.171
+[33;20m2026-12-02 13:35:43,785 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+506 animals/0416/1223.jpg 4 0.313
+[33;20m2026-12-02 13:35:44,120 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+507 animals/0467/0504.jpg 4 0.153
+[33;20m2026-12-02 13:35:44,375 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+508 animals/0036/0166.jpg 16 1.209
+[33;20m2026-12-02 13:35:45,581 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+509 animals/0050/0670.jpg 4 0.326
+[33;20m2026-12-02 13:35:45,915 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+510 animals/0294/0275.jpg 4 0.159
+[33;20m2026-12-02 13:35:46,089 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+511 animals/0479/1377.jpg 1 0.249
+[33;20m2026-12-02 13:35:46,372 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+512 animals/0038/0034.jpg 6 0.324
+[33;20m2026-12-02 13:35:46,703 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+513 animals/0336/0312.jpg 2 0.177
+[33;20m2026-12-02 13:35:46,887 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+514 animals/0415/1435.jpg 1 0.167
+[33;20m2026-12-02 13:35:47,065 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+515 animals/0235/1994.jpg 3 0.174
+[33;20m2026-12-02 13:35:47,260 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+516 animals/0125/0020.jpg 3 0.322
+[33;20m2026-12-02 13:35:47,621 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+517 animals/0468/0094.jpg 2 0.321
+[33;20m2026-12-02 13:35:47,962 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+518 animals/0331/1684.jpg 6 0.309
+[33;20m2026-12-02 13:35:48,293 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+519 animals/0416/1047.jpg 9 0.315
+[33;20m2026-12-02 13:35:48,625 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+520 animals/0478/0791.jpg 3 0.255
+[33;20m2026-12-02 13:35:48,898 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+521 animals/0106/0819.jpg 1 0.209
+[33;20m2026-12-02 13:35:49,190 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+522 animals/0326/0947.jpg 0 1.216
+[33;20m2026-12-02 13:35:50,397 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+523 animals/0329/0069.jpg 2 0.047
+[33;20m2026-12-02 13:35:50,459 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+524 animals/0003/0069.jpg 3 0.152
+[33;20m2026-12-02 13:35:50,690 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+525 animals/0030/1292.jpg 6 0.363
+[33;20m2026-12-02 13:35:51,080 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+526 animals/0040/0714.jpg 7 0.304
+[33;20m2026-12-02 13:35:51,396 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+527 animals/0045/0432.jpg 2 0.21
+[33;20m2026-12-02 13:35:51,626 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+528 animals/0125/1108.jpg 6 0.309
+[33;20m2026-12-02 13:35:51,966 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+529 animals/0142/1044.jpg 2 0.323
+[33;20m2026-12-02 13:35:52,314 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+530 animals/0480/0567.jpg 1 0.319
+[33;20m2026-12-02 13:35:52,667 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+531 animals/0039/0454.jpg 0 0.282
+[33;20m2026-12-02 13:35:52,960 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+532 animals/0466/1820.jpg 2 0.164
+[33;20m2026-12-02 13:35:53,152 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+533 animals/0481/1808.jpg 10 0.303
+[33;20m2026-12-02 13:35:53,473 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+534 animals/0168/0640.jpg 4 0.273
+[33;20m2026-12-02 13:35:53,898 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+535 animals/0326/0423.jpg 21 1.035
+[33;20m2026-12-02 13:35:54,938 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+536 animals/0177/1298.jpg 5 0.324
+[33;20m2026-12-02 13:35:55,300 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+537 animals/0161/0715.jpg 4 0.326
+[33;20m2026-12-02 13:35:55,653 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+538 animals/0142/1591.jpg 6 0.31
+[33;20m2026-12-02 13:35:56,029 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+539 animals/0041/0140.jpg 11 0.311
+[33;20m2026-12-02 13:35:56,379 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+540 animals/0399/1327.jpg 6 0.48
+[33;20m2026-12-02 13:35:56,872 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+541 animals/0480/1534.jpg 1 0.296
+[33;20m2026-12-02 13:35:57,234 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+542 animals/0040/1493.jpg 9 0.393
+[33;20m2026-12-02 13:35:57,650 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+543 animals/0038/0045.jpg 8 0.315
+[33;20m2026-12-02 13:35:57,976 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+544 animals/0180/1563.jpg 2 0.215
+[33;20m2026-12-02 13:35:58,210 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+545 animals/0473/1237.jpg 4 0.297
+[33;20m2026-12-02 13:35:58,517 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+546 animals/0035/0497.jpg 4 0.156
+[33;20m2026-12-02 13:35:58,689 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+547 animals/0225/1562.jpg 4 0.165
+[33;20m2026-12-02 13:35:58,891 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+548 animals/0069/0698.jpg 1 0.243
+[33;20m2026-12-02 13:35:59,140 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+549 animals/0035/0409.jpg 4 0.158
+[33;20m2026-12-02 13:35:59,319 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+550 animals/0159/0589.jpg 4 0.299
+[33;20m2026-12-02 13:35:59,646 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+551 animals/0142/1762.jpg 2 0.282
+[33;20m2026-12-02 13:35:59,947 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+552 animals/0125/0846.jpg 5 0.307
+[33;20m2026-12-02 13:36:00,296 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+553 animals/0391/1141.jpg 5 0.514
+[33;20m2026-12-02 13:36:00,843 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+554 animals/0039/0400.jpg 1 0.298
+[33;20m2026-12-02 13:36:01,142 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+555 animals/0000/1862.jpg 1 0.066
+[33;20m2026-12-02 13:36:01,228 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+556 animals/0475/1657.jpg 6 0.312
+[33;20m2026-12-02 13:36:01,547 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+557 animals/0335/0310.jpg 7 0.159
+[33;20m2026-12-02 13:36:01,737 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+558 animals/0142/1656.jpg 6 0.235
+[33;20m2026-12-02 13:36:01,991 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+559 animals/0473/0543.jpg 3 0.298
+[33;20m2026-12-02 13:36:02,295 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+560 animals/0411/1786.jpg 1 0.159
+[33;20m2026-12-02 13:36:02,485 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+561 animals/0512/0354.jpg 6 0.292
+[33;20m2026-12-02 13:36:02,784 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+562 animals/0324/0713.jpg 3 0.171
+[33;20m2026-12-02 13:36:02,993 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+563 animals/0476/0841.jpg 8 0.315
+[33;20m2026-12-02 13:36:03,327 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+564 animals/0125/1718.jpg 15 0.321
+[33;20m2026-12-02 13:36:03,655 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+565 animals/0269/1480.jpg 4 0.162
+[33;20m2026-12-02 13:36:03,837 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+566 animals/0172/0359.jpg 1 0.299
+[33;20m2026-12-02 13:36:04,142 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+567 animals/0233/1730.jpg 5 0.161
+[33;20m2026-12-02 13:36:04,329 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+568 animals/0466/1804.jpg 4 0.168
+[33;20m2026-12-02 13:36:04,508 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+569 animals/0294/1369.jpg 5 0.165
+[33;20m2026-12-02 13:36:04,697 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+570 animals/0486/1156.jpg 15 0.286
+[33;20m2026-12-02 13:36:04,992 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+571 animals/0336/1093.jpg 3 0.162
+[33;20m2026-12-02 13:36:05,179 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+572 animals/0099/1315.jpg 8 0.313
+[33;20m2026-12-02 13:36:05,510 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+573 animals/0156/1280.jpg 5 0.312
+[33;20m2026-12-02 13:36:05,851 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+574 animals/0143/0138.jpg 8 0.302
+[33;20m2026-12-02 13:36:06,178 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+575 animals/0174/0819.jpg 7 0.32
+[33;20m2026-12-02 13:36:06,523 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+576 animals/0142/1781.jpg 2 0.277
+[33;20m2026-12-02 13:36:06,827 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+577 animals/0065/0441.jpg 4 0.308
+[33;20m2026-12-02 13:36:07,164 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+578 animals/0165/0578.jpg 5 0.316
+[33;20m2026-12-02 13:36:07,499 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+579 animals/0401/1816.jpg 3 0.176
+[33;20m2026-12-02 13:36:07,759 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+580 animals/0036/0924.jpg 11 1.193
+[33;20m2026-12-02 13:36:08,999 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+581 animals/0326/1430.jpg 8 1.005
+[33;20m2026-12-02 13:36:10,006 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+582 animals/0301/0857.jpg 7 0.313
+[33;20m2026-12-02 13:36:10,351 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+583 animals/0002/1115.jpg 9 0.27
+[33;20m2026-12-02 13:36:10,649 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+584 animals/0142/1648.jpg 10 0.315
+[33;20m2026-12-02 13:36:10,995 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+585 animals/0169/0582.jpg 9 0.329
+[33;20m2026-12-02 13:36:11,332 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+586 animals/0034/0234.jpg 10 0.161
+[33;20m2026-12-02 13:36:11,514 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+587 animals/0058/0337.jpg 2 0.295
+[33;20m2026-12-02 13:36:11,839 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+588 animals/0174/0697.jpg 7 0.315
+[33;20m2026-12-02 13:36:12,183 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+589 animals/0165/0576.jpg 3 0.287
+[33;20m2026-12-02 13:36:12,489 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+590 animals/0143/0513.jpg 3 0.289
+[33;20m2026-12-02 13:36:12,800 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+591 animals/0015/1049.jpg 3 0.319
+[33;20m2026-12-02 13:36:13,138 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+592 animals/0172/0613.jpg 3 0.238
+[33;20m2026-12-02 13:36:13,404 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+593 animals/0159/1785.jpg 3 0.32
+[33;20m2026-12-02 13:36:13,728 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+594 animals/0414/0580.jpg 3 0.161
+[33;20m2026-12-02 13:36:13,919 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+595 animals/0481/1663.jpg 3 0.302
+[33;20m2026-12-02 13:36:14,291 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+596 animals/0040/1089.jpg 4 0.374
+[33;20m2026-12-02 13:36:14,690 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+597 animals/0125/0359.jpg 2 0.298
+[33;20m2026-12-02 13:36:15,010 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+598 animals/0480/1533.jpg 3 0.3
+[33;20m2026-12-02 13:36:15,319 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+599 animals/0213/1721.jpg 5 0.156
+[33;20m2026-12-02 13:36:15,486 - sahi - WARNING - Switching postprocess type/metric to NMS/IOU since model confidence threshold is low (0.05). (predict.py:325)[0m
+600 animals/0288/1992.jpg 2 0.15
+[HAMI-core Msg(395742:135939750040000:multiprocess_memory_limit.c:455)]: Calling exit handler 395742

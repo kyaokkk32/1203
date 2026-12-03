@@ -1,0 +1,30 @@
+[
+  {
+    "side": 256,
+    "fractions": [
+      0.2,
+      0.1
+    ],
+    "selected_base_at_cap": 8,
+    "validation_base_recall": 0.12540192926045016,
+    "validation_base_served": 199,
+    "mixed_roi_share": 0.75,
+    "validation_mix_grid": [
+      [
+        0.12282958199356915,
+        0.046875,
+        0.25
+      ],
+      [
+        0.13440514469453374,
+        0.040625,
+        0.5
+      ],
+      [
+        0.1562700964630225,
+        0.034375,
+        0.75
+      ]
+    ]
+  }
+]

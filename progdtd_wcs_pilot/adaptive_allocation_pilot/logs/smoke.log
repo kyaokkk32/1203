@@ -1,0 +1,55 @@
+[HAMI-core Msg(1488923:129179771634112:libvgpu.c:856)]: Initializing.....
+Creating new Ultralytics Settings v0.0.8 file ✅ 
+View Ultralytics Settings with 'yolo settings' or at '/mnt/proj/progdtd_wcs_pilot/adaptive_allocation_pilot/.ultralytics/Ultralytics/settings.json'
+Update Settings with 'yolo settings key=value', i.e. 'yolo settings runs_dir=path/to/dir'. For help see https://docs.ultralytics.com/usage/settings
+[HAMI-core Msg(1488923:129179771634112:libvgpu.c:878)]: Initialized
+[HAMI-core Msg(1488923:129179771634112:multiprocess_memory_limit.c:455)]: Calling exit handler 1488923
+[HAMI-core Msg(1489176:134525360198080:libvgpu.c:856)]: Initializing.....
+[HAMI-core Msg(1489176:134525360198080:libvgpu.c:878)]: Initialized
+[HAMI-core Msg(1489176:134525360198080:multiprocess_memory_limit.c:455)]: Calling exit handler 1489176
+[HAMI-core Msg(1489322:131554503107008:libvgpu.c:856)]: Initializing.....
+[HAMI-core Msg(1489322:131554503107008:libvgpu.c:878)]: Initialized
+/mnt/proj/progdtd/.venv/lib/python3.10/site-packages/torch/nn/modules/conv.py:459: UserWarning: Applied workaround for CuDNN issue, install nvrtc.so (Triggered internally at ../aten/src/ATen/native/cudnn/Conv_v8.cpp:80.)
+  return F.conv2d(input, weight, bias, self.stride,
+smoke 1 / 20 seconds 42.46
+[HAMI-core Msg(1489322:131554503107008:multiprocess_memory_limit.c:455)]: Calling exit handler 1489322
+[HAMI-core Msg(1490076:127059384803776:libvgpu.c:856)]: Initializing.....
+[HAMI-core Msg(1490076:127059384803776:libvgpu.c:878)]: Initialized
+/mnt/proj/progdtd/.venv/lib/python3.10/site-packages/torch/nn/modules/conv.py:459: UserWarning: Applied workaround for CuDNN issue, install nvrtc.so (Triggered internally at ../aten/src/ATen/native/cudnn/Conv_v8.cpp:80.)
+  return F.conv2d(input, weight, bias, self.stride,
+[HAMI-core Msg(1490449:135186959540672:libvgpu.c:856)]: Initializing.....
+[HAMI-core Warn(1490449:135186959540672:multiprocess_memory_limit.c:548)]: Kick dead proc 1490076
+[HAMI-core Msg(1490454:128323129217472:libvgpu.c:856)]: Initializing.....
+[HAMI-core Msg(1490460:131301695689152:libvgpu.c:856)]: Initializing.....
+[HAMI-core Msg(1490449:135186959540672:libvgpu.c:878)]: Initialized
+/mnt/proj/progdtd/.venv/lib/python3.10/site-packages/torch/nn/modules/conv.py:459: UserWarning: Applied workaround for CuDNN issue, install nvrtc.so (Triggered internally at ../aten/src/ATen/native/cudnn/Conv_v8.cpp:80.)
+  return F.conv2d(input, weight, bias, self.stride,
+[HAMI-core Msg(1490454:128323129217472:libvgpu.c:878)]: Initialized
+/mnt/proj/progdtd/.venv/lib/python3.10/site-packages/torch/nn/modules/conv.py:459: UserWarning: Applied workaround for CuDNN issue, install nvrtc.so (Triggered internally at ../aten/src/ATen/native/cudnn/Conv_v8.cpp:80.)
+  return F.conv2d(input, weight, bias, self.stride,
+[HAMI-core Msg(1490460:131301695689152:libvgpu.c:878)]: Initialized
+/mnt/proj/progdtd/.venv/lib/python3.10/site-packages/torch/nn/modules/conv.py:459: UserWarning: Applied workaround for CuDNN issue, install nvrtc.so (Triggered internally at ../aten/src/ATen/native/cudnn/Conv_v8.cpp:80.)
+  return F.conv2d(input, weight, bias, self.stride,
+smoke 1 / 20 seconds 30.98
+smoke 1 / 20 seconds 32.0
+smoke 1 / 20 seconds 30.9
+smoke 2 / 20 seconds 30.14
+smoke 2 / 20 seconds 29.79
+smoke 2 / 20 seconds 34.72
+smoke 3 / 20 seconds 30.05
+smoke 3 / 20 seconds 31.93
+smoke 3 / 20 seconds 32.91
+smoke 4 / 20 seconds 31.86
+smoke 4 / 20 seconds 33.01
+smoke 4 / 20 seconds 30.99
+smoke 5 / 20 seconds 33.05
+smoke 5 / 20 seconds 29.97
+smoke 5 / 20 seconds 30.49
+smoke 6 / 20 seconds 30.18
+smoke 6 / 20 seconds 32.98
+[HAMI-core Msg(1490460:131301695689152:multiprocess_memory_limit.c:455)]: Calling exit handler 1490460
+smoke 6 / 20 seconds 31.82
+smoke 7 / 20 seconds 31.21
+[HAMI-core Msg(1490449:135186959540672:multiprocess_memory_limit.c:455)]: Calling exit handler 1490449
+smoke 7 / 20 seconds 33.68
+[HAMI-core Msg(1490454:128323129217472:multiprocess_memory_limit.c:455)]: Calling exit handler 1490454

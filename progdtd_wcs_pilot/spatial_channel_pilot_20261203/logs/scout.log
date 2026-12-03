@@ -1,0 +1,9 @@
+[HAMI-core Msg(1186025:133011363742144:libvgpu.c:856)]: Initializing.....
+[HAMI-core Msg(1186025:133011363742144:libvgpu.c:878)]: Initialized
+model_scout val assigned 25 pending 25
+/mnt/proj/progdtd/.venv/lib/python3.10/site-packages/torch/nn/modules/conv.py:459: UserWarning: Applied workaround for CuDNN issue, install nvrtc.so (Triggered internally at ../aten/src/ATen/native/cudnn/Conv_v8.cpp:80.)
+  return F.conv2d(input, weight, bias, self.stride,
+model_scout val 10 / 25
+model_scout val 20 / 25
+model_scout val 25 / 25
+[HAMI-core Msg(1186025:133011363742144:multiprocess_memory_limit.c:455)]: Calling exit handler 1186025
