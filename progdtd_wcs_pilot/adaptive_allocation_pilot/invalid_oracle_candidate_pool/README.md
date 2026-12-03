@@ -1,0 +1,3 @@
+# 已作废的候选池排序中间结果
+
+这些文件的候选池混入了GT构造的oracle_gt状态，不能作为部署性能证据。保留用于溯源。正式结果从不含oracle候选的验证冻结重新生成，见根目录oracle_candidate_correction.json。前四轮报告的独立GT诊断不受影响。

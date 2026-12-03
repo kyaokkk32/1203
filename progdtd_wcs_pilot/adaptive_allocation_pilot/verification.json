@@ -1,0 +1,15 @@
+{
+  "cohorts": {
+    "smoke": 20,
+    "val": 200,
+    "test": 600,
+    "external": 87
+  },
+  "cumulative_prefix_replays": 12,
+  "integer_values_unchanged": true,
+  "packet_roundtrip": true,
+  "frozen_ranker_sha256": "a4c8306267a3665948fd11b7fdb9880b42a9273dbd9f6d72bc578a0d4c7df7b7",
+  "external_created_after_corrected_freeze": true,
+  "oracle_candidates_explicitly_filtered": true,
+  "sender_features_invariant_to_gt_hit_flags": true
+}

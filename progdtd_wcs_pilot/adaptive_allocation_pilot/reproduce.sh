@@ -28,4 +28,5 @@ p3=$!
 wait "$p1"
 wait "$p2"
 wait "$p3"
-"$py" final_report.py >>logs/final_report.log 2>&1
+./run.sh report
+./run.sh verify

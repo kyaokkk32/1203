@@ -1,0 +1,9 @@
+[HAMI-core Msg(1525998:131340808827328:libvgpu.c:856)]: Initializing.....
+[HAMI-core Msg(1525998:131340808827328:libvgpu.c:878)]: Initialized
+/mnt/proj/progdtd/.venv/lib/python3.10/site-packages/torch/nn/modules/conv.py:459: UserWarning: Applied workaround for CuDNN issue, install nvrtc.so (Triggered internally at ../aten/src/ATen/native/cudnn/Conv_v8.cpp:80.)
+  return F.conv2d(input, weight, bias, self.stride,
+external 5a2637c4-23d2-11e8-a6a3-ec086b02610b 13.3
+external 59af98ae-23d2-11e8-a6a3-ec086b02610b 12.64
+external 59d5b586-23d2-11e8-a6a3-ec086b02610b 13.16
+external 598307d3-23d2-11e8-a6a3-ec086b02610b 13.61
+external 597cd76a-23d2-11e8-a6a3-ec086b02610b 13.18

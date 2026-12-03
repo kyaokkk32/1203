@@ -1,0 +1,34 @@
+[HAMI-core Msg(1531225:125259148415424:libvgpu.c:856)]: Initializing.....
+[HAMI-core Msg(1531225:125259148415424:libvgpu.c:878)]: Initialized
+/mnt/proj/progdtd/.venv/lib/python3.10/site-packages/torch/nn/modules/conv.py:459: UserWarning: Applied workaround for CuDNN issue, install nvrtc.so (Triggered internally at ../aten/src/ATen/native/cudnn/Conv_v8.cpp:80.)
+  return F.conv2d(input, weight, bias, self.stride,
+external 5a16426e-23d2-11e8-a6a3-ec086b02610b 12.74
+external 5965a92d-23d2-11e8-a6a3-ec086b02610b 10.66
+external 596a4ea2-23d2-11e8-a6a3-ec086b02610b 11.49
+external 5a0c9c8a-23d2-11e8-a6a3-ec086b02610b 11.43
+external 59a17b40-23d2-11e8-a6a3-ec086b02610b 14.22
+external 59a17ba2-23d2-11e8-a6a3-ec086b02610b 13.28
+external 59ddc014-23d2-11e8-a6a3-ec086b02610b 13.79
+external 59fc7cdf-23d2-11e8-a6a3-ec086b02610b 11.65
+external 59a30cbf-23d2-11e8-a6a3-ec086b02610b 12.42
+external 5a2c85cf-23d2-11e8-a6a3-ec086b02610b 10.28
+external 597831a6-23d2-11e8-a6a3-ec086b02610b 11.2
+external 59e102d2-23d2-11e8-a6a3-ec086b02610b 10.54
+external 597b4a24-23d2-11e8-a6a3-ec086b02610b 13.06
+external 598942a4-23d2-11e8-a6a3-ec086b02610b 11.76
+external 599105a3-23d2-11e8-a6a3-ec086b02610b 11.09
+external 5971f9cb-23d2-11e8-a6a3-ec086b02610b 10.9
+external 5a02fcae-23d2-11e8-a6a3-ec086b02610b 12.29
+external 59d753e5-23d2-11e8-a6a3-ec086b02610b 15.44
+external 59c4c288-23d2-11e8-a6a3-ec086b02610b 10.85
+external 59adfcd1-23d2-11e8-a6a3-ec086b02610b 10.18
+external 59c17a52-23d2-11e8-a6a3-ec086b02610b 10.5
+external 5a07cdd7-23d2-11e8-a6a3-ec086b02610b 10.7
+external 59a62ad9-23d2-11e8-a6a3-ec086b02610b 12.54
+external 5a17df7b-23d2-11e8-a6a3-ec086b02610b 10.21
+external 59d0e4e9-23d2-11e8-a6a3-ec086b02610b 10.99
+external 59af986e-23d2-11e8-a6a3-ec086b02610b 11.61
+external 59a628e4-23d2-11e8-a6a3-ec086b02610b 10.58
+external 59c31a35-23d2-11e8-a6a3-ec086b02610b 14.49
+external 59a30d61-23d2-11e8-a6a3-ec086b02610b 13.27
+[HAMI-core Msg(1531225:125259148415424:multiprocess_memory_limit.c:455)]: Calling exit handler 1531225

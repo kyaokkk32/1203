@@ -13,7 +13,7 @@
 | 2 | [`spatial_channel_pilot_20261203`](progdtd_wcs_pilot/spatial_channel_pilot_20261203) | [潜变量空间—通道](progdtd_wcs_pilot/spatial_channel_pilot_20261203/SPATIAL_CHANNEL_RESULTS.md)，六权重核查、Kodak、真实rANS、JPEG/WebP/H.265 |
 | 3 | [`hybrid_spatial_channel_pilot`](progdtd_wcs_pilot/hybrid_spatial_channel_pilot) | [全局与局部混合](progdtd_wcs_pilot/hybrid_spatial_channel_pilot/HYBRID_RESULTS.md)，真实动作成本及局部z消融 |
 | 4 | [`adaptive_local_hyperprior_pilot`](progdtd_wcs_pilot/adaptive_local_hyperprior_pilot) | [共享z与紧凑码流](progdtd_wcs_pilot/adaptive_local_hyperprior_pilot/LOCAL_HYPERPRIOR_RESULTS.md)，固定重建、真实整包节省及任务收益 |
-| 5 | [`adaptive_allocation_pilot`](progdtd_wcs_pilot/adaptive_allocation_pilot) | [自适应分配](progdtd_wcs_pilot/adaptive_allocation_pilot/ADAPTIVE_ALLOCATION_RESULTS.md)，强全局回退、候选Pareto、轻量排序和外部评估。此轮以[状态文件](progdtd_wcs_pilot/adaptive_allocation_pilot/status.json)及[发布快照](SNAPSHOT_STATUS.md)判定完成情况 |
+| 5 | [`adaptive_allocation_pilot`](progdtd_wcs_pilot/adaptive_allocation_pilot) | [自适应分配](progdtd_wcs_pilot/adaptive_allocation_pilot/ADAPTIVE_ALLOCATION_RESULTS.md)，强全局回退、候选Pareto、轻量排序和外部评估。已完成20图检查、200图验证、600图历史测试和87图外部CCT评估。以[状态文件](progdtd_wcs_pilot/adaptive_allocation_pilot/status.json)及[发布快照](SNAPSHOT_STATUS.md)判定完成情况 |
 
 各轮常用文件为 `run.sh`、`config.json` 或相应专用配置、冻结选择JSON、报告Markdown、CSV、`figures/`、`examples/`、`cache/` 和 `logs/`。早期结果位于 `progdtd_wcs_pilot/results/`。`ARTIFACT_MANIFEST.csv` 记录发布文件的大小及SHA-256，可用于核对快照。
 
@@ -30,6 +30,8 @@
 ## 更早的前置试验
 
 [`progdtd_pilots_20261201`](progdtd_pilots_20261201) 保存服务器已有的超先验、ROI及正确性检查代码和派生结果，未将其作为本轮WCS正式证据重新审计。该目录的原始JPEG筛选图和预训练权重已排除。
+
+最新自适应排序在逐图实际字节上限下，8包WCS Recall从15.54%升至22.19%，但Precision与PSNR下降。外部CCT Recall持平于27.47%，同时Precision与PSNR下降，因此本轮停止扩大压缩网络训练。正式统计见该轮`allocation_summary.csv`与`camera_bootstrap.csv`。
 
 ## 数据与评价
 
@@ -60,10 +62,12 @@ cd /mnt/proj/progdtd_wcs_pilot/adaptive_local_hyperprior_pilot
 ./run.sh report
 ```
 
-最新分配实验的入口为 `run.sh smoke`、`run.sh val`、`run.sh test`，可用 `--offset`、`--limit`分片及断点续跑。排序冻结由`expanded_pool.py freeze`执行；外部评估由`external_eval.py`执行；最终汇总由`final_report.py`执行。外部测试只在WCS验证冻结后运行。
+可运行 `python verify_artifacts.py` 核对发布清单。大型逐图CSV可下载后查看，报告与summary文件适合直接在GitHub阅读。
+
+最新分配实验完整入口为 `./run.sh all`，仅重新汇总为 `./run.sh report`，校验为 `./run.sh verify`。各阶段入口为 `run.sh smoke`、`run.sh val`、`run.sh test`，可用 `--offset`、`--limit`分片及断点续跑。排序冻结由`expanded_pool.py freeze`执行；外部评估由`external_eval.py`执行；最终汇总由`final_report.py`执行。外部测试只在WCS验证冻结后运行。
 
 ## 失败记录与共享说明
 
-`bottleneck_20261203/invalid_gpu_entropy/` 是明确失效的早期GPU熵编码诊断归档，保留用于溯源，不应混入有效结果。日志里还可能保留已修复错误，最终表格和校验结果应与对应报告一起阅读。
+`bottleneck_20261203/invalid_gpu_entropy/` 是明确失效的早期GPU熵编码诊断归档，保留用于溯源，不应混入有效结果。最新分配目录的`invalid_oracle_candidate_pool/`、`cache/external_invalid_oracle_fitted_ranker/`、`cache/external_legacy_import_scope/`和含`legacy_import_scope`的文件属于作废或修正前归档。正式候选入口已剔除GT生成的Oracle候选，排序器只用200张验证图重新冻结，外部结果全部重跑。修正前的本轮排序中间数字应作废。日志还保留已修复错误，正式结果以`ADAPTIVE_ALLOCATION_RESULTS.md`、`allocation_summary.csv`、`camera_bootstrap.csv`和`verification.json`为准。
 
 代码分享旨在支持核查和复现。本仓库不另行授予上游数据、模型或依赖的许可，使用时请遵守各自发布条款并引用对应论文。

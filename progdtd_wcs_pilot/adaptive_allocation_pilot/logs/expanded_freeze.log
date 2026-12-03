@@ -1,3 +1,6 @@
 [HAMI-core Msg(1501656:125884752163264:libvgpu.c:856)]: Initializing.....
 ranker frozen alpha 1 OOF scores {1: 199, 10: 199, 100: 199, 1000: 199}
 [HAMI-core Msg(1501656:125884752163264:multiprocess_memory_limit.c:455)]: Calling exit handler 1501656
+[HAMI-core Msg(1525896:133518271803840:libvgpu.c:856)]: Initializing.....
+ranker frozen alpha 1 OOF scores {1: 199, 10: 199, 100: 199, 1000: 199}
+[HAMI-core Msg(1525896:133518271803840:multiprocess_memory_limit.c:455)]: Calling exit handler 1525896

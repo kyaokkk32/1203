@@ -1,0 +1,13 @@
+{
+  "denominator": 217,
+  "counts": {
+    "low_threshold": 14,
+    "old_oracle": 12,
+    "corrected_oracle": 18
+  },
+  "rates": {
+    "low_threshold": 0.06451612903225806,
+    "old_oracle": 0.055299539170506916,
+    "corrected_oracle": 0.08294930875576037
+  }
+}

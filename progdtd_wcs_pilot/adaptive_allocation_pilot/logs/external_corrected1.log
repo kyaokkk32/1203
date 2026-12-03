@@ -1,0 +1,26 @@
+[HAMI-core Msg(1527451:128444399231424:libvgpu.c:856)]: Initializing.....
+[HAMI-core Msg(1527451:128444399231424:libvgpu.c:878)]: Initialized
+/mnt/proj/progdtd/.venv/lib/python3.10/site-packages/torch/nn/modules/conv.py:459: UserWarning: Applied workaround for CuDNN issue, install nvrtc.so (Triggered internally at ../aten/src/ATen/native/cudnn/Conv_v8.cpp:80.)
+  return F.conv2d(input, weight, bias, self.stride,
+external 5a16426e-23d2-11e8-a6a3-ec086b02610b 12.6
+external 5965a92d-23d2-11e8-a6a3-ec086b02610b 10.64
+external 596a4ea2-23d2-11e8-a6a3-ec086b02610b 11.69
+external 5a0c9c8a-23d2-11e8-a6a3-ec086b02610b 11.45
+external 59a17b40-23d2-11e8-a6a3-ec086b02610b 14.29
+external 59a17ba2-23d2-11e8-a6a3-ec086b02610b 13.62
+external 59ddc014-23d2-11e8-a6a3-ec086b02610b 13.48
+external 59fc7cdf-23d2-11e8-a6a3-ec086b02610b 11.43
+external 59a30cbf-23d2-11e8-a6a3-ec086b02610b 12.45
+external 5a2c85cf-23d2-11e8-a6a3-ec086b02610b 10.32
+external 597831a6-23d2-11e8-a6a3-ec086b02610b 11.26
+external 59e102d2-23d2-11e8-a6a3-ec086b02610b 10.51
+external 597b4a24-23d2-11e8-a6a3-ec086b02610b 13.1
+external 598942a4-23d2-11e8-a6a3-ec086b02610b 12.05
+external 599105a3-23d2-11e8-a6a3-ec086b02610b 11.2
+external 5971f9cb-23d2-11e8-a6a3-ec086b02610b 11.31
+external 5a02fcae-23d2-11e8-a6a3-ec086b02610b 12.26
+external 59d753e5-23d2-11e8-a6a3-ec086b02610b 14.99
+external 59c4c288-23d2-11e8-a6a3-ec086b02610b 10.69
+external 59adfcd1-23d2-11e8-a6a3-ec086b02610b 10.18
+external 59c17a52-23d2-11e8-a6a3-ec086b02610b 10.49
+external 5a07cdd7-23d2-11e8-a6a3-ec086b02610b 10.78

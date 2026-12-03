@@ -1,9 +1,7 @@
 {
-  "smoke_completed": 5,
-  "smoke_required": 20,
-  "val_new_paths": 0,
-  "test_new_paths": 0,
-  "historical_audit_complete": true,
-  "external_complete": false,
+  "smoke_completed": 20,
+  "val_new_paths": 200,
+  "test_new_paths": 600,
+  "external_images": 87,
   "formal_training_started": false
 }

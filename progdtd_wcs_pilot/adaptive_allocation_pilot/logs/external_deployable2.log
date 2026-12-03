@@ -1,0 +1,34 @@
+[HAMI-core Msg(1531229:127189711139264:libvgpu.c:856)]: Initializing.....
+[HAMI-core Msg(1531229:127189711139264:libvgpu.c:878)]: Initialized
+/mnt/proj/progdtd/.venv/lib/python3.10/site-packages/torch/nn/modules/conv.py:459: UserWarning: Applied workaround for CuDNN issue, install nvrtc.so (Triggered internally at ../aten/src/ATen/native/cudnn/Conv_v8.cpp:80.)
+  return F.conv2d(input, weight, bias, self.stride,
+external 5a096c73-23d2-11e8-a6a3-ec086b02610b 12.92
+external 597e647e-23d2-11e8-a6a3-ec086b02610b 12.14
+external 5957c1bc-23d2-11e8-a6a3-ec086b02610b 13.67
+external 59531e15-23d2-11e8-a6a3-ec086b02610b 14.08
+external 5957c444-23d2-11e8-a6a3-ec086b02610b 11.41
+external 594cea17-23d2-11e8-a6a3-ec086b02610b 10.04
+external 595004a7-23d2-11e8-a6a3-ec086b02610b 11.81
+external 594b5de1-23d2-11e8-a6a3-ec086b02610b 11.57
+external 594b5e93-23d2-11e8-a6a3-ec086b02610b 12.25
+external 594cec87-23d2-11e8-a6a3-ec086b02610b 10.41
+external 59518ec0-23d2-11e8-a6a3-ec086b02610b 12.96
+external 598c5ca0-23d2-11e8-a6a3-ec086b02610b 10.22
+external 59942179-23d2-11e8-a6a3-ec086b02610b 10.22
+external 598c5cbf-23d2-11e8-a6a3-ec086b02610b 10.35
+external 594ceae9-23d2-11e8-a6a3-ec086b02610b 10.76
+external 595c69be-23d2-11e8-a6a3-ec086b02610b 12.27
+external 596293e0-23d2-11e8-a6a3-ec086b02610b 10.62
+external 595c6740-23d2-11e8-a6a3-ec086b02610b 10.44
+external 595636d6-23d2-11e8-a6a3-ec086b02610b 10.33
+external 5956352d-23d2-11e8-a6a3-ec086b02610b 10.37
+external 590d2d89-23d2-11e8-a6a3-ec086b02610b 11.97
+external 58af7655-23d2-11e8-a6a3-ec086b02610b 11.9
+external 594083bf-23d2-11e8-a6a3-ec086b02610b 10.95
+external 5a24aa05-23d2-11e8-a6a3-ec086b02610b 14.02
+external 5968bf82-23d2-11e8-a6a3-ec086b02610b 14.42
+external 596d651e-23d2-11e8-a6a3-ec086b02610b 11.96
+external 59d8ee4e-23d2-11e8-a6a3-ec086b02610b 10.58
+external 5a096961-23d2-11e8-a6a3-ec086b02610b 12.24
+external 59df5e4a-23d2-11e8-a6a3-ec086b02610b 10.43
+[HAMI-core Msg(1531229:127189711139264:multiprocess_memory_limit.c:455)]: Calling exit handler 1531229
